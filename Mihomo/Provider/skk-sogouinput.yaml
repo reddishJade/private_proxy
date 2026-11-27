@@ -1,5 +1,5 @@
-# 更新时间: 2026-11-27 04:36:12（北京时间）
-# 规则数量: 9
+# 更新时间: 2026-12-01 08:27:42（北京时间）
+# 规则数量: 10
 payload:
   - +.account.sogou.com
   - +.beacon.qq.com
@@ -9,4 +9,5 @@ payload:
   - +.pinyin.sogou.com
   - +.sginput.qq.com
   - +.shouji.sogou.com
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - oth.str.mdt.qq.com

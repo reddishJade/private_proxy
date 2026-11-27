@@ -1,5 +1,5 @@
-# 更新时间: 2026-11-27 04:35:55（北京时间）
-# 规则数量: 49
+# 更新时间: 2026-12-01 08:27:19（北京时间）
+# 规则数量: 50
 payload:
   - +.10.in-addr.arpa
   - +.16.172.in-addr.arpa
@@ -39,6 +39,7 @@ payload:
   - +.tplinkwifi.net
   - +.tplogin.cn
   - +.ui.direct
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - aterm.me
   - console.gl-inet.com
   - homerouter.cpe

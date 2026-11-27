@@ -1,5 +1,5 @@
-# 更新时间: 2026-11-27 04:35:52（北京时间）
-# 规则数量: 9
+# 更新时间: 2026-12-01 08:27:14（北京时间）
+# 规则数量: 10
 payload:
   - +.apple.com.cn
   - +.cn-ssl.ls.apple.com
@@ -7,6 +7,7 @@ payload:
   - +.cn.ls.apple.com
   - +.gspe19-cn-ssl.ls.apple.com
   - +.icloud.com.cn
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.smoot.apple.cn
   - appleintelligencefeedback.care.apple.com
   - gs-loc-cn.apple.com

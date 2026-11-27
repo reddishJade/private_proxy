@@ -1,7 +1,6 @@
-# 更新时间: 2026-11-27 04:36:02（北京时间）
+# 更新时间: 2026-12-01 08:27:29（北京时间）
 # 规则数量: 30
 payload:
-  - +.amplitude.com
   - +.beacon.qq.com
   - +.data.grammarly.com
   - +.data.microsoft.com
@@ -25,6 +24,7 @@ payload:
   - +.tracking.intl.miui.com
   - +.tracking.miui.com
   - +.undefined
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.segment.io
   - data.bilibili.com
   - dataflow.biliapi.com
