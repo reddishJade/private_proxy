@@ -2,6 +2,7 @@
   "rules": [
     {
       "domain": [
+        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "amp-api.podcasts.apple.com",
         "api.smoot.apple.cn",
         "appleintelligencefeedback.care.apple.com",
@@ -9,6 +10,7 @@
         "certs-lb.apple.com.akadns.net",
         "cl2-cdn.origin-apple.com.akadns.net",
         "communities.apple.com",
+        "configuration.ls.apple.com",
         "crl-lb.apple.com.akadns.net",
         "discussionschinese.apple.com",
         "fides-pol.apple.com",
@@ -24,6 +26,8 @@
         "s3.mzstatic.com",
         "s4.mzstatic.com",
         "s5.mzstatic.com",
+        "sh-pod1-smp-device.apple.com",
+        "sh-pod3-smp-device.apple.com",
         "tj-pod2-smp-device.apple.com",
         "tj-pod3-smp-device.apple.com"
       ],
@@ -77,6 +81,7 @@
         "beatsbydre.com",
         "beatsbydre.com.cn",
         "beatsep.cn",
+        "captive.apple.com",
         "cdn-cn1.apple-mapkit.com",
         "cdn-cn2.apple-mapkit.com",
         "cdn-cn3.apple-mapkit.com",
@@ -148,7 +153,6 @@
         "iadsdk.apple.com",
         "icloud-apple.cn",
         "icloud-content.com.cn",
-        "icloud.cn",
         "icloud.com.cn",
         "icloud.net.cn",
         "icloudapple.cn",
