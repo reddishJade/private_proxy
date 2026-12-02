@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-01 08:27:15（北京时间）
-# 规则数量: 4700
+# 更新时间: 2026-12-02 14:17:15（北京时间）
+# 规则数量: 4702
 payload:
   - +.1a-1791.com
   - +.1passwordusercontent.ca
@@ -2683,6 +2683,7 @@ payload:
   - fesdk.nexon.com
   - fiddle.fastly.dev
   - fiddle.jshell.net
+  - file-paa.zoom.us
   - file.ahu.moe
   - file.izanm.org
   - file.zoom.us
@@ -3078,6 +3079,7 @@ payload:
   - img.atwiki.jp
   - img.badgesize.io
   - img.biguz.net
+  - img.cf.47news.jp
   - img.clerk.com
   - img.community.ui.com
   - img.connatix.com

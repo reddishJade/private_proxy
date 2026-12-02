@@ -1,12 +1,14 @@
-# 更新时间: 2026-12-01 08:27:17（北京时间）
-# 规则数量: 32
+# 更新时间: 2026-12-02 14:17:16（北京时间）
+# 规则数量: 35
 payload:
   - +.360buyimg.com
   - +.ali-safety-video.acfun.cn
   - +.alicdn.com
   - +.alipayobjects.com
   - +.biliimg.com
+  - +.cloud.tencent.com
   - +.fp.ps.netease.com
+  - +.gtimg.com
   - +.hdslb.com
   - +.music.126.net
   - +.qhimg.com
@@ -27,6 +29,7 @@ payload:
   - c.weixin.com
   - comet.jianguoyun.com
   - longcloud.weixin.com
+  - mediastatic.tencent-cloud.com
   - registry.npmmirror.com
   - shortcloud.weixin.com
   - szilinklong.weixin.com
