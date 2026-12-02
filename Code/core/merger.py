@@ -223,44 +223,48 @@ class RulesMerger:
 
         这是主要的入口方法，协调整个规则合并流程
         """
+        pending = {}
         with ThreadPoolExecutor() as executor:
             for config in self.config:
                 if "upstream" not in config or not config.get("path"):
                     continue
 
-                # 处理单个配置项
-                self._process_config_item(config, executor)
+                behavior = config.get("behavior", "classical")
+                rules = self._fetch_sources(config["upstream"], behavior, executor)
+                supplement = config.get("supplement")
+                if supplement:
+                    if behavior != "domain":
+                        raise ValueError("补充规则仅支持 domain 规则集")
+                    additional = self._fetch_sources(supplement["upstream"], behavior, executor)
+                    pending[config["path"]] = (config, rules, additional)
+                else:
+                    self._write_config_rules(config, rules)
 
-        # 在所有规则处理完成后，移动文件到Provider目录
+        # 主规则保留原有归类。双方补充规则有冲突时，两边都不新增。
+        for config, rules, additional in pending.values():
+            opposing_path = config["supplement"]["against"]
+            _, opposing_rules, opposing_additional = pending[opposing_path]
+            accepted = self.processor.exclude_domain_overlaps(
+                additional, opposing_rules + opposing_additional
+            )
+            self.logger.info(
+                "%s: 补充规则 %d 条，排除跨组冲突 %d 条",
+                config["path"], len(accepted), len(additional) - len(accepted),
+            )
+            self._write_config_rules(config, rules + accepted)
+
         self._move_rules_to_provider()
 
-    def _process_config_item(self, config: Dict, executor: ThreadPoolExecutor) -> None:
-        """
-        处理单个配置项
+    def _fetch_sources(self, upstream: Dict, target_behavior: str, executor: ThreadPoolExecutor) -> List[str]:
+        futures = [
+            executor.submit(self._process_source, source, target_behavior)
+            for source in upstream.values()
+        ]
+        return self._collect_processing_results(futures)
 
-        Args:
-            config: 配置项字典
-            executor: 线程池执行器
-        """
-        target_behavior = config.get("behavior", "classical")
-        futures = []
-
-        # 并行处理所有规则源
-        for _, source_config in config["upstream"].items():
-            future = executor.submit(
-                self._process_source, source_config, target_behavior
-            )
-            futures.append(future)
-
-        # 收集所有处理结果
-        merged_rules = self._collect_processing_results(futures)
-
-        # 去重并排序
-        final_rules = self.processor.deduplicate_and_sort(merged_rules)
-
-        # 写入文件，根据配置格式决定输出格式
-        format_type = config.get("format", "yaml")
-        self._write_rules(config["path"], final_rules, format_type)
+    def _write_config_rules(self, config: Dict, rules: List[str]) -> None:
+        final_rules = self.processor.deduplicate_and_sort(rules)
+        self._write_rules(config["path"], final_rules, config.get("format", "yaml"))
 
     def _collect_processing_results(self, futures: List) -> List[str]:
         """

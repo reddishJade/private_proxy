@@ -142,6 +142,14 @@
       url: "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml"
       format: yaml
       behavior: classical
+  supplement:
+    against: output/proxy.yaml
+    upstream:
+      DustinWin_cn:
+        type: http
+        url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/cn.list"
+        format: text
+        behavior: domain
 
 - path: output/domestic@ip.yaml
   format: yaml
@@ -307,6 +315,14 @@
       url: "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Proxy.yaml"
       format: yaml
       behavior: classical
+  supplement:
+    against: output/domestic.yaml
+    upstream:
+      DustinWin_proxy:
+        type: http
+        url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.list"
+        format: text
+        behavior: domain
 
 - path: output/reject.yaml
   format: yaml

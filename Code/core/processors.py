@@ -144,6 +144,40 @@ class RuleProcessor:
         parts[1] = f"{process_name}.exe"
         return ",".join(parts)
 
+    @staticmethod
+    def exclude_domain_overlaps(rules: List[str], opposing: List[str]) -> List[str]:
+        """Filter exact and suffix conflicts between supplemental domain sets."""
+        suffix_prefixes = ("+.", ".", "*.")
+        opposing_domains = set()
+        opposing_suffixes = set()
+        opposing_ancestors = set()
+
+        for rule in opposing:
+            domain = rule.lower().lstrip("+*.")
+            opposing_domains.add(domain)
+            if rule.startswith(suffix_prefixes):
+                # Treat narrower wildcard forms as full suffixes when checking conflicts.
+                opposing_suffixes.add(domain)
+            while "." in domain:
+                domain = domain.split(".", 1)[1]
+                opposing_ancestors.add(domain)
+
+        accepted = []
+        for rule in rules:
+            domain = rule.lower().lstrip("+*.")
+            if domain in opposing_domains:
+                continue
+            if rule.startswith(suffix_prefixes) and domain in opposing_ancestors:
+                continue
+            while "." in domain:
+                domain = domain.split(".", 1)[1]
+                if domain in opposing_suffixes:
+                    break
+            else:
+                accepted.append(rule)
+
+        return accepted
+
     def deduplicate_and_sort(self, rules: List[str]) -> List[str]:
         """
         去重并排序规则列表
