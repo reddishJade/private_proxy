@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-02 14:27:35（北京时间）
-# 规则数量: 256
+# 更新时间: 2026-12-02 15:36:08（北京时间）
+# 规则数量: 272
 payload:
   - +.17173.com
   - +.17173cdn.com
@@ -77,9 +77,15 @@ payload:
   - +.cgyouxi.com
   - +.changyou.com
   - +.chunithm.wahlap.com
+  - +.client-update.queniuqe.com
   - +.cowlevel.net
+  - +.csgo.com.cn
+  - +.csgo.wmsj.cn
   - +.cy.com
+  - +.dl.steam.clngaa.com
   - +.dobest.com
+  - +.dota2.com.cn
+  - +.dota2.wmsj.cn
   - +.duoyi.com
   - +.duoyigroup.cn
   - +.duoyiwangluo.com
@@ -101,6 +107,7 @@ payload:
   - +.golink.com
   - +.golinkapi.com
   - +.golinkcn.com
+  - +.gstore.val.manlaxy.com
   - +.guaiku.com
   - +.guoping123.com
   - +.haohaowan.net
@@ -174,8 +181,16 @@ payload:
   - +.shengqugames.com
   - +.shyxhy.com
   - +.sl916.com
+  - +.st.dl.bscstorage.net
+  - +.st.dl.eccdnx.com
+  - +.st.dl.pinyuncloud.com
   - +.steam302.xyz
+  - +.steamchina.com
+  - +.steampowered.com.8686c.com
   - +.steampp.net
+  - +.steamserver.net
+  - +.steamstatic.com.8686c.com
+  - +.steamusercontent.com
   - +.tanwan.com
   - +.testplus.cn
   - +.tgk-wcaime.wahlap.com
@@ -202,6 +217,7 @@ payload:
   - +.webgame163.com
   - +.winegame.net
   - +.wmsj.cn
+  - +.wmsjsteam.com
   - +.wmupd.com
   - +.wo1wan.com
   - +.xhlsgs.com

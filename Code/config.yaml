@@ -220,6 +220,11 @@
       url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games-cn.list"
       format: text
       behavior: domain
+    MetaCubeX_steam_cn:
+      type: http
+      url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.yaml"
+      format: yaml
+      behavior: domain
 
 - path: output/games.yaml
   format: yaml
