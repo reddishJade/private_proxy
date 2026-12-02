@@ -90,7 +90,7 @@ class SingBoxRuleSetConverter:
             else:
                 self._add_simple_rule(rule, item, behavior)
 
-        return rule
+        return {field: list(dict.fromkeys(values)) for field, values in rule.items()}
 
     def infer_behavior(self, path: Path, explicit_behavior: Optional[str]) -> str:
         """
@@ -104,9 +104,7 @@ class SingBoxRuleSetConverter:
         value = value.strip()
         if not value:
             return
-        rule.setdefault(key, [])
-        if value not in rule[key]:
-            rule[key].append(value)
+        rule.setdefault(key, []).append(value)
 
     def _add_simple_rule(
         self, rule: Dict[str, List[str]], item: str, behavior: str

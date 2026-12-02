@@ -77,9 +77,46 @@ jobs:
           mrs_count=$(ls -1 *.mrs 2>/dev/null | wc -l)
           echo "Conversion stats: $yaml_count YAML files -> $mrs_count MRS files"
 
+      - name: Convert YAML to sing-box source JSON and SRS format
+        run: |
+          python - <<'PY'
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          import yaml
+
+          entries = yaml.safe_load(Path('Code/config.yaml').read_text(encoding='utf-8'))
+          behaviors = {Path(entry['path']).stem: entry['behavior'] for entry in entries
+                       if entry.get('upstream') and entry.get('format') == 'yaml'}
+          for source in sorted(Path('Mihomo/Provider').glob('*.yaml')):
+              name = source.stem
+              if name.startswith(('skk-', 'dler-')):
+                  continue
+              target = Path('SingBox/Source') / f'{name}.json'
+              binary = Path('SingBox/RuleSet') / f'{name}.srs'
+              binary.parent.mkdir(parents=True, exist_ok=True)
+              convert = [sys.executable, 'Code/singbox_converter.py', str(source), str(target)]
+              if name in behaviors:
+                  convert.extend(['--behavior', behaviors[name]])
+              subprocess.run(convert, check=True)
+              subprocess.run(['.github/bin/sing-box', 'rule-set', 'compile',
+                              '--output', str(binary), str(target)], check=True)
+              if not target.stat().st_size or not binary.stat().st_size:
+                  raise RuntimeError(f'Empty sing-box output for {name}')
+          PY
+
       - name: Check for rule changes
         id: checker
         run: python Code/core/checker.py Mihomo/Provider
+
+      - name: Check generated sing-box changes
+        id: singbox_checker
+        run: |
+          changes=$(git status --porcelain -- SingBox/Source SingBox/RuleSet)
+          if [[ -n "$changes" ]]; then
+            echo 'has_changed=true' >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Get current time
         id: time
@@ -97,7 +134,7 @@ jobs:
           fi
 
       - name: Commit Changes
-        if: steps.checker.outputs.has_changed == 'true'
+        if: steps.checker.outputs.has_changed == 'true' || steps.singbox_checker.outputs.has_changed == 'true'
         id: commit
         uses: stefanzweifel/git-auto-commit-action@v5
         with:

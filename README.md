@@ -169,7 +169,7 @@ python Code/singbox_converter.py \
   --behavior domain
 ```
 
-MRS 和 SRS 属于客户端使用的二进制格式。本地生成时请使用对应平台的 Mihomo / sing-box 命令行工具；GitHub Actions 会在自动更新流程中完成 Mihomo YAML 到 MRS 的转换。
+MRS 和 SRS 属于客户端使用的二进制格式。本地生成时请使用对应平台的 Mihomo / sing-box 命令行工具。GitHub Actions 会自动生成 Mihomo MRS，以及仓库合并规则和静态规则对应的 sing-box JSON 和 SRS。
 
 ## 自动更新
 
