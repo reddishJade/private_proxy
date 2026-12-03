@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-02 14:28:14（北京时间）
-# 规则数量: 3513
+# 更新时间: 2026-12-03 21:56:38（北京时间）
+# 规则数量: 3516
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -140,6 +140,7 @@ payload:
   - alzenspeedtest.duckdns.org
   - ams-eq6-tptest1.31173.se
   - ams-speedtest.isp.htb.systems
+  - ams.speedtest.flavius.cloud
   - ams.speedtest.rustbanned.net
   - amsspeed.sharktech.net
   - amsterdam.getstreamhosting.com
@@ -720,6 +721,7 @@ payload:
   - purtel70.purtel.com
   - puteaux3.d2m.c2d.liveservices.fr
   - qld-speedtest.spirit.com.au
+  - qoeookla-albq-01.sys.comcast.net
   - qoeookla-mimi-01.sys.comcast.net
   - qoeookla-ncst-01.sys.comcast.net
   - qoeookla-rmnd-01.sys.comcast.net
@@ -2008,6 +2010,7 @@ payload:
   - speedtest.lekloud.net
   - speedtest.lhr1.uk.as61049.net
   - speedtest.lightsource1.com
+  - speedtest.lilypawdigital.net
   - speedtest.limericknetworks.com
   - speedtest.link.bm
   - speedtest.linkamos.com.br

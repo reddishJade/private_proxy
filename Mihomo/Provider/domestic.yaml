@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-02 14:27:46（北京时间）
-# 规则数量: 109369
+# 更新时间: 2026-12-03 21:56:15（北京时间）
+# 规则数量: 109383
 payload:
   - +.0.zone
   - +.00.net
@@ -8520,6 +8520,7 @@ payload:
   - +.95xiu.com
   - +.95ye.com
   - +.95yijing.com
+  - +.95ykf.com
   - +.960123.com
   - +.960638.com
   - +.96090090.com
@@ -20742,6 +20743,7 @@ payload:
   - +.chinahosesupply.com
   - +.chinahotelgz.com
   - +.chinahpa.org
+  - +.chinahpsy.com
   - +.chinahqjjw.com
   - +.chinahr.com
   - +.chinahrt.com
@@ -35991,6 +35993,7 @@ payload:
   - +.gdolai.com
   - +.gdou.com
   - +.gdpace.com
+  - +.gdpass.com
   - +.gdpcdz.com
   - +.gdpdd.com
   - +.gdpengquan.com
@@ -37671,6 +37674,7 @@ payload:
   - +.goozp.com
   - +.gopedu.com
   - +.goplaycn.com
+  - +.goproxy.cn
   - +.goproxy.io
   - +.goregxa.com
   - +.gorichox.com
@@ -40977,6 +40981,7 @@ payload:
   - +.gzmpc.com
   - +.gzmri.com
   - +.gzmstech.com
+  - +.gzmtr.cc
   - +.gzmtr.com
   - +.gzmtrticket.com
   - +.gzmylike.com
@@ -63294,6 +63299,7 @@ payload:
   - +.meiyujt.net
   - +.meiyuko.com
   - +.meiyuwang.com
+  - +.meizgd.com
   - +.meizhan.com
   - +.meizhandian.com
   - +.meizhanggui.cc
@@ -72676,7 +72682,9 @@ payload:
   - +.qifeng-safety.com
   - +.qifeng.com
   - +.qifenxiao.com
+  - +.qifu.com
   - +.qifu.me
+  - +.qifu.tech
   - +.qifuip.com
   - +.qigonggate.com
   - +.qigongworld.net
@@ -78485,6 +78493,7 @@ payload:
   - +.shangquanquan.com
   - +.shangque.com
   - +.shangrao-marathon.com
+  - +.shangri-la.com
   - +.shangshaban.com
   - +.shangshancm.com
   - +.shangshang.com
@@ -79031,6 +79040,7 @@ payload:
   - +.shenzhenjgw.com
   - +.shenzhenlianhua.com
   - +.shenzhenmakerfaire.com
+  - +.shenzhenmc.com
   - +.shenzhenshouxin.com
   - +.shenzhenshuixie.com
   - +.shenzhentong.com
@@ -82771,6 +82781,7 @@ payload:
   - +.styles-sys.com
   - +.stzc.com
   - +.stztz.com
+  - +.stzy.com
   - +.stzzx.com
   - +.su-jiao.com
   - +.su-long.com
@@ -90565,6 +90576,7 @@ payload:
   - +.viczz.com
   - +.vid12060hl.com
   - +.viday.org
+  - +.vidda.tv
   - +.videaba.com
   - +.videasoft.com
   - +.video-study.com
@@ -102811,6 +102823,7 @@ payload:
   - +.yoyokko.com
   - +.yoyoogo.com
   - +.yoyosc.com
+  - +.yoyoticket.com
   - +.yoyotown.com
   - +.yoyou.com
   - +.yoytang.com
@@ -109316,6 +109329,7 @@ payload:
   - avail.googleflights.net
   - b23.tv
   - cdnstatic.tencentcs.com
+  - challenges.cloudflare-cn.com
   - clickserve.cc-dt.com
   - clickserver.googleads.com
   - client.amplifi.com

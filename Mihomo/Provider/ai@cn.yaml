@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-02 14:27:28（北京时间）
-# 规则数量: 129
+# 更新时间: 2026-12-03 21:56:00（北京时间）
+# 规则数量: 133
 payload:
   - +.ai-indeed.com
   - +.aispeech.com
@@ -14,6 +14,9 @@ payload:
   - +.butterfly-static.cn
   - +.butterflyai.cn
   - +.chatglm.cn
+  - +.chatterfly.cn
+  - +.chatterfly.tencent.com
+  - +.chatterflycdn.com
   - +.clawhub-mirror.com
   - +.codebuddy.cn
   - +.coze-dns-01.com
@@ -113,6 +116,7 @@ payload:
   - +.trae.com.cn
   - +.trae.guru
   - +.workbuddy.cn
+  - +.workbuddy.host
   - +.xiaoaiassist.com
   - +.xiaohuanxiong.com
   - +.xiaomimimo.com

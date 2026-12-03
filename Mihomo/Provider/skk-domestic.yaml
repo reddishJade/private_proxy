@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-02 14:27:52（北京时间）
-# 规则数量: 872
+# 更新时间: 2026-12-03 21:56:20（北京时间）
+# 规则数量: 875
 payload:
   - +.10010.com
   - +.10086.cn
@@ -358,6 +358,7 @@ payload:
   - +.gitee.io
   - +.godic.net
   - +.goofish.com
+  - +.goproxy.cn
   - +.gorouter.info
   - +.gotokeep.com
   - +.gov.cn
@@ -659,6 +660,7 @@ payload:
   - +.saxyit.com
   - +.segmentfault.com
   - +.sevencdn.com
+  - +.shangri-la.com
   - +.sharepoint.cn
   - +.shifen.com
   - +.shyhhema.com
@@ -852,6 +854,7 @@ payload:
   - assets2.xboxlive.cn
   - b23.tv
   - cdnstatic.tencentcs.com
+  - challenges.cloudflare-cn.com
   - cn.download.nvidia.com
   - comet.jianguoyun.com
   - config.ubnt.com

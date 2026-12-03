@@ -1,11 +1,13 @@
-# 更新时间: 2026-12-02 14:27:29（北京时间）
-# 规则数量: 328
+# 更新时间: 2026-12-03 21:56:00（北京时间）
+# 规则数量: 332
 payload:
   - +.agentclientprotocol.com
   - +.ai.com
+  - +.ai.meta.com
   - +.ai.studio
   - +.aicode.googleapis.com
   - +.aida.googleapis.com
+  - +.aidemos.meta.com
   - +.aiplatform.eu.rep.googleapis.com
   - +.aiplatform.googleapis.com
   - +.aiplatform.mtls.googleapis.com
@@ -142,6 +144,7 @@ payload:
   - +.labstailwind.pa.googleapis.com
   - +.langchain.com
   - +.liveperson.net
+  - +.llama.com
   - +.lmstudio.ai
   - +.lovart.ai
   - +.lpsnmedia.net
@@ -209,6 +212,7 @@ payload:
   - +.udify.app
   - +.us-discoveryengine.googleapis.com
   - +.us-discoveryengine.mtls.googleapis.com
+  - +.vibes.ai
   - +.windsurf.build
   - +.windsurf.com
   - +.x.ai

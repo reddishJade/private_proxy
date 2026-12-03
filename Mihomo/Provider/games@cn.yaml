@@ -1,6 +1,7 @@
-# 更新时间: 2026-12-02 15:36:08（北京时间）
-# 规则数量: 272
+# 更新时间: 2026-12-03 21:56:05（北京时间）
+# 规则数量: 285
 payload:
+  - +.123u.com
   - +.17173.com
   - +.17173cdn.com
   - +.1y.com
@@ -48,6 +49,7 @@ payload:
   - +.71acg.com
   - +.71acg.net
   - +.7k7k.com
+  - +.7road.com
   - +.99jiasu.net
   - +.9game.cn
   - +.9xgame.com
@@ -118,6 +120,7 @@ payload:
   - +.herogame.com
   - +.htjsq.com
   - +.htjsq.mobi
+  - +.huanle.com
   - +.i3839.com
   - +.ihykb.com
   - +.img4399.com
@@ -125,7 +128,9 @@ payload:
   - +.jiaoyimao.com
   - +.jiasu.bohe.com
   - +.juequling.com
+  - +.juwan.com
   - +.kk1.vip
+  - +.ku25.com
   - +.langrenclub.com
   - +.laohu.com
   - +.ldmnq.com
@@ -134,10 +139,12 @@ payload:
   - +.leigod.com
   - +.leigodjsq.com
   - +.leyuansu.com
+  - +.lezi.com
   - +.lingxigames.com
   - +.liuxing.com
   - +.longtugame.com
   - +.lorhf.com
+  - +.lovengame.com
   - +.ls66.cn
   - +.lsplayer.com
   - +.lxjiasu.com
@@ -173,6 +180,8 @@ payload:
   - +.qq163.net
   - +.rmbgame.net
   - +.rpglogs.cn
+  - +.ruyi.cn
+  - +.sanguosha.cn
   - +.sanguosha.com
   - +.sdo.com
   - +.seasungames.cn
@@ -211,6 +220,7 @@ payload:
   - +.vrzwk.top
   - +.wahlap.net
   - +.waifushangcheng.com
+  - +.wan.com
   - +.wanmei.com
   - +.wanwan4399.com
   - +.we4399.com
@@ -236,6 +246,7 @@ payload:
   - +.ygduoyi.com
   - +.yingxiong.com
   - +.yjwujian.cn
+  - +.yokagames.com
   - +.yokaverse.com
   - +.youba.com
   - +.yuanshen.com
@@ -246,6 +257,8 @@ payload:
   - +.yysls.cn
   - +.zhuoyou.com
   - +.zjshulong.com
+  - +.zt-g.com
+  - +.ztgame.com
   - +.zx.com
   - alibaba.cdn.steampipe.steamcontent.com
   - assets1.xboxlive.cn

@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-02 14:27:29（北京时间）
-# 规则数量: 1666
+# 更新时间: 2026-12-03 21:56:00（北京时间）
+# 规则数量: 1671
 payload:
   - +.100beatscheap.com
   - +.12diasdepresentesdeitunes.com
@@ -94,6 +94,7 @@ payload:
   - +.apple-store.net
   - +.apple-store.wang
   - +.apple-studies.com
+  - +.apple-support.akadns.net
   - +.apple-usa.net
   - +.apple-watch.com.ru
   - +.apple.ae
@@ -117,6 +118,7 @@ payload:
   - +.apple.co.uk
   - +.apple.com
   - +.apple.com.af
+  - +.apple.com.akadns.net
   - +.apple.com.au
   - +.apple.com.bo
   - +.apple.com.br
@@ -124,6 +126,7 @@ payload:
   - +.apple.com.co
   - +.apple.com.de
   - +.apple.com.do
+  - +.apple.com.edgekey.net
   - +.apple.com.gr
   - +.apple.com.gy
   - +.apple.com.jm
@@ -725,6 +728,7 @@ payload:
   - +.casquesbeatsaudio.com
   - +.catalina.hk
   - +.cdn-apple.com
+  - +.cdn-apple.com.akadns.net
   - +.cheap-beats-by-dre.net
   - +.cheap-beatsbydre.com
   - +.cheapbagshoes.com
@@ -940,7 +944,9 @@ payload:
   - +.icloud-sandbox.com
   - +.icloud.ch
   - +.icloud.com
+  - +.icloud.com.akadns.net
   - +.icloud.com.cn
+  - +.icloud.com.edgekey.net
   - +.icloud.de
   - +.icloud.ee
   - +.icloud.fi
@@ -1167,6 +1173,7 @@ payload:
   - +.lojaiphone.com.br
   - +.lovebeatsdr.com
   - +.lovemarca.com
+  - +.ls-apple.com.akadns.net
   - +.mac-mini.com
   - +.mac.com
   - +.mac.com.au
@@ -1313,6 +1320,7 @@ payload:
   - +.onlinemonsterbeatsonsale.com
   - +.onlyiphone5case.com
   - +.onsalekey.com
+  - +.origin-apple.com.akadns.net
   - +.outletbeatsshop.com
   - +.overapple.com
   - +.pascherbeatsmonster.com
@@ -1324,6 +1332,7 @@ payload:
   - +.promonsterbeatsbydre.com
   - +.prostudiobeatscybersale.com
   - +.pullstring.net
+  - +.push-apple.com.akadns.net
   - +.quatrowireless.com
   - +.quicktime.cc
   - +.quicktime.com
@@ -1436,7 +1445,6 @@ payload:
   - appldnld.apple.com
   - appldnld.g.aaplimg.com
   - apple-tv-plus-press.apple.com
-  - apple.com.akadns.net
   - appleid.cdn-apple.com
   - appleworldwidedeveloper.hb-api.omtrdc.net
   - appleworldwidedeveloper.sc.omtrdc.net
@@ -1481,7 +1489,6 @@ payload:
   - cma.itunes.apple.com
   - cn-smp-paymentservices.apple.com
   - communities.apple.com
-  - configuration-lb.ls-apple.com.akadns.net
   - configuration.apple.com
   - configuration.apple.com.akadns.net
   - configuration.ls.apple.com
@@ -1597,7 +1604,6 @@ payload:
   - probe.siri.apple.com
   - prod-support.apple-support.akadns.net
   - publicassets.cdn-apple.com
-  - push-apple.com.akadns.net
   - radio.itunes.apple.com
   - s.mzstatic.com
   - s1.mzstatic.com
@@ -1662,7 +1668,6 @@ payload:
   - weather-map.apple.com
   - weather-map2.apple.com
   - weatherkit.apple.com
-  - www-cdn.icloud.com.akadns.net
   - www.apple.com
   - www.apple.com.edgekey.net.globalredir.akadns.net
   - www.support.apple.com
