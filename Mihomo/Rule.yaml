@@ -24,8 +24,8 @@ rules:
   - RULE-SET,neteasemusic,DIRECT
 
   - RULE-SET,download,CDN
-  - RULE-SET,game,Proxy
   - RULE-SET,cdn,CDN
+  - RULE-SET,game,Proxy
   - RULE-SET,apple,Proxy
   - RULE-SET,microsoft,Proxy
 
