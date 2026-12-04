@@ -204,6 +204,7 @@ rules:
   - RULE-SET,ai,AI
   - RULE-SET,streaming,Streaming
   - RULE-SET,telegram,Proxy
+  - OR,((DOMAIN-SUFFIX,steamcontent.com),(DOMAIN-SUFFIX,content.steampowered.com),(DOMAIN,content-origin.steampowered.com)),CDN
   - RULE-SET,game,Proxy
 
   - RULE-SET,apple@cn,DIRECT
