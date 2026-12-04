@@ -57,7 +57,6 @@ dns:
     - RULE-SET,microsoft@cn,real-ip
     - RULE-SET,game@cn,real-ip
 
-    - RULE-SET,apple-intelligence,fake-ip
     - RULE-SET,ai,fake-ip
     - RULE-SET,streaming,fake-ip
     - RULE-SET,telegram,fake-ip
@@ -91,10 +90,11 @@ dns:
   nameserver-policy:
     'rule-set:connectivity-check,private': [system]
     'rule-set:reject': [rcode://success]
-    'rule-set:apple-intelligence': *proxy_dns
-    'rule-set:ai@cn,apple@cn,apple-services,google@cn,microsoft@cn,game@cn,neteasemusic,direct,domestic':
+    'rule-set:ai@cn,google@cn,microsoft@cn,game@cn': &domestic_dns
       - 'https://dns.alidns.com/dns-query#DIRECT'
       - 'https://doh.pub/dns-query#DIRECT'
+    'rule-set:ai': *proxy_dns
+    'rule-set:apple@cn,apple-services,neteasemusic,direct,domestic': *domestic_dns
 
 sniffer:
   enable: true
@@ -152,7 +152,6 @@ rule-providers:
   ai@cn:          {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai@cn.mrs,           path: ./rules/ai@cn.mrs}
   ai@ip:               {<<: *mi, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-ai@ip.mrs, path: ./rules/ai@ip.mrs}
   apple:          {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs,           path: ./rules/apple.mrs}
-  apple-intelligence:  {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-apple_intelligence.mrs, path: ./rules/apple-intelligence.mrs}
   apple-services:      {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-apple_services.mrs, path: ./rules/apple-services.mrs}
   apple@cn:       {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple@cn.mrs,        path: ./rules/apple@cn.mrs}
   cdn:            {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/cdn.mrs,             path: ./rules/cdn.mrs}
@@ -202,7 +201,6 @@ rules:
   - RULE-SET,microsoft@cn,DIRECT
   - RULE-SET,game@cn,DIRECT
 
-  - RULE-SET,apple-intelligence,AI
   - RULE-SET,ai,AI
   - RULE-SET,streaming,Streaming
   - RULE-SET,telegram,Proxy

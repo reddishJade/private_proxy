@@ -15,7 +15,6 @@ rules:
   - RULE-SET,microsoft@cn,DIRECT
   - RULE-SET,game@cn,DIRECT
 
-  - RULE-SET,apple-intelligence,AI
   - RULE-SET,ai,AI
   - RULE-SET,streaming,Streaming
   - RULE-SET,telegram,Proxy
@@ -82,13 +81,6 @@ rule-providers:
     interval: 43200
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs
     path: ./rules/apple.mrs
-  apple-intelligence:
-    type: http
-    format: mrs
-    behavior: domain
-    interval: 43200
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-apple_intelligence.mrs
-    path: ./rules/apple-intelligence.mrs
   apple-services:
     type: http
     format: mrs

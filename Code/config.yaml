@@ -17,6 +17,11 @@
       url: "https://ruleset.skk.moe/Clash/non_ip/ai.txt"
       format: txt
       behavior: classical
+    skk_apple_intelligence:
+      type: http
+      url: "https://ruleset.skk.moe/Clash/non_ip/apple_intelligence.txt"
+      format: txt
+      behavior: classical
     bett_category_ai:
       type: http
       url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/category-ai-!cn.yaml"
