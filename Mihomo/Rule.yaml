@@ -32,6 +32,7 @@ rules:
   - RULE-SET,microsoft,Proxy
 
   - RULE-SET,direct,DIRECT
+  - RULE-SET,google,Proxy
   - RULE-SET,proxy,Proxy
   - RULE-SET,domestic,DIRECT
 
@@ -186,6 +187,13 @@ rule-providers:
     interval: 43200
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games@ip.mrs
     path: ./rules/game@ip.mrs
+  google:
+    type: http
+    format: mrs
+    behavior: domain
+    interval: 43200
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.mrs
+    path: ./rules/google.mrs
   google@cn:
     type: http
     format: mrs

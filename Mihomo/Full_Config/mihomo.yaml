@@ -73,6 +73,7 @@ dns:
     - RULE-SET,microsoft,fake-ip
 
     - RULE-SET,direct,real-ip
+    - RULE-SET,google,fake-ip
     - RULE-SET,proxy,fake-ip
     - RULE-SET,domestic,real-ip
     - MATCH,fake-ip
@@ -166,6 +167,7 @@ rule-providers:
   game:           {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games.mrs,           path: ./rules/game.mrs}
   game@cn:        {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games@cn.mrs,        path: ./rules/game@cn.mrs}
   game@ip:             {<<: *mi, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games@ip.mrs, path: ./rules/game@ip.mrs}
+  google:         {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.mrs, path: ./rules/google.mrs}
   google@cn:           {<<: *md, url: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/google-cn.mrs, path: ./rules/google@cn.mrs}
   microsoft:      {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft.mrs,       path: ./rules/microsoft.mrs}
   microsoft@cn:   {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft@cn.mrs,    path: ./rules/microsoft@cn.mrs}
@@ -217,6 +219,7 @@ rules:
   - RULE-SET,microsoft,Proxy
 
   - RULE-SET,direct,DIRECT
+  - RULE-SET,google,Proxy
   - RULE-SET,proxy,Proxy
   - RULE-SET,domestic,DIRECT
 
