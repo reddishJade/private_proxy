@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-03 21:56:38（北京时间）
-# 规则数量: 3516
+# 更新时间: 2026-12-06 12:27:21（北京时间）
+# 规则数量: 3526
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -185,6 +185,7 @@ payload:
   - bytp-speedtest-1.123.net
   - ca00svp-speed11.svc.tds.net
   - cbpuspeed.aspensmart.net
+  - cellular-st.pttnz.com
   - cesu-hz.zjtelecom.com.cn
   - cesu-nb.zjtelecom.com.cn
   - ch1.chtm.hinet.net
@@ -255,6 +256,7 @@ payload:
   - dtmd-tc.wsqm.telekom-dienste.de
   - duliajan-speedtest.arrowebonline.com
   - duncan1.cabospeed.com
+  - dus-rtr1.guwin.us
   - dus.wsqm.telekom-dienste.de
   - east-speedtest.frontiernetworks.ca
   - edgemark-chi.cust.edgemark.io
@@ -294,6 +296,7 @@ payload:
   - gay1speedtest.turktelekom.com.tr
   - gd-speedtest.homeplus.net.tw
   - gh-speedtest.homeplus.net.tw
+  - gigagpon.giganet.com.tr
   - gigenet.tstt.net.tt
   - gisho.work
   - glconnect.brsserver.com.br
@@ -333,6 +336,7 @@ payload:
   - hs14.aratwifi.com.tr
   - hv1.juce.ca
   - iad-eqx10-ookla-1.99.network
+  - iad-rtr1.guwin.us
   - ihgtelecom.brsserver.com.br
   - imrteixeira.brsserver.com.br
   - ind-nperf.verizon.net
@@ -348,6 +352,7 @@ payload:
   - istanbul.sth.tr
   - itanetwork.brsserver.com.br
   - ivry.testdebit.info
+  - ixr01.ams.guwin.us
   - izm1speedtest.turktelekom.com.tr
   - izmit-speed.tbtnet.com.tr
   - jldrooklaspeed1.jioconnect.com
@@ -436,6 +441,7 @@ payload:
   - lnx01.smtns.net
   - lon-hex-speedtest.cloudconnx.net
   - lon-ix1-tptest1.31173.se
+  - lon-rtr1.guwin.us
   - lon.as214402.net
   - los-angeles-speedtest.reliablesite.net
   - lsanca-speedtest-ookla-02.st.charter.com
@@ -528,6 +534,7 @@ payload:
   - ny1.ocean.host
   - ny2-speedtest.tier.net
   - ny3-speedtest.tier.net
+  - nyc.speedtest.flavius.cloud
   - nyc01.screenshot.download
   - nyc1-speedtest.webnx.com
   - nycmetro-speedtest.reliablesite.net
@@ -1682,6 +1689,7 @@ payload:
   - speedtest.dakshbroadband.com
   - speedtest.dal.hivelocity.net
   - speedtest.dal1.nitelusa.net
+  - speedtest.dallas.xiber.net
   - speedtest.dashcloudly.com
   - speedtest.datafex.com.tr
   - speedtest.dataspindle.com
@@ -2178,6 +2186,7 @@ payload:
   - speedtest.northernaccess.de
   - speedtest.norwoodlight.com
   - speedtest.novateldigital.com
+  - speedtest.novatelekom.com.tr
   - speedtest.nrbn.ca
   - speedtest.nrflvaaa.metronetinc.com
   - speedtest.nsxt.eu
@@ -3495,6 +3504,7 @@ payload:
   - wa01svp-speed11.svc.tds.net
   - warp.cronon.net
   - warsaw.netia.pl
+  - waw-rtr1.guwin.us
   - wd-speedtest.homeplus.net.tw
   - web01.onthepixel.net
   - wellington-speedtest.connectwithusa.com
