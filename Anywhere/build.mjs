@@ -1,4 +1,4 @@
-import {readFile,mkdir,writeFile} from "node:fs/promises";
+import {readFile,mkdir,writeFile,readdir} from "node:fs/promises";
 import {isIP} from "node:net";
 import {createHash} from "node:crypto";
 import {resolve} from "node:path";
@@ -30,6 +30,13 @@ function parse(s, source, item) {
      if(line.startsWith("+."))put(2,line.slice(2));
      else if(line.startsWith("*." )||line.startsWith(".")){stats.unsupported++}
      else put(2,line,true);
+   }else if(source.format==="arrs"){
+     if(/^\d,\s*/.test(line)){
+       const kind=Number(line[0]),value=line.slice(2).trim();
+       if(kind===0||kind===1||kind===2)put(kind,value);
+       else if(kind===3&&value)rows.add("3, "+value.toLowerCase());
+       else stats.unsupported++;
+     }
    }else if(source.format==="domainset"){
      if(line.startsWith("."))put(2,line.slice(1));
      else if(line.startsWith("+."))put(2,line.slice(2));
@@ -59,41 +66,56 @@ function compile(item, inputs){
  const all=new Set(), reports=[];
  for(let i=0;i<inputs.length;i++){
    const {rows,stats}=parse(inputs[i],item.sources[i],item);
-   if(rows.size===0)throw Error(item.id+" empty source "+(item.sources[i].path||item.sources[i].url||"manual"));
+   if(rows.size===0&&!item.allowEmptySource)throw Error(item.id+" empty source "+(item.sources[i].path||item.sources[i].url||"manual"));
    for(const row of rows)all.add(row);
    reports.push({...stats,accepted:rows.size,source:item.sources[i].origin||item.sources[i].url,path:item.sources[i].path||null});
  }
  for(const value of item.add||[])all.add("2, "+value);
- if(all.size===0||all.size>100000)throw Error(item.id+" invalid count "+all.size);
+ if(all.size===0&&!item.allowEmptySource)throw Error(item.id+" invalid count "+all.size);
  return {item,all,reports};
 }
 
 function finalize(compiled){
- const byId=new Map(compiled.map(x=>[x.item.id,x]));
- for(const c of compiled){
-   for(const other of c.item.subtract||[]){
-     for(const row of byId.get(other).all)c.all.delete(row);
-   }
+ const byId=new Map(compiled.map(c=>[c.item.id,c.item]));
+ const index=new Map(),duplicates=[],conflicts=[],byPair={};
+ let duplicateCount=0,conflictCount=0;
+ function tally(key){byPair[key]=(byPair[key]||0)+1}
+ for(const c of compiled)for(const row of c.all){
+   const old=index.get(row);
+   if(!old)index.set(row,c.item.id);
+   else if(Array.isArray(old))old.push(c.item.id);
+   else index.set(row,[old,c.item.id]);
  }
- const index=new Map();
- for(const c of compiled)for(const row of c.all){if(!index.has(row))index.set(row,[]);index.get(row).push(c.item.id)}
- const duplicates=[];
- for(const [row,ids] of index)if(ids.length>1)duplicates.push({row,ids});
- const conflicts=[];
- for(const c of compiled){
-   for(const row of c.all){
-     if(!row.startsWith("2, "))continue;
-     let domain=row.slice(3);
-     while(domain.includes(".")){
-       domain=domain.slice(domain.indexOf(".")+1);
-       for(const other of index.get("2, "+domain)||[]){
-         const p=byId.get(other).item.policy;
-         if(other!==c.item.id && p!==c.item.policy)conflicts.push({narrow:c.item.id,domain:row.slice(3),broad:other,suffix:domain});
-       }
+ for(const [row,ids] of index)if(Array.isArray(ids)){
+   duplicateCount++;if(duplicates.length<2000)duplicates.push({row,ids});
+   for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++)tally("duplicate: "+[ids[i],ids[j]].sort().join(" / "));
+ }
+ for(const c of compiled)for(const row of c.all){
+   if(!row.startsWith("2, "))continue;
+   let domain=row.slice(3);
+   while(domain.includes(".")){
+     domain=domain.slice(domain.indexOf(".")+1);
+     const matches=index.get("2, "+domain);
+     if(!matches)continue;
+     for(const other of Array.isArray(matches)?matches:[matches]){
+       if(other===c.item.id||byId.get(other).policy===c.item.policy)continue;
+       conflictCount++;tally("suffix: "+c.item.id+" / "+other);
+       if(conflicts.length<2000)conflicts.push({narrow:c.item.id,domain:row.slice(3),broad:other,suffix:domain});
      }
    }
  }
- return {duplicates,conflicts};
+ return {duplicateCount,conflictCount,byPair,duplicates,conflicts,samplesLimitedTo:2000,limitations:"Exact-pattern and domain-suffix audit only. No IP containment, keyword collision or real-traffic testing."};
+}
+
+function splitSet(c){
+ const sorted=[...c.all].sort(),limit=100000;
+ if(sorted.length<=limit)return [c];
+ const result=[],parts=Math.ceil(sorted.length/limit);
+ for(let i=0;i<sorted.length;i+=limit){
+   const part=i/limit+1,id=part===1?c.item.id:c.item.id+"-"+part;
+   result.push({item:{...c.item,id,parent:c.item.id,part,parts,description:c.item.description+"（分片 "+part+"/"+parts+"；完整集合须导入所有分片）"},all:new Set(sorted.slice(i,i+limit)),reports:c.reports});
+ }
+ return result;
 }
 
 function ruleFile(c){
@@ -112,7 +134,9 @@ function selftest(){
  const y=parse("example.com\nfull:api.example.com @telemetry\ninclude:other\nregexp:foo",{format:"v2"},{widen:true});
  if(y.rows.size!==1||y.stats.telemetry!==1||y.stats.unsupported!==2)throw Error("v2 test failed");
  const a={item:{id:"a",policy:"DIRECT"},all:new Set(["2, example.com"])},b={item:{id:"b",policy:"PROXY"},all:new Set(["2, api.example.com"])};
- if(finalize([a,b]).conflicts.length!==1)throw Error("conflict test failed");
+ if(finalize([a,b]).conflictCount!==1)throw Error("conflict test failed");
+ const big={item:{id:"Big",description:"test"},all:new Set(Array.from({length:100001},(_,i)=>"2, "+i+".example")),reports:[]};
+ const parts=splitSet(big);if(parts.length!==2||parts[0].all.size!==100000||parts[1].all.size!==1||parts[1].item.id!=="Big-2")throw Error("split test failed");
  return true;
 }
 
@@ -120,7 +144,21 @@ selftest();
 if(process.argv.includes("--test")){ console.log("Converter self-tests passed");process.exit(0); }
 const root=resolve(import.meta.dirname,"..");
 const target=resolve(process.argv[2]||"Anywhere/dist");
-const catalog=JSON.parse(await readFile(resolve(root,"Anywhere/catalog.json"),"utf8"));
+const config=JSON.parse(await readFile(resolve(root,"Anywhere/catalog.json"),"utf8"));
+const files=(await readdir(resolve(root,"Mihomo/Provider"))).filter(x=>/^skk-.*\.yaml$/.test(x)).sort();
+const grouped=new Map(),unavailable=[];
+for(const file of files){
+ const stem=file.slice(4,-5).replace(/@ip$/,"");
+ if(config.exclude.includes(stem))continue;
+ const group=config.merge[stem]||stem;
+ if(!grouped.has(group))grouped.set(group,[]);
+ grouped.get(group).push({path:"Mihomo/Provider/"+file,format:"yaml",origin:"https://ruleset.skk.moe/ (Code/skk_ruleset.py → "+file+")"});
+}
+for(const k of ["apple_cdn","microsoft_cdn","domestic","telegram","reject"])if(!grouped.has(k))throw Error("Missing SKK provider "+k);
+const catalog=[...grouped].map(([stem,sources])=>{
+ const [group,policy,description,optional]=config.metadata[stem]||(stem.startsWith("stream_")?["媒体","PROXY","Sukka 地区流媒体："+stem,true]:["Sukka 其他","OPTIONAL","Sukka 原始分类："+stem,true]);
+ return {id:config.names[stem]||stem,group,policy,description,optional,sources,widen:true,allowSingle:stem==="lan",allowEmptySource:true,family:"Sukka",upstreamName:stem};
+}).concat(config.supplements.map(x=>({...x,family:"原 Hub"})));
 async function load(source){
  if(source.values)return source.values.join("\n");
  if(source.path)return readFile(resolve(root,source.path),"utf8");
@@ -139,21 +177,29 @@ const compiled=[];
 for(const item of catalog){
  const inputs=await Promise.all(item.sources.map(load));
  const c=compile(item,inputs);
+ if(!c.all.size){unavailable.push({id:item.id,reason:"无可表示的路由条目"});continue;}
  for(let i=0;i<inputs.length;i++)c.reports[i].sha256=createHash("sha256").update(inputs[i]).digest("hex");
  for(const row of c.all)if(/^[01], /.test(row)){const [ip,prefix]=row.slice(3).split("/");if(isIP(ip)!==(row[0]==="0"?4:6))throw Error(item.id+" invalid IP "+row);}
  compiled.push(c);
 }
 const audit=finalize(compiled);
-for(const c of compiled){if(!c.all.size||c.all.size>100000)throw Error("Bad rule count: "+c.item.id);}
+for(const c of compiled){if(!c.all.size||(c.item.external&&c.all.size>100000))throw Error("Bad rule count: "+c.item.id);}
 await mkdir(resolve(target,"Rules"),{recursive:true});
 const rows=[];
-for(const c of compiled){
- const body=ruleFile(c);
- await writeFile(resolve(target,"Rules",c.item.id+".arrs"),body);
- rows.push({...c.item,count:c.all.size,reports:c.reports,sha256:createHash("sha256").update(body).digest("hex")});
+for(const original of compiled){
+ if(original.item.external){
+   rows.push({...original.item,count:original.all.size,reports:original.reports,sha256:original.reports[0].sha256,countNote:"构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"});
+   continue;
+ }
+ for(const c of splitSet(original)){
+   const body=ruleFile(c);
+   await writeFile(resolve(target,"Rules",c.item.id+".arrs"),body);
+   rows.push({...c.item,count:c.all.size,reports:c.reports,sha256:createHash("sha256").update(body).digest("hex")});
+ }
 }
+await writeFile(resolve(target,"unavailable.json"),JSON.stringify({excluded:config.exclude,unavailable},null,2)+"\n");
 await writeFile(resolve(target,"catalog.json"),JSON.stringify(rows,null,2)+"\n");
 await writeFile(resolve(target,"audit.json"),JSON.stringify(audit,null,2)+"\n");
 await writeFile(resolve(target,"index.html"),await readFile(resolve(root,"Anywhere/index.html")));
 await writeFile(resolve(target,".nojekyll"),"");
-console.log("Built",rows.length,"sets; duplicate patterns:",audit.duplicates.length,"cross-policy suffix overlaps:",audit.conflicts.length);
+console.log("Built",rows.length,"sets; duplicate patterns:",audit.duplicateCount,"cross-policy suffix overlaps:",audit.conflictCount);

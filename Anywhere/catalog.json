@@ -1,410 +1,332 @@
-[
-  {
-    "id": "LAN",
-    "group": "基础",
-    "policy": "DIRECT",
-    "description": "私有网络、局域网和本地服务；不代理内网。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-lan.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/lan.txt"
-      },
-      {
-        "path": "Mihomo/Provider/private@ip.yaml",
-        "format": "yaml",
-        "origin": "Code/config.yaml#private@ip"
-      }
-    ],
-    "allowSingle": true,
-    "widen": true
+{
+  "exclude": [
+    "sogouinput",
+    "neteasemusic",
+    "clash_fake_ip_filter",
+    "reject-url-regex"
+  ],
+  "merge": {
+    "china_ip_ipv6": "china_ip"
   },
-  {
-    "id": "ChinaDomain",
-    "group": "地区",
-    "policy": "DIRECT",
-    "description": "国内服务：社区 GEOLOCATION-CN 与 Sukka 人工维护集合。保守地跳过仅能精确匹配的 GeoSite 条目。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-cn.yaml",
-        "format": "yaml"
-      },
-      {
-        "path": "Mihomo/Provider/skk-domestic.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/domestic.txt"
-      }
+  "names": {
+    "lan": "LAN",
+    "domestic": "ChinaDomain",
+    "china_ip": "ChinaIP",
+    "apple_cn": "AppleCN",
+    "apple_cdn": "AppleCDN",
+    "apple_services": "AppleServices",
+    "apple_intelligence": "AppleIntelligence",
+    "microsoft": "MicrosoftServices",
+    "microsoft_cdn": "MicrosoftCDN",
+    "telegram": "Telegram",
+    "reject": "Reject",
+    "teleproto": "Teleproto"
+  },
+  "metadata": {
+    "lan": [
+      "基础",
+      "DIRECT",
+      "Sukka 局域网域名和 IP。",
+      false
+    ],
+    "domestic": [
+      "地区",
+      "DIRECT",
+      "Sukka 人工维护国内服务。",
+      false
+    ],
+    "china_ip": [
+      "地区",
+      "DIRECT",
+      "Sukka 中国 IPv4 + IPv6。",
+      false
+    ],
+    "direct": [
+      "地区",
+      "DIRECT",
+      "Sukka 额外直连规则。",
+      false
+    ],
+    "domestic_cdn": [
+      "地区",
+      "DIRECT",
+      "Sukka 国内 CDN。",
+      false
+    ],
+    "global": [
+      "地区",
+      "PROXY",
+      "境外服务兜底；默认代理时通常无需导入。",
+      true
+    ],
+    "apple_cn": [
+      "Apple",
+      "DIRECT",
+      "中国区 Apple 服务。",
+      false
+    ],
+    "apple_cdn": [
+      "Apple",
+      "DIRECT",
+      "Apple CDN 与系统更新。",
+      false
+    ],
+    "apple_services": [
+      "Apple",
+      "OPTIONAL",
+      "Apple 基础服务，包含域名和 IP。",
+      true
+    ],
+    "apple_intelligence": [
+      "Apple",
+      "PROXY",
+      "Apple Intelligence 专项。",
+      true
+    ],
+    "icloud_private_relay": [
+      "Apple",
+      "OPTIONAL",
+      "iCloud Private Relay，按需。",
+      true
+    ],
+    "microsoft": [
+      "Microsoft",
+      "OPTIONAL",
+      "微软基础服务；含共享 CDN，按需。",
+      true
+    ],
+    "microsoft_cdn": [
+      "Microsoft",
+      "DIRECT",
+      "Windows、Office、VS Code 等微软 CDN。",
+      false
+    ],
+    "ai": [
+      "AI",
+      "PROXY",
+      "Sukka 聚合 AI；与独立专项有重叠，按需。",
+      true
+    ],
+    "telegram": [
+      "通信",
+      "PROXY",
+      "Sukka Telegram 域名与 IP。",
+      false
+    ],
+    "teleproto": [
+      "通信",
+      "PROXY",
+      "Telegram IP 专项；与 Telegram 二选一。",
+      true
+    ],
+    "cdn": [
+      "网络",
+      "OPTIONAL",
+      "通用 CDN，按需选择。",
+      true
+    ],
+    "download": [
+      "网络",
+      "OPTIONAL",
+      "通用下载，按需选择。",
+      true
+    ],
+    "game-download": [
+      "游戏",
+      "OPTIONAL",
+      "游戏下载及更新。",
+      true
+    ],
+    "speedtest": [
+      "网络",
+      "OPTIONAL",
+      "测速服务。",
+      true
+    ],
+    "cloudmounter": [
+      "网络",
+      "OPTIONAL",
+      "CloudMounter 专项。",
+      true
+    ],
+    "gitlab": [
+      "开发",
+      "PROXY",
+      "GitLab 专项。",
+      true
+    ],
+    "reject": [
+      "拦截",
+      "REJECT",
+      "Sukka 主广告拦截，按需导入所有分片。",
+      true
+    ],
+    "reject-drop": [
+      "拦截",
+      "REJECT",
+      "Sukka DROP 集合；Anywhere REJECT 与 DROP 不完全等价。",
+      true
+    ],
+    "reject-no-drop": [
+      "拦截",
+      "REJECT",
+      "Sukka no-drop 集合；Anywhere REJECT 与原行为不完全等价。",
+      true
+    ],
+    "reject_extra": [
+      "拦截",
+      "REJECT",
+      "Sukka 扩展拦截，体积大。",
+      true
+    ],
+    "reject_phishing": [
+      "拦截",
+      "REJECT",
+      "Sukka 钓鱼域名拦截。",
+      true
+    ],
+    "stream": [
+      "媒体",
+      "PROXY",
+      "Sukka 流媒体聚合；与地区或独立媒体规则重叠。",
+      true
     ]
   },
-  {
-    "id": "ChinaIP",
-    "group": "地区",
-    "policy": "DIRECT",
-    "description": "Sukka 中国大陆 IPv4/IPv6；仅用于纯 IP 和允许解析的 IP 回退。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-china_ip@ip.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/ip/china_ip.txt"
-      },
-      {
-        "path": "Mihomo/Provider/skk-china_ip_ipv6@ip.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/ip/china_ip_ipv6.txt"
-      }
-    ]
-  },
-  {
-    "id": "AppleCN",
-    "group": "Apple",
-    "policy": "DIRECT",
-    "description": "中国区 iCloud、地图与定位服务。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-apple_cn.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt"
-      }
-    ],
-    "widen": true
-  },
-  {
-    "id": "AppleCDN",
-    "group": "Apple",
-    "policy": "DIRECT",
-    "description": "下载、更新和静态资源；补齐原 Hub 废弃的 CDN 地址。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-apple_cdn.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt"
-      }
-    ],
-    "widen": true
-  },
-  {
-    "id": "AppleServices",
-    "group": "Apple",
-    "policy": "OPTIONAL",
-    "description": "Apple 基础服务兜底；默认不导入，确有直连或固定出口需求再设置。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-apple_services.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt"
-      }
-    ],
-    "optional": true
-  },
-  {
-    "id": "AppleIntelligence",
-    "group": "Apple",
-    "policy": "PROXY",
-    "description": "Apple Intelligence 专项；需要时固定地区，规则无法解除账号/设备限制。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-apple_intelligence.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/apple_intelligence.txt"
-      }
-    ],
-    "widen": true,
-    "optional": true
-  },
-  {
-    "id": "AppleTV",
-    "group": "Apple",
-    "policy": "PROXY",
-    "description": "Apple TV 仅在需要独立媒体出口时导入。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppleTV/AppleTV.list",
-        "format": "classical"
-      }
-    ],
-    "widen": true,
-    "optional": true
-  },
-  {
-    "id": "AppleNews",
-    "group": "Apple",
-    "policy": "PROXY",
-    "description": "Apple News 地区服务。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppleNews/AppleNews.list",
-        "format": "classical"
-      }
-    ],
-    "widen": true,
-    "optional": true
-  },
-  {
-    "id": "TestFlight",
-    "group": "Apple",
-    "policy": "PROXY",
-    "description": "TestFlight 独立代理仅在直连不佳时启用。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TestFlight/TestFlight.list",
-        "format": "classical"
-      }
-    ],
-    "widen": true,
-    "optional": true
-  },
-  {
-    "id": "MicrosoftCN",
-    "group": "Microsoft",
-    "policy": "DIRECT",
-    "description": "世纪互联、中国区云服务等；使用仓库现有 microsoft@cn，扣除独立 CDN 中相同的规则。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/microsoft@cn.yaml",
-        "format": "yaml",
-        "origin": "Code/config.yaml#microsoft@cn"
-      }
-    ],
-    "widen": true,
-    "subtract": [
-      "MicrosoftCDN"
-    ]
-  },
-  {
-    "id": "MicrosoftCDN",
-    "group": "Microsoft",
-    "policy": "DIRECT",
-    "description": "Windows、Office、VS Code、Visual Studio 等更新下载，避免消耗代理流量。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-microsoft_cdn.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt"
-      }
-    ],
-    "widen": true
-  },
-  {
-    "id": "MicrosoftServices",
-    "group": "Microsoft",
-    "policy": "OPTIONAL",
-    "description": "Sukka 微软基础服务；剔除通用 CDN 后缀。不建议整体指定，按需导入。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-microsoft.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt"
-      }
-    ],
-    "optional": true,
-    "exclude": [
-      "edgesuite.net",
-      "edgekey.net",
-      "akadns.net",
-      "akamai.net",
-      "akamaihd.net",
-      "azureedge.net",
-      "azure.com",
-      "cloudfront.net",
-      "trafficmanager.net",
-      "windows.net"
-    ]
-  },
-  {
-    "id": "OneDrive",
-    "group": "Microsoft",
-    "policy": "OPTIONAL",
-    "description": "同步和文件传输可独立测试直连/代理；不使用模糊关键词。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list",
-        "format": "classical"
-      }
-    ],
-    "widen": true,
-    "optional": true,
-    "add": [
-      "1drv.ms"
-    ]
-  },
-  {
-    "id": "MicrosoftCopilot",
-    "group": "Microsoft",
-    "policy": "PROXY",
-    "description": "仅专属入口；不劫持 OpenAI、GitHub、Bing 整站。共用身份认证依靠默认出口。",
-    "sources": [
-      {
-        "values": [
-          "copilot.microsoft.com",
-          "copilot.cloud.microsoft",
-          "copilotstudio.microsoft.com",
-          "sydney.bing.com"
-        ],
-        "format": "manual",
-        "origin": "https://support.microsoft.com/copilot"
-      }
-    ],
-    "optional": true
-  },
-  {
-    "id": "Google",
-    "group": "Google",
-    "policy": "OPTIONAL",
-    "description": "Google 常用核心域名兜底；有固定出口需求才导入，默认代理无需重复。",
-    "sources": [
-      {
-        "values": [
-          "google.com",
-          "googleapis.com",
-          "gstatic.com",
-          "googleusercontent.com",
-          "gmail.com",
-          "googlemail.com",
-          "googlesource.com",
-          "google.co.jp",
-          "google.com.hk",
-          "google.co.uk"
-        ],
-        "format": "manual",
-        "origin": "https://github.com/v2fly/domain-list-community/blob/master/data/google"
-      }
-    ],
-    "optional": true
-  },
-  {
-    "id": "YouTube",
-    "group": "Google",
-    "policy": "PROXY",
-    "description": "视频传输独立出口；不使用 youtube 关键词，不包含共享的 gvt2.com。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list",
-        "format": "classical"
-      }
-    ],
-    "widen": true,
-    "exclude": [
-      "gvt2.com"
-    ]
-  },
-  {
-    "id": "GitHub",
-    "group": "开发",
-    "policy": "PROXY",
-    "description": "代码托管、Release、容器镜像；排除通用 npm 与 Copilot 根域名。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list",
-        "format": "classical"
-      }
-    ],
-    "widen": true,
-    "exclude": [
-      "npmjs.org",
-      "npmjs.com",
-      "githubcopilot.com",
-      "copilot-proxy.githubusercontent.com",
-      "copilot-workspace.githubnext.com",
-      "githubnext.com"
-    ]
-  },
-  {
-    "id": "GitHubCopilot",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "Copilot 专有域名；api.github.com 仍属于 GitHub，共用认证无法完全分离。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/github-copilot",
-        "format": "v2"
-      }
-    ],
-    "widen": true
-  },
-  {
-    "id": "ChatGPT",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "OpenAI / ChatGPT / Codex 专属入口；不纳入第三方共享认证、支付、遥测域名。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
-        "format": "v2"
-      }
-    ],
-    "widen": true,
-    "add": [
-      "chatgpt.livekit.cloud",
-      "chat.openai.com.cdn.cloudflare.net",
-      "openai-api.arkoselabs.com"
-    ]
-  },
-  {
-    "id": "Claude",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "Anthropic / Claude Code 专用域名，排除共享分析和 MCP 通用生态。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic",
-        "format": "v2"
-      }
-    ],
-    "widen": true,
-    "add": [
-      "anthropic.auth0.com",
-      "anthropic.com.cdn.cloudflare.net"
-    ]
-  },
-  {
-    "id": "Gemini",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "Google AI、NotebookLM、AI Studio、Antigravity；不将 Google 整站设为 AI。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
-        "format": "v2"
-      }
-    ],
-    "widen": true,
-    "add": [
-      "antigravity.google",
-      "antigravity.googleapis.com",
-      "antigravity-pa.googleapis.com",
-      "antigravity-unleash.goog"
-    ]
-  },
-  {
-    "id": "Telegram",
-    "group": "通信",
-    "policy": "PROXY",
-    "description": "Telegram 专属域名与 IP；适合长连接独立出口。",
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-telegram.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/non_ip/telegram.txt"
-      },
-      {
-        "path": "Mihomo/Provider/skk-telegram@ip.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/Clash/ip/telegram.txt"
-      }
-    ],
-    "widen": true
-  },
-  {
-    "id": "Reject",
-    "group": "基础",
-    "policy": "REJECT",
-    "description": "可选广告拦截；保守使用 AWAvenue 而非百万级聚合集，不与内置 ADBlock 叠加。",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list",
-        "format": "domainset"
-      }
-    ],
-    "optional": true
-  }
-]
+  "supplements": [
+    {
+      "id": "GitHub",
+      "group": "开发",
+      "policy": "PROXY",
+      "description": "原 Hub GitHub 专项；代码托管及容器仓库。",
+      "optional": false,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "YouTube",
+      "group": "媒体",
+      "policy": "PROXY",
+      "description": "原 Hub YouTube 专项；独立视频出口。",
+      "optional": false,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "ChatGPT",
+      "group": "AI",
+      "policy": "PROXY",
+      "description": "原 Hub OpenAI / ChatGPT / Codex 专项。",
+      "optional": false,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "Claude",
+      "group": "AI",
+      "policy": "PROXY",
+      "description": "原 Hub Anthropic / Claude Code 专项。",
+      "optional": false,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "Gemini",
+      "group": "AI",
+      "policy": "PROXY",
+      "description": "原 Hub Google AI / AI Studio / Antigravity 专项。",
+      "optional": false,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "Grok",
+      "group": "AI",
+      "policy": "OPTIONAL",
+      "description": "xAI / Grok；先测试直连，需要时再设代理，不预设大陆可达性。",
+      "optional": true,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "Muse",
+      "group": "AI",
+      "policy": "PROXY",
+      "description": "原 Hub Meta AI 专项。",
+      "optional": true,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "Google",
+      "group": "Google",
+      "policy": "OPTIONAL",
+      "description": "仅需要为 Google 固定出口时使用。",
+      "optional": true,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
+          "format": "arrs"
+        }
+      ]
+    },
+    {
+      "id": "OneDrive",
+      "group": "Microsoft",
+      "policy": "OPTIONAL",
+      "description": "根据实际上传下载性能选择直连或代理。",
+      "optional": true,
+      "external": true,
+      "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
+          "format": "arrs"
+        }
+      ]
+    }
+  ]
+}
