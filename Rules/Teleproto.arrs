@@ -1,0 +1,22 @@
+# NAME: Teleproto
+# DESCRIPTION: Telegram IP 专项；与 Telegram 二选一。
+# RULES: 14
+# RECOMMENDED: PROXY
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-teleproto@ip.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+name = Teleproto
+routing = 0
+
+0, 149.154.160.0/20
+0, 185.76.151.0/24
+0, 194.221.250.50/32
+0, 91.105.192.0/23
+0, 91.108.16.0/21
+0, 91.108.4.0/22
+0, 91.108.56.0/22
+0, 91.108.8.0/21
+0, 95.161.64.0/20
+1, 2001:67c:4e8::/48
+1, 2001:b28:f23c::/48
+1, 2001:b28:f23d::/48
+1, 2001:b28:f23f::/48
+1, 2a0a:f280::/32

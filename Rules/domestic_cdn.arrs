@@ -1,0 +1,53 @@
+# NAME: domestic_cdn
+# DESCRIPTION: Sukka 国内 CDN。
+# RULES: 45
+# RECOMMENDED: DIRECT
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=45; widened=19; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = domestic_cdn
+routing = 1
+
+2, 360buyimg.com
+2, ali-safety-video.acfun.cn
+2, alicdn.com
+2, alipayobjects.com
+2, app.jianguoyun.com
+2, biliimg.com
+2, bilivideo.com
+2, c.weixin.com
+2, cloud.tencent.com
+2, comet.jianguoyun.com
+2, fp.ps.netease.com
+2, goproxy.cn
+2, gtimg.com
+2, hdslb.com
+2, longcloud.weixin.com
+2, mediastatic.tencent-cloud.com
+2, music.126.net
+2, ntp.aliyun.com
+2, ntp1.aliyun.com
+2, ntp2.aliyun.com
+2, ntp3.aliyun.com
+2, ntp4.aliyun.com
+2, ntp5.aliyun.com
+2, ntp6.aliyun.com
+2, ntp7.aliyun.com
+2, qhimg.com
+2, qhimgs.com
+2, qhres.com
+2, qhres2.com
+2, qlogo.cn
+2, qpic.cn
+2, registry.npmmirror.com
+2, res.netease.com
+2, shangri-la.com
+2, shortcloud.weixin.com
+2, sinaimg.cn
+2, sinaimg.com
+2, szilinklong.weixin.com
+2, szilinkshort.weixin.com
+2, tbcdn.cn
+2, time.xtracloud.net
+2, tx-safety-video.acfun.cn
+2, video.qq.com
+2, www.weixin.com
+2, zhimg.com

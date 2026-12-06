@@ -1,0 +1,13 @@
+# NAME: stream_biliintl
+# DESCRIPTION: Sukka 地区流媒体：stream_biliintl
+# RULES: 5
+# RECOMMENDED: PROXY
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-stream_biliintl.yaml); accepted=5; widened=3; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+name = stream_biliintl
+routing = 0
+
+2, apm-misaka.biliapi.net
+2, bilibili.tv
+2, biliintl.com
+2, upos-bstar-mirrorakam.akamaized.net
+2, upos-bstar1-mirrorakam.akamaized.net

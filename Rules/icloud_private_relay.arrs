@@ -1,0 +1,14 @@
+# NAME: icloud_private_relay
+# DESCRIPTION: iCloud Private Relay，按需。
+# RULES: 6
+# RECOMMENDED: OPTIONAL
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-icloud_private_relay.yaml); accepted=6; widened=6; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = icloud_private_relay
+routing = 0
+
+2, canary.mask.apple-dns.net
+2, mask-api.icloud.com
+2, mask-canary.icloud.com
+2, mask-h2.icloud.com
+2, mask.apple-dns.net
+2, mask.icloud.com

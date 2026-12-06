@@ -1,0 +1,33 @@
+# NAME: stream_jp
+# DESCRIPTION: Sukka 地区流媒体：stream_jp
+# RULES: 25
+# RECOMMENDED: PROXY
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-stream_jp.yaml); accepted=25; widened=1; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = stream_jp
+routing = 0
+
+2, abema-tv.com
+2, abema.io
+2, abema.tv
+2, ameba.jp
+2, amebame.com
+2, amebaownd.com
+2, amebaowndme.com
+2, ameblo.jp
+2, dmc.nico
+2, dmm-extension.com
+2, dmm.co.jp
+2, dmm.com
+2, dokusho-ojikan.jp
+2, ds-linear-abematv.akamaized.net
+2, happyon.jp
+2, hayabusa.dev
+2, hayabusa.io
+2, hayabusa.media
+2, hjholdings.jp
+2, hulu.jp
+2, location-plus.nhk.jp
+2, nicovideo.jp
+2, socdm.com
+2, tver.jp
+2, winticket.jp

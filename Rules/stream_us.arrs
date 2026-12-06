@@ -1,0 +1,50 @@
+# NAME: stream_us
+# DESCRIPTION: Sukka 地区流媒体：stream_us
+# RULES: 42
+# RECOMMENDED: PROXY
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-stream_us.yaml); accepted=42; widened=14; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = stream_us
+routing = 0
+
+2, athome.fandango.com
+2, bcbolt446c5271-a.akamaihd.net
+2, cbsaavideo.com
+2, cbsi.com
+2, cbsi.live.ott.irdeto.com
+2, cbsivideo.com
+2, cbsplaylistserver.aws.syncbak.com
+2, cbsservice.aws.syncbak.com
+2, dashasiafox.akamaized.net
+2, disco-api.com
+2, discoveryplus.co.uk
+2, discoveryplus.com
+2, discoveryplus.in
+2, dnitv.com
+2, edge.api.brightcove.com
+2, encoretvb.com
+2, fox.com
+2, foxdcg.com
+2, foxplus.com
+2, happyon.jp
+2, hjholdings.jp
+2, hulu.com
+2, hulu.jp
+2, hulu.tv
+2, hulu.us
+2, huluim.com
+2, hulustream.com
+2, paramountplus.com
+2, peacocktv.com
+2, pluto.tv
+2, prod-api.crackle.com
+2, production-public.tubi.io
+2, sho.com
+2, showtime.com
+2, staticasiafox.akamaized.net
+2, theplatform.com
+2, tubi.tv
+2, tubitv.com
+2, uplynk.com
+2, vudu.com
+2, www.tubi.tv
+2, www.tubitv.com

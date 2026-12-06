@@ -1,0 +1,9 @@
+# NAME: gitlab
+# DESCRIPTION: GitLab 专项。
+# RULES: 1
+# RECOMMENDED: PROXY
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-gitlab.yaml); accepted=1; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = gitlab
+routing = 0
+
+2, gitlab.com

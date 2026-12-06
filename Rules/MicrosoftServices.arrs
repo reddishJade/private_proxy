@@ -1,8 +1,8 @@
 # NAME: MicrosoftServices
-# DESCRIPTION: Sukka 微软基础服务；剔除通用 CDN 后缀。不建议整体指定，按需导入。
-# RULES: 75
+# DESCRIPTION: 微软基础服务；含共享 CDN，按需。
+# RULES: 80
 # RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/Clash/non_ip/microsoft.txt; accepted=75; widened=0; exact skipped=0; unsupported=0; excluded=5; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft.yaml); accepted=80; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
 name = MicrosoftServices
 routing = 0
 
@@ -15,13 +15,16 @@ routing = 0
 2, asp.net
 2, aspnetcdn.com
 2, assets-yammer.com
+2, azure.com
 2, azure.net
+2, azureedge.net
 2, azurerms.com
 2, bing.com
 2, clarity.ms
 2, cloudapp.net
 2, cloudappsecurity.com
 2, docs.com
+2, edgesuite.net
 2, gfx.ms
 2, live.com
 2, live.net
@@ -68,11 +71,13 @@ routing = 0
 2, sway-cdn.com
 2, sway-extensions.com
 2, sway.com
+2, trafficmanager.net
 2, uservoice.com
 2, virtualearth.net
 2, visualstudio.com
 2, windows-ppe.net
 2, windows.com
+2, windows.net
 2, windowsazure.com
 2, windowsupdate.com
 2, wunderlist.com

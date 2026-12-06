@@ -1,0 +1,35 @@
+# NAME: reject-drop
+# DESCRIPTION: Sukka DROP 集合；Anywhere REJECT 与 DROP 不完全等价。
+# RULES: 27
+# RECOMMENDED: REJECT
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-reject-drop.yaml); accepted=27; widened=6; exact skipped=0; unsupported=2; excluded=0; telemetry=0; marker=1
+name = reject-drop
+routing = 2
+
+2, api.segment.io
+2, beacon.qq.com
+2, data.bilibili.com
+2, data.grammarly.com
+2, data.microsoft.com
+2, dataflow.biliapi.com
+2, easytomessage.com
+2, f-log-assistant.grammarly.io
+2, f-log-extension.grammarly.io
+2, femetrics.grammarly.io
+2, femetrics.qagr.io
+2, geo2.adobe.com
+2, gepush.com
+2, getui.com
+2, getui.net
+2, gnar.grammarly.com
+2, in.applicationinsights.azure.com
+2, jpush.cn
+2, jpush.io
+2, nom.telemetrydeck.com
+2, slackb.com
+2, stat.youpin.mi.com
+2, stats.grafana.org
+2, telemetry.mozilla.org
+2, trace.qq.com
+2, tracking.intl.miui.com
+2, tracking.miui.com

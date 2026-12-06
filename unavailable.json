@@ -1,0 +1,14 @@
+{
+  "excluded": [
+    "sogouinput",
+    "neteasemusic",
+    "clash_fake_ip_filter",
+    "reject-url-regex"
+  ],
+  "unavailable": [
+    {
+      "id": "cloudmounter",
+      "reason": "无可表示的路由条目"
+    }
+  ]
+}

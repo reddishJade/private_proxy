@@ -1,9 +1,9 @@
 # NAME: ChinaIP
-# DESCRIPTION: Sukka 中国大陆 IPv4/IPv6；仅用于纯 IP 和允许解析的 IP 回退。
+# DESCRIPTION: Sukka 中国 IPv4 + IPv6。
 # RULES: 5167
 # RECOMMENDED: DIRECT
-# SOURCE: https://ruleset.skk.moe/Clash/ip/china_ip.txt; accepted=3880; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
-# SOURCE: https://ruleset.skk.moe/Clash/ip/china_ip_ipv6.txt; accepted=1287; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3880; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml); accepted=1287; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
 name = ChinaIP
 routing = 1
 

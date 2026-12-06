@@ -1,11 +1,22 @@
 # NAME: AppleServices
-# DESCRIPTION: Apple 基础服务兜底；默认不导入，确有直连或固定出口需求再设置。
-# RULES: 16
+# DESCRIPTION: Apple 基础服务，包含域名和 IP。
+# RULES: 26
 # RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/Clash/non_ip/apple_services.txt; accepted=16; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml); accepted=16; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml); accepted=10; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
 name = AppleServices
 routing = 0
 
+0, 139.178.128.0/18
+0, 144.178.0.0/19
+0, 144.178.36.0/22
+0, 144.178.48.0/20
+0, 17.0.0.0/8
+0, 192.35.50.0/24
+0, 198.183.17.0/24
+0, 205.180.175.0/24
+0, 63.92.224.0/19
+0, 65.199.22.0/23
 2, aaplimg.com
 2, apple-cloudkit.com
 2, apple-dns.net

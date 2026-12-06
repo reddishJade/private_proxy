@@ -1,30 +1,23 @@
 # NAME: LAN
-# DESCRIPTION: 私有网络、局域网和本地服务；不代理内网。
-# RULES: 67
+# DESCRIPTION: Sukka 局域网域名和 IP。
+# RULES: 60
 # RECOMMENDED: DIRECT
-# SOURCE: https://ruleset.skk.moe/Clash/non_ip/lan.txt; accepted=49; widened=11; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
-# SOURCE: Code/config.yaml#private@ip; accepted=18; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan.yaml); accepted=49; widened=11; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
 name = LAN
 routing = 1
 
+0, 0.0.0.0/8
 0, 10.0.0.0/8
 0, 100.64.0.0/10
 0, 127.0.0.0/8
 0, 169.254.0.0/16
 0, 172.16.0.0/12
-0, 192.0.0.0/24
-0, 192.0.2.0/24
 0, 192.168.0.0/16
-0, 198.18.0.0/15
-0, 198.51.100.0/24
-0, 203.0.113.0/24
-0, 224.0.0.0/3
-1, 100::/64
-1, 2001:db8::/32
+0, 224.0.0.0/4
 1, ::1/128
 1, fc00::/7
 1, fe80::/10
-1, ff00::/8
 2, 10.in-addr.arpa
 2, 16.172.in-addr.arpa
 2, 168.192.in-addr.arpa

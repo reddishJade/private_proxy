@@ -1,8 +1,8 @@
 # NAME: AppleCDN
-# DESCRIPTION: 下载、更新和静态资源；补齐原 Hub 废弃的 CDN 地址。
+# DESCRIPTION: Apple CDN 与系统更新。
 # RULES: 159
 # RECOMMENDED: DIRECT
-# SOURCE: https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt; accepted=159; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cdn.yaml); accepted=159; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
 name = AppleCDN
 routing = 1
 

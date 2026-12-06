@@ -1,8 +1,8 @@
 # NAME: MicrosoftCDN
-# DESCRIPTION: Windows、Office、VS Code、Visual Studio 等更新下载，避免消耗代理流量。
+# DESCRIPTION: Windows、Office、VS Code 等微软 CDN。
 # RULES: 50
 # RECOMMENDED: DIRECT
-# SOURCE: https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt; accepted=50; widened=5; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft_cdn.yaml); accepted=50; widened=5; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
 name = MicrosoftCDN
 routing = 1
 
