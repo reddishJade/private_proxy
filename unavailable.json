@@ -8,11 +8,18 @@
     "reject-drop",
     "reject-no-drop",
     "reject_extra",
-    "reject_phishing"
+    "reject_phishing",
+    "ai",
+    "stream",
+    "streaming"
   ],
   "excludedPrefixes": [
     "reject-",
-    "reject_"
+    "reject_",
+    "stream_",
+    "stream-",
+    "streaming_",
+    "streaming-"
   ],
   "unavailable": [
     {

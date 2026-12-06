@@ -1,15 +1,7 @@
 {
-  "duplicateCount": 422,
-  "conflictCount": 1859,
+  "duplicateCount": 257,
+  "conflictCount": 1697,
   "byPair": {
-    "duplicate: ChatGPT / ai": 6,
-    "duplicate: Gemini / ai": 24,
-    "duplicate: Claude / ai": 5,
-    "duplicate: ai / global": 1,
-    "duplicate: Gemini / global": 1,
-    "duplicate: Grok / ai": 2,
-    "duplicate: ai / cdn": 1,
-    "duplicate: ChatGPT / cdn": 3,
     "duplicate: AppleCDN / AppleCN": 2,
     "duplicate: AppleCDN / speedtest": 1,
     "duplicate: Google / cdn": 4,
@@ -22,19 +14,12 @@
     "duplicate: Google / global": 11,
     "duplicate: GitHub / cdn": 3,
     "duplicate: GitHub / global": 5,
-    "duplicate: cdn / stream": 7,
+    "duplicate: ChatGPT / cdn": 3,
     "duplicate: YouTube / cdn": 1,
     "duplicate: YouTube / global": 3,
     "duplicate: Google / YouTube": 6,
     "duplicate: Claude / cdn": 1,
     "duplicate: ChinaDomain / cdn": 1,
-    "duplicate: cdn / stream_jp": 1,
-    "duplicate: stream / stream_jp": 22,
-    "duplicate: cdn / stream_hk": 2,
-    "duplicate: cdn / stream_tw": 2,
-    "duplicate: stream / stream_hk": 27,
-    "duplicate: stream / stream_tw": 29,
-    "duplicate: stream_hk / stream_tw": 12,
     "duplicate: OneDrive / cdn": 1,
     "duplicate: LAN / direct": 42,
     "duplicate: ChinaDomain / direct": 1,
@@ -49,34 +34,18 @@
     "duplicate: Muse / global": 1,
     "duplicate: ChatGPT / global": 4,
     "duplicate: MicrosoftServices / global": 4,
-    "duplicate: global / stream": 6,
-    "duplicate: global / stream_tw": 1,
+    "duplicate: Gemini / global": 1,
     "duplicate: global / speedtest": 2,
-    "duplicate: YouTube / stream": 8,
-    "duplicate: Google / stream": 2,
     "duplicate: MicrosoftServices / OneDrive": 3,
-    "duplicate: stream / stream_eu": 6,
-    "duplicate: stream / stream_biliintl": 5,
-    "duplicate: stream_biliintl / stream_hk": 5,
-    "duplicate: stream / stream_us": 39,
-    "duplicate: stream / stream_kr": 2,
-    "duplicate: stream_jp / stream_us": 3,
     "duplicate: Telegram / Teleproto": 14,
-    "suffix: ai / Google": 10,
     "suffix: AppleCDN / AppleServices": 110,
     "suffix: AppleCN / AppleServices": 6,
     "suffix: AppleIntelligence / AppleServices": 2,
     "suffix: cdn / global": 896,
     "suffix: cdn / ChinaDomain": 4,
-    "suffix: cdn / stream": 57,
-    "suffix: cdn / stream_eu": 7,
     "suffix: cdn / ChatGPT": 16,
     "suffix: cdn / GitHub": 4,
-    "suffix: cdn / stream_tw": 7,
-    "suffix: cdn / ai": 10,
     "suffix: cdn / Claude": 8,
-    "suffix: cdn / stream_us": 11,
-    "suffix: cdn / stream_jp": 16,
     "suffix: cdn / Telegram": 10,
     "suffix: cdn / AppleCDN": 1,
     "suffix: cdn / YouTube": 1,
@@ -88,7 +57,6 @@
     "suffix: download / global": 466,
     "suffix: download / ChinaDomain": 34,
     "suffix: download / GitHub": 4,
-    "suffix: download / ai": 3,
     "suffix: download / Claude": 2,
     "suffix: download / ChatGPT": 1,
     "suffix: download / gitlab": 1,
@@ -100,16 +68,6 @@
     "suffix: MicrosoftCDN / cdn": 1,
     "suffix: speedtest / global": 14,
     "suffix: speedtest / ChinaDomain": 9,
-    "suffix: stream / ChinaDomain": 5,
-    "suffix: stream / MicrosoftServices": 1,
-    "suffix: stream / cdn": 15,
-    "suffix: stream / AppleCDN": 5,
-    "suffix: stream / AppleServices": 7,
-    "suffix: stream / Google": 2,
-    "suffix: stream_biliintl / ChinaDomain": 1,
-    "suffix: stream_hk / ChinaDomain": 1,
-    "suffix: stream_hk / cdn": 3,
-    "suffix: stream_tw / cdn": 1,
     "suffix: YouTube / Google": 2,
     "suffix: YouTube / cdn": 1,
     "suffix: ChatGPT / download": 2,
@@ -123,267 +81,6 @@
     "suffix: OneDrive / global": 1
   },
   "duplicates": [
-    {
-      "row": "2, ai.com",
-      "ids": [
-        "ai",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, aistudio.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, anthropic.com",
-      "ids": [
-        "ai",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, bard.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, chat.com",
-      "ids": [
-        "ai",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, chatgpt.com",
-      "ids": [
-        "ai",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, chatgpt.site",
-      "ids": [
-        "ai",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, clau.de",
-      "ids": [
-        "ai",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, claude.ai",
-      "ids": [
-        "ai",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, claude.com",
-      "ids": [
-        "ai",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, cloudcode-pa.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, deepmind.com",
-      "ids": [
-        "ai",
-        "global",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, deepmind.google",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, geller-pa.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, gemini.google",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, gemini.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, generativeai.google",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, generativelanguage.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, grok.com",
-      "ids": [
-        "ai",
-        "Grok"
-      ]
-    },
-    {
-      "row": "2, makersuite.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, notebooklm.google",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, notebooklm.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, oaistatic.com",
-      "ids": [
-        "ai",
-        "cdn",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, proactivebackend-pa.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, sora.com",
-      "ids": [
-        "ai",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, x.ai",
-      "ids": [
-        "ai",
-        "Grok"
-      ]
-    },
-    {
-      "row": "2, ai.google.dev",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, aicode.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, aida.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, aisandbox-pa.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, alkalicore-pa.clients6.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, antigravity-unleash.goog",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, antigravity.google",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, claude.site",
-      "ids": [
-        "ai",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, daily-cloudcode-pa.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, jules.google.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, robinfrontend-pa.googleapis.com",
-      "ids": [
-        "ai",
-        "Gemini"
-      ]
-    },
     {
       "row": "2, gs-loc-cn.apple.com",
       "ids": [
@@ -650,13 +347,6 @@
       ]
     },
     {
-      "row": "2, ibytedtos.com",
-      "ids": [
-        "cdn",
-        "stream"
-      ]
-    },
-    {
       "row": "2, intercomcdn.com",
       "ids": [
         "cdn",
@@ -699,13 +389,6 @@
       ]
     },
     {
-      "row": "2, media-amazon.com",
-      "ids": [
-        "cdn",
-        "stream"
-      ]
-    },
-    {
       "row": "2, msftauthimages.net",
       "ids": [
         "cdn",
@@ -724,6 +407,13 @@
       "ids": [
         "cdn",
         "global"
+      ]
+    },
+    {
+      "row": "2, oaistatic.com",
+      "ids": [
+        "cdn",
+        "ChatGPT"
       ]
     },
     {
@@ -759,13 +449,6 @@
       "ids": [
         "cdn",
         "global"
-      ]
-    },
-    {
-      "row": "2, phprcdn.com",
-      "ids": [
-        "cdn",
-        "stream"
       ]
     },
     {
@@ -946,13 +629,6 @@
       ]
     },
     {
-      "row": "2, cdn.registerdisney.go.com",
-      "ids": [
-        "cdn",
-        "stream"
-      ]
-    },
-    {
       "row": "2, cdnstatic.tencentcs.com",
       "ids": [
         "cdn",
@@ -964,14 +640,6 @@
       "ids": [
         "cdn",
         "global"
-      ]
-    },
-    {
-      "row": "2, dmm-extension.com",
-      "ids": [
-        "cdn",
-        "stream",
-        "stream_jp"
       ]
     },
     {
@@ -990,28 +658,10 @@
       ]
     },
     {
-      "row": "2, manifest.prod.boltdns.net",
-      "ids": [
-        "cdn",
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
       "row": "2, nextra.site",
       "ids": [
         "cdn",
         "global"
-      ]
-    },
-    {
-      "row": "2, players.brightcove.net",
-      "ids": [
-        "cdn",
-        "stream",
-        "stream_hk",
-        "stream_tw"
       ]
     },
     {
@@ -1981,10 +1631,10 @@
       ]
     },
     {
-      "row": "2, deezer.com",
+      "row": "2, deepmind.com",
       "ids": [
         "global",
-        "stream"
+        "Gemini"
       ]
     },
     {
@@ -2052,14 +1702,6 @@
       ]
     },
     {
-      "row": "2, mangafox.me",
-      "ids": [
-        "global",
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
       "row": "2, office365.com",
       "ids": [
         "global",
@@ -2067,24 +1709,10 @@
       ]
     },
     {
-      "row": "2, pornhub.com",
-      "ids": [
-        "global",
-        "stream"
-      ]
-    },
-    {
       "row": "2, sentry.io",
       "ids": [
         "global",
         "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, soundcloud.com",
-      "ids": [
-        "global",
-        "stream"
       ]
     },
     {
@@ -2099,13 +1727,6 @@
       "ids": [
         "global",
         "speedtest"
-      ]
-    },
-    {
-      "row": "2, twitch.tv",
-      "ids": [
-        "global",
-        "stream"
       ]
     },
     {
@@ -2126,7 +1747,6 @@
       "row": "2, youtube.com",
       "ids": [
         "global",
-        "stream",
         "YouTube",
         "Google"
       ]
@@ -2150,855 +1770,6 @@
       "ids": [
         "MicrosoftServices",
         "OneDrive"
-      ]
-    },
-    {
-      "row": "2, 4gtv.tv",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, abema-tv.com",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, abema.io",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, abema.tv",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, ameba.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, amebame.com",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, amebaownd.com",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, amebaowndme.com",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, ameblo.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, ani.gamer.com.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, api.gamer.com.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, bahamut.com.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, bbc.co.uk",
-      "ids": [
-        "stream",
-        "stream_eu"
-      ]
-    },
-    {
-      "row": "2, bbci.co.uk",
-      "ids": [
-        "stream",
-        "stream_eu"
-      ]
-    },
-    {
-      "row": "2, bilibili.tv",
-      "ids": [
-        "stream",
-        "stream_biliintl",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, biliintl.com",
-      "ids": [
-        "stream",
-        "stream_biliintl",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, cbsaavideo.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, cbsi.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, cbsivideo.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, disco-api.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, discoveryplus.co.uk",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, discoveryplus.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, discoveryplus.in",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, dmc.nico",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, dmm.co.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, dmm.com",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, dnitv.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, dokusho-ojikan.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, encoretvb.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, fanfox.net",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, fox.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, foxdcg.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, foxplus.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, googlevideo.com",
-      "ids": [
-        "stream",
-        "YouTube"
-      ]
-    },
-    {
-      "row": "2, hayabusa.dev",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, hayabusa.io",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, hayabusa.media",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, hboasia.com",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbogoasia.com",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbogoasia.hk",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbogoasia.id",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbogoasia.ph",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbogoasia.sg",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbogoasia.tw",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hulu.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, hulu.tv",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, hulu.us",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, huluim.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, hulustream.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, itv.com",
-      "ids": [
-        "stream",
-        "stream_eu"
-      ]
-    },
-    {
-      "row": "2, kk.stream",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, kktv.com.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, kktv.me",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, linetv.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, location-plus.nhk.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, mytvsuper.com",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, nicovideo.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, nowe.com",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, paramountplus.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, peacocktv.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, pluto.tv",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, production-public.tubi.io",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, psg.cdn.hgc.com.hk",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, sho.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, showtime.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, smartmediarep.com",
-      "ids": [
-        "stream",
-        "stream_kr"
-      ]
-    },
-    {
-      "row": "2, socdm.com",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, theplatform.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, tv.naver.com",
-      "ids": [
-        "stream",
-        "stream_kr"
-      ]
-    },
-    {
-      "row": "2, tvb.com",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, tver.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, tvlicensing.co.uk",
-      "ids": [
-        "stream",
-        "stream_eu"
-      ]
-    },
-    {
-      "row": "2, uplynk.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, viblast.com",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, viu.com",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, viu.now.com",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, viu.tv",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, winticket.jp",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, withyoutube.com",
-      "ids": [
-        "stream",
-        "YouTube"
-      ]
-    },
-    {
-      "row": "2, youtube-nocookie.com",
-      "ids": [
-        "stream",
-        "YouTube",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, youtubeeducation.com",
-      "ids": [
-        "stream",
-        "YouTube"
-      ]
-    },
-    {
-      "row": "2, youtubegaming.com",
-      "ids": [
-        "stream",
-        "YouTube"
-      ]
-    },
-    {
-      "row": "2, youtubekids.com",
-      "ids": [
-        "stream",
-        "YouTube"
-      ]
-    },
-    {
-      "row": "2, 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, 4gtvfreepcvod-cds.cdn.hinet.net",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, ana.video.friday.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, apm-misaka.biliapi.net",
-      "ids": [
-        "stream",
-        "stream_biliintl",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, athome.fandango.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, bbc.mp-pxcdn.com",
-      "ids": [
-        "stream",
-        "stream_eu"
-      ]
-    },
-    {
-      "row": "2, bcbolt446c5271-a.akamaihd.net",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, cbsi.live.ott.irdeto.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, cbsplaylistserver.aws.syncbak.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, cbsservice.aws.syncbak.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, d1k2us671qcoau.cloudfront.net",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, d2anahhhmp1ffz.cloudfront.net",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, d3c7rimkq79yfu.cloudfront.net",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, dashasiafox.akamaized.net",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, dfp6rglgjqszk.cloudfront.net",
-      "ids": [
-        "stream",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, ds-linear-abematv.akamaized.net",
-      "ids": [
-        "stream",
-        "stream_jp"
-      ]
-    },
-    {
-      "row": "2, edge.api.brightcove.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, gamer-cds.cdn.hinet.net",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, gamer2-cds.cdn.hinet.net",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbolb.onwardsmg.com",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, hbounify-prod.evergent.com",
-      "ids": [
-        "stream",
-        "stream_hk",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, itvpnpmobile-a.akamaihd.net",
-      "ids": [
-        "stream",
-        "stream_eu"
-      ]
-    },
-    {
-      "row": "2, prod-api.crackle.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, staticasiafox.akamaized.net",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, tubi.tv",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, tubitv.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, upos-bstar-mirrorakam.akamaized.net",
-      "ids": [
-        "stream",
-        "stream_biliintl",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, upos-bstar1-mirrorakam.akamaized.net",
-      "ids": [
-        "stream",
-        "stream_biliintl",
-        "stream_hk"
-      ]
-    },
-    {
-      "row": "2, video.friday.tw",
-      "ids": [
-        "stream",
-        "stream_tw"
-      ]
-    },
-    {
-      "row": "2, vudu.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, www.tubi.tv",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, www.tubitv.com",
-      "ids": [
-        "stream",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, youtubei.googleapis.com",
-      "ids": [
-        "stream",
-        "YouTube"
-      ]
-    },
-    {
-      "row": "2, happyon.jp",
-      "ids": [
-        "stream_jp",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, hjholdings.jp",
-      "ids": [
-        "stream_jp",
-        "stream_us"
-      ]
-    },
-    {
-      "row": "2, hulu.jp",
-      "ids": [
-        "stream_jp",
-        "stream_us"
       ]
     },
     {
@@ -3107,6 +1878,13 @@
       ]
     },
     {
+      "row": "2, youtube-nocookie.com",
+      "ids": [
+        "YouTube",
+        "Google"
+      ]
+    },
+    {
       "row": "2, yt.be",
       "ids": [
         "YouTube",
@@ -3115,66 +1893,6 @@
     }
   ],
   "conflicts": [
-    {
-      "narrow": "ai",
-      "domain": "cloudcode-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "geller-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "generativelanguage.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "proactivebackend-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "aicode.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "aida.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "aisandbox-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "daily-cloudcode-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "daily-cloudcode-pa.sandbox.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "ai",
-      "domain": "robinfrontend-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
     {
       "narrow": "AppleCDN",
       "domain": "adcdownload.apple.com",
@@ -4005,12 +2723,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "cdn.pbs.org",
-      "broad": "stream",
-      "suffix": "pbs.org"
-    },
-    {
-      "narrow": "cdn",
       "domain": "cdn.replit.com",
       "broad": "global",
       "suffix": "replit.com"
@@ -4122,24 +2834,6 @@
       "domain": "f.hubspotstarter.net",
       "broad": "global",
       "suffix": "hubspotstarter.net"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "fe.indazn.com",
-      "broad": "stream",
-      "suffix": "indazn.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "files.bbci.co.uk",
-      "broad": "stream",
-      "suffix": "bbci.co.uk"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "files.bbci.co.uk",
-      "broad": "stream_eu",
-      "suffix": "bbci.co.uk"
     },
     {
       "narrow": "cdn",
@@ -4383,24 +3077,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "4gtvimg2.4gtv.tv",
-      "broad": "stream",
-      "suffix": "4gtv.tv"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "4gtvimg2.4gtv.tv",
-      "broad": "stream_tw",
-      "suffix": "4gtv.tv"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "a-cdn.anthropic.com",
-      "broad": "ai",
-      "suffix": "anthropic.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "a-cdn.anthropic.com",
       "broad": "Claude",
       "suffix": "anthropic.com"
@@ -4623,12 +3299,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "assets-docs.dify.ai",
-      "broad": "ai",
-      "suffix": "dify.ai"
-    },
-    {
-      "narrow": "cdn",
       "domain": "assets-fe.change.org",
       "broad": "global",
       "suffix": "change.org"
@@ -4638,12 +3308,6 @@
       "domain": "assets-growth-common.circleci.com",
       "broad": "global",
       "suffix": "circleci.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets-proxy.anthropic.com",
-      "broad": "ai",
-      "suffix": "anthropic.com"
     },
     {
       "narrow": "cdn",
@@ -4713,12 +3377,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "assets.dify.ai",
-      "broad": "ai",
-      "suffix": "dify.ai"
-    },
-    {
-      "narrow": "cdn",
       "domain": "assets.ecomm.ui.com",
       "broad": "global",
       "suffix": "ui.com"
@@ -4728,30 +3386,6 @@
       "domain": "assets.extension.grammarly.com",
       "broad": "global",
       "suffix": "grammarly.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.fe.itv.com",
-      "broad": "stream",
-      "suffix": "itv.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.fe.itv.com",
-      "broad": "stream_eu",
-      "suffix": "itv.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.foxdcg.com",
-      "broad": "stream",
-      "suffix": "foxdcg.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.foxdcg.com",
-      "broad": "stream_us",
-      "suffix": "foxdcg.com"
     },
     {
       "narrow": "cdn",
@@ -4845,12 +3479,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "assets.nflxext.com",
-      "broad": "stream",
-      "suffix": "nflxext.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "assets.nypost.com",
       "broad": "global",
       "suffix": "nypost.com"
@@ -4917,12 +3545,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "assets.twitch.tv",
-      "broad": "stream",
-      "suffix": "twitch.tv"
-    },
-    {
-      "narrow": "cdn",
       "domain": "assets.vanta.com",
       "broad": "global",
       "suffix": "vanta.com"
@@ -4950,18 +3572,6 @@
       "domain": "assetscdn.jable.tv",
       "broad": "global",
       "suffix": "jable.tv"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "at.cbsi.com",
-      "broad": "stream",
-      "suffix": "cbsi.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "at.cbsi.com",
-      "broad": "stream_us",
-      "suffix": "cbsi.com"
     },
     {
       "narrow": "cdn",
@@ -5001,18 +3611,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "avatar2.bahamut.com.tw",
-      "broad": "stream",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "avatar2.bahamut.com.tw",
-      "broad": "stream_tw",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
       "domain": "avatars.mds.yandex.net",
       "broad": "global",
       "suffix": "yandex.net"
@@ -5028,30 +3626,6 @@
       "domain": "avatars.plurk.com",
       "broad": "global",
       "suffix": "plurk.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "awsimgsrc.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "awsimgsrc.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "awsimgsrc.dmm.com",
-      "broad": "stream",
-      "suffix": "dmm.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "awsimgsrc.dmm.com",
-      "broad": "stream_jp",
-      "suffix": "dmm.com"
     },
     {
       "narrow": "cdn",
@@ -5208,18 +3782,6 @@
       "domain": "cafe.github.com",
       "broad": "GitHub",
       "suffix": "github.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "canvas-lb.tubitv.com",
-      "broad": "stream",
-      "suffix": "tubitv.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "canvas-lb.tubitv.com",
-      "broad": "stream_us",
-      "suffix": "tubitv.com"
     },
     {
       "narrow": "cdn",
@@ -5484,30 +4046,6 @@
       "domain": "cdn.casestudies.svc.ui.com",
       "broad": "global",
       "suffix": "ui.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.catch.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.catch.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.cds.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.cds.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
     },
     {
       "narrow": "cdn",
@@ -6153,12 +4691,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "clips-media-assets2.twitch.tv",
-      "broad": "stream",
-      "suffix": "twitch.tv"
-    },
-    {
-      "narrow": "cdn",
       "domain": "clips.kick.com",
       "broad": "global",
       "suffix": "kick.com"
@@ -6261,12 +4793,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "contentful-asset-proxy.sd.indazn.com",
-      "broad": "stream",
-      "suffix": "indazn.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "contents-thumbnail2.fc2.com",
       "broad": "global",
       "suffix": "fc2.com"
@@ -6315,12 +4841,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "dazn-content-proxy.sd.indazn.com",
-      "broad": "stream",
-      "suffix": "indazn.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "denali-static.grammarly.com",
       "broad": "global",
       "suffix": "grammarly.com"
@@ -6348,30 +4868,6 @@
       "domain": "dims.apnews.com",
       "broad": "global",
       "suffix": "apnews.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "doppler-config.cbsivideo.com",
-      "broad": "stream",
-      "suffix": "cbsivideo.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "doppler-config.cbsivideo.com",
-      "broad": "stream_us",
-      "suffix": "cbsivideo.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "doujin-assets.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "doujin-assets.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
     },
     {
       "narrow": "cdn",
@@ -6411,18 +4907,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "ebook-assets.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ebook-assets.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
       "domain": "ecommplugins-scripts.trustpilot.com",
       "broad": "global",
       "suffix": "trustpilot.com"
@@ -6459,12 +4943,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "embed.twitch.tv",
-      "broad": "stream",
-      "suffix": "twitch.tv"
-    },
-    {
-      "narrow": "cdn",
       "domain": "embedr.flickr.com",
       "broad": "global",
       "suffix": "flickr.com"
@@ -6480,18 +4958,6 @@
       "domain": "emos.plurk.com",
       "broad": "global",
       "suffix": "plurk.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "emp.bbci.co.uk",
-      "broad": "stream",
-      "suffix": "bbci.co.uk"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "emp.bbci.co.uk",
-      "broad": "stream_eu",
-      "suffix": "bbci.co.uk"
     },
     {
       "narrow": "cdn",
@@ -6711,12 +5177,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "frontend-cdn.perplexity.ai",
-      "broad": "ai",
-      "suffix": "perplexity.ai"
-    },
-    {
-      "narrow": "cdn",
       "domain": "fs.mingpao.com",
       "broad": "global",
       "suffix": "mingpao.com"
@@ -6804,12 +5264,6 @@
       "domain": "himeko.iwara.tv",
       "broad": "global",
       "suffix": "iwara.tv"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "hiveplayer-static.bamgrid.com",
-      "broad": "stream",
-      "suffix": "bamgrid.com"
     },
     {
       "narrow": "cdn",
@@ -6915,18 +5369,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "i2.bahamut.com.tw",
-      "broad": "stream",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "i2.bahamut.com.tw",
-      "broad": "stream_tw",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
       "domain": "i2.hentaifox.com",
       "broad": "global",
       "suffix": "hentaifox.com"
@@ -6948,18 +5390,6 @@
       "domain": "i4.anysex.com",
       "broad": "global",
       "suffix": "anysex.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ichef.bbci.co.uk",
-      "broad": "stream",
-      "suffix": "bbci.co.uk"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ichef.bbci.co.uk",
-      "broad": "stream_eu",
-      "suffix": "bbci.co.uk"
     },
     {
       "narrow": "cdn",
@@ -6987,12 +5417,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "image.discovery.indazn.com",
-      "broad": "stream",
-      "suffix": "indazn.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "image.freepik.com",
       "broad": "global",
       "suffix": "freepik.com"
@@ -7008,18 +5432,6 @@
       "domain": "image.icon-gen.svc.ui.com",
       "broad": "global",
       "suffix": "ui.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "image.p-c2-x.abema-tv.com",
-      "broad": "stream",
-      "suffix": "abema-tv.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "image.p-c2-x.abema-tv.com",
-      "broad": "stream_jp",
-      "suffix": "abema-tv.com"
     },
     {
       "narrow": "cdn",
@@ -7143,18 +5555,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "images.pluto.tv",
-      "broad": "stream",
-      "suffix": "pluto.tv"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "images.pluto.tv",
-      "broad": "stream_us",
-      "suffix": "pluto.tv"
-    },
-    {
-      "narrow": "cdn",
       "domain": "images.profile.autodesk.com",
       "broad": "global",
       "suffix": "autodesk.com"
@@ -7179,18 +5579,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "images.vudu.com",
-      "broad": "stream",
-      "suffix": "vudu.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "images.vudu.com",
-      "broad": "stream_us",
-      "suffix": "vudu.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "images.whoer.com",
       "broad": "global",
       "suffix": "whoer.com"
@@ -7200,18 +5588,6 @@
       "domain": "images.wsj.net",
       "broad": "global",
       "suffix": "wsj.net"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "images2.vudu.com",
-      "broad": "stream",
-      "suffix": "vudu.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "images2.vudu.com",
-      "broad": "stream_us",
-      "suffix": "vudu.com"
     },
     {
       "narrow": "cdn",
@@ -7336,12 +5712,6 @@
     {
       "narrow": "cdn",
       "domain": "img.youtube.com",
-      "broad": "stream",
-      "suffix": "youtube.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "img.youtube.com",
       "broad": "YouTube",
       "suffix": "youtube.com"
     },
@@ -7425,18 +5795,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "imgsrc.dmm.com",
-      "broad": "stream",
-      "suffix": "dmm.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "imgsrc.dmm.com",
-      "broad": "stream_jp",
-      "suffix": "dmm.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "imgsrv.crunchyroll.com",
       "broad": "global",
       "suffix": "crunchyroll.com"
@@ -7476,12 +5834,6 @@
       "domain": "ip-ranges.amazonaws.com",
       "broad": "global",
       "suffix": "amazonaws.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "jaws.pbs.org",
-      "broad": "stream",
-      "suffix": "pbs.org"
     },
     {
       "narrow": "cdn",
@@ -7596,18 +5948,6 @@
       "domain": "lightning.cnn.com",
       "broad": "global",
       "suffix": "cnn.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "listing-thumbnail.live.nicovideo.jp",
-      "broad": "stream",
-      "suffix": "nicovideo.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "listing-thumbnail.live.nicovideo.jp",
-      "broad": "stream_jp",
-      "suffix": "nicovideo.jp"
     },
     {
       "narrow": "cdn",
@@ -7734,18 +6074,6 @@
       "domain": "media.fc2.com",
       "broad": "global",
       "suffix": "fc2.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "media.games.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "media.games.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
     },
     {
       "narrow": "cdn",
@@ -7989,66 +6317,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "ovp.itv.com",
-      "broad": "stream",
-      "suffix": "itv.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ovp.itv.com",
-      "broad": "stream_eu",
-      "suffix": "itv.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "p.book.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "p.book.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "p.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "p.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "p2.bahamut.com.tw",
-      "broad": "stream",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "p2.bahamut.com.tw",
-      "broad": "stream_tw",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "panda.dmm.com",
-      "broad": "stream",
-      "suffix": "dmm.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "panda.dmm.com",
-      "broad": "stream_jp",
-      "suffix": "dmm.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "pbc.nypost.com",
       "broad": "global",
       "suffix": "nypost.com"
@@ -8103,18 +6371,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "pics.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "pics.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
       "domain": "pics.javhd.today",
       "broad": "global",
       "suffix": "javhd.today"
@@ -8145,18 +6401,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "pix.cds.dmm.co.jp",
-      "broad": "stream",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "pix.cds.dmm.co.jp",
-      "broad": "stream_jp",
-      "suffix": "dmm.co.jp"
-    },
-    {
-      "narrow": "cdn",
       "domain": "platform.instagram.com",
       "broad": "global",
       "suffix": "instagram.com"
@@ -8184,12 +6428,6 @@
       "domain": "pmecdn.protonweb.com",
       "broad": "global",
       "suffix": "protonweb.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "pplx-next-static-public.perplexity.ai",
-      "broad": "ai",
-      "suffix": "perplexity.ai"
     },
     {
       "narrow": "cdn",
@@ -8232,18 +6470,6 @@
       "domain": "prod-packager-packages.codesandbox.io",
       "broad": "global",
       "suffix": "codesandbox.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "production-cmp.isgprivacy.cbsi.com",
-      "broad": "stream",
-      "suffix": "cbsi.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "production-cmp.isgprivacy.cbsi.com",
-      "broad": "stream_us",
-      "suffix": "cbsi.com"
     },
     {
       "narrow": "cdn",
@@ -8313,12 +6539,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "r2cdn.perplexity.ai",
-      "broad": "ai",
-      "suffix": "perplexity.ai"
-    },
-    {
-      "narrow": "cdn",
       "domain": "raw.github.com",
       "broad": "global",
       "suffix": "github.com"
@@ -8385,18 +6605,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "resource.akashic.coe.nicovideo.jp",
-      "broad": "stream",
-      "suffix": "nicovideo.jp"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "resource.akashic.coe.nicovideo.jp",
-      "broad": "stream_jp",
-      "suffix": "nicovideo.jp"
-    },
-    {
-      "narrow": "cdn",
       "domain": "resources-cache.prod.sketch.com",
       "broad": "global",
       "suffix": "sketch.com"
@@ -8424,12 +6632,6 @@
       "domain": "rv-assets.softonic.com",
       "broad": "global",
       "suffix": "softonic.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "s-cdn.anthropic.com",
-      "broad": "ai",
-      "suffix": "anthropic.com"
     },
     {
       "narrow": "cdn",
@@ -8721,18 +6923,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "socialpic.video.friday.tw",
-      "broad": "stream",
-      "suffix": "video.friday.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "socialpic.video.friday.tw",
-      "broad": "stream_tw",
-      "suffix": "video.friday.tw"
-    },
-    {
-      "narrow": "cdn",
       "domain": "source.roboflow.com",
       "broad": "global",
       "suffix": "roboflow.com"
@@ -8883,12 +7073,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "static-cdn.jtvnw.net",
-      "broad": "stream",
-      "suffix": "jtvnw.net"
-    },
-    {
-      "narrow": "cdn",
       "domain": "static-cdn.spot.im",
       "broad": "global",
       "suffix": "spot.im"
@@ -8919,18 +7103,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "static-homepage-en.pluto.tv",
-      "broad": "stream",
-      "suffix": "pluto.tv"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static-homepage-en.pluto.tv",
-      "broad": "stream_us",
-      "suffix": "pluto.tv"
-    },
-    {
-      "narrow": "cdn",
       "domain": "static-id.fc2.com",
       "broad": "global",
       "suffix": "fc2.com"
@@ -8946,18 +7118,6 @@
       "domain": "static-lccn.leetcode.com",
       "broad": "global",
       "suffix": "leetcode.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static-media.fox.com",
-      "broad": "stream",
-      "suffix": "fox.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static-media.fox.com",
-      "broad": "stream_us",
-      "suffix": "fox.com"
     },
     {
       "narrow": "cdn",
@@ -9045,30 +7205,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "static.bbc.co.uk",
-      "broad": "stream",
-      "suffix": "bbc.co.uk"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.bbc.co.uk",
-      "broad": "stream_eu",
-      "suffix": "bbc.co.uk"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.bbci.co.uk",
-      "broad": "stream",
-      "suffix": "bbci.co.uk"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.bbci.co.uk",
-      "broad": "stream_eu",
-      "suffix": "bbci.co.uk"
-    },
-    {
-      "narrow": "cdn",
       "domain": "static.bitfinex.com",
       "broad": "global",
       "suffix": "bitfinex.com"
@@ -9126,12 +7262,6 @@
       "domain": "static.crypto.com",
       "broad": "global",
       "suffix": "crypto.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.dazndn.com",
-      "broad": "stream",
-      "suffix": "dazndn.com"
     },
     {
       "narrow": "cdn",
@@ -9423,12 +7553,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "static.twitchcdn.net",
-      "broad": "stream",
-      "suffix": "twitchcdn.net"
-    },
-    {
-      "narrow": "cdn",
       "domain": "static.ui.com",
       "broad": "global",
       "suffix": "ui.com"
@@ -9522,12 +7646,6 @@
       "domain": "status.canarymail.io",
       "broad": "global",
       "suffix": "canarymail.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "status.claude.com",
-      "broad": "ai",
-      "suffix": "claude.com"
     },
     {
       "narrow": "cdn",
@@ -9783,18 +7901,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "truth.bahamut.com.tw",
-      "broad": "stream",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "truth.bahamut.com.tw",
-      "broad": "stream_tw",
-      "suffix": "bahamut.com.tw"
-    },
-    {
-      "narrow": "cdn",
       "domain": "tuf-repo.github.com",
       "broad": "global",
       "suffix": "github.com"
@@ -9909,18 +8015,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "us1-prod-images.disco-api.com",
-      "broad": "stream",
-      "suffix": "disco-api.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "us1-prod-images.disco-api.com",
-      "broad": "stream_us",
-      "suffix": "disco-api.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "user-images.trustpilot.com",
       "broad": "global",
       "suffix": "trustpilot.com"
@@ -9930,18 +8024,6 @@
       "domain": "variations.brave.com",
       "broad": "global",
       "suffix": "brave.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "vbmspic.video.friday.tw",
-      "broad": "stream",
-      "suffix": "video.friday.tw"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "vbmspic.video.friday.tw",
-      "broad": "stream_tw",
-      "suffix": "video.friday.tw"
     },
     {
       "narrow": "cdn",
@@ -9995,12 +8077,6 @@
       "narrow": "cdn",
       "domain": "w.soundcloud.com",
       "broad": "global",
-      "suffix": "soundcloud.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "w.soundcloud.com",
-      "broad": "stream",
       "suffix": "soundcloud.com"
     },
     {
@@ -10152,12 +8228,6 @@
       "domain": "ws2-cache.aptoide.com",
       "broad": "global",
       "suffix": "aptoide.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "www-cdn.anthropic.com",
-      "broad": "ai",
-      "suffix": "anthropic.com"
     },
     {
       "narrow": "cdn",
@@ -12664,12 +10734,6 @@
     {
       "narrow": "download",
       "domain": "downloads.claude.ai",
-      "broad": "ai",
-      "suffix": "claude.ai"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.claude.ai",
       "broad": "Claude",
       "suffix": "claude.ai"
     },
@@ -13078,12 +11142,6 @@
     {
       "narrow": "download",
       "domain": "persistent.oaistatic.com",
-      "broad": "ai",
-      "suffix": "oaistatic.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "persistent.oaistatic.com",
       "broad": "ChatGPT",
       "suffix": "oaistatic.com"
     },
@@ -13182,12 +11240,6 @@
       "domain": "releases.arc.net",
       "broad": "global",
       "suffix": "arc.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "releases.claude.com",
-      "broad": "ai",
-      "suffix": "claude.com"
     },
     {
       "narrow": "download",
@@ -13806,252 +11858,6 @@
       "domain": "ty1.chtm.hinet.net",
       "broad": "global",
       "suffix": "hinet.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "intl-rcd.iqiyi.com",
-      "broad": "ChinaDomain",
-      "suffix": "iqiyi.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "intl-subscription.iqiyi.com",
-      "broad": "ChinaDomain",
-      "suffix": "iqiyi.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "intl.iqiyi.com",
-      "broad": "ChinaDomain",
-      "suffix": "iqiyi.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "netflix.com.edgesuite.net",
-      "broad": "MicrosoftServices",
-      "suffix": "edgesuite.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "apm-misaka.biliapi.net",
-      "broad": "ChinaDomain",
-      "suffix": "biliapi.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "cache.video.iqiyi.com",
-      "broad": "ChinaDomain",
-      "suffix": "iqiyi.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d151l6v8er5bdm.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d184dfn36gombl.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d1k2us671qcoau.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d1sgwhnao7452x.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d1v5ir2lpwr8os.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d1xfray82862hr.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d22qjgkvxw22r6.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d25xi40x97liuc.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d27xxe7juh1us6.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d2anahhhmp1ffz.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d3196yreox78o9.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d349g9zuie06uo.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "d3c7rimkq79yfu.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "dfp6rglgjqszk.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "dmqdd6hw24ucf.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream",
-      "domain": "hls-amt.itunes.apple.com",
-      "broad": "AppleCDN",
-      "suffix": "itunes.apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "hls-amt.itunes.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "hls.itunes.apple.com",
-      "broad": "AppleCDN",
-      "suffix": "itunes.apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "hls.itunes.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "linear.tv.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "np-edge.itunes.apple.com",
-      "broad": "AppleCDN",
-      "suffix": "itunes.apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "np-edge.itunes.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "ocvideo.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "play-edge.itunes.apple.com",
-      "broad": "AppleCDN",
-      "suffix": "itunes.apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "play-edge.itunes.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "uts-api.itunes.apple.com",
-      "broad": "AppleCDN",
-      "suffix": "itunes.apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "uts-api.itunes.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "youtube.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "stream",
-      "domain": "youtubei.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "stream_biliintl",
-      "domain": "apm-misaka.biliapi.net",
-      "broad": "ChinaDomain",
-      "suffix": "biliapi.net"
-    },
-    {
-      "narrow": "stream_hk",
-      "domain": "apm-misaka.biliapi.net",
-      "broad": "ChinaDomain",
-      "suffix": "biliapi.net"
-    },
-    {
-      "narrow": "stream_hk",
-      "domain": "d1k2us671qcoau.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream_hk",
-      "domain": "d2anahhhmp1ffz.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream_hk",
-      "domain": "dfp6rglgjqszk.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
-    },
-    {
-      "narrow": "stream_tw",
-      "domain": "d3c7rimkq79yfu.cloudfront.net",
-      "broad": "cdn",
-      "suffix": "cloudfront.net"
     },
     {
       "narrow": "YouTube",
