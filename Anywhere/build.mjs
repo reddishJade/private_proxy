@@ -104,7 +104,7 @@ function finalize(compiled){
      }
    }
  }
- return {duplicateCount,conflictCount,byPair,duplicates,conflicts,samplesLimitedTo:2000,limitations:"Exact-pattern and domain-suffix audit only. No IP containment, keyword collision or real-traffic testing."};
+ return {duplicateCount,conflictCount,byPair,duplicates,conflicts,samplesLimitedTo:2000,scope:"Exact-pattern duplicates and cross-policy domain-suffix overlaps."};
 }
 
 function splitSet(c){
@@ -177,7 +177,7 @@ const compiled=[];
 for(const item of catalog){
  const inputs=await Promise.all(item.sources.map(load));
  const c=compile(item,inputs);
- if(!c.all.size){unavailable.push({id:item.id,reason:"无可表示的路由条目"});continue;}
+ if(!c.all.size){unavailable.push({id:item.id,reason:"兼容路由条目：0"});continue;}
  for(let i=0;i<inputs.length;i++)c.reports[i].sha256=createHash("sha256").update(inputs[i]).digest("hex");
  for(const row of c.all)if(/^[01], /.test(row)){const [ip,prefix]=row.slice(3).split("/");if(isIP(ip)!==(row[0]==="0"?4:6))throw Error(item.id+" invalid IP "+row);}
  compiled.push(c);
@@ -188,7 +188,7 @@ await mkdir(resolve(target,"Rules"),{recursive:true});
 const rows=[];
 for(const original of compiled){
  if(original.item.external){
-   rows.push({...original.item,count:original.all.size,reports:original.reports,sha256:original.reports[0].sha256,countNote:"构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"});
+   rows.push({...original.item,count:original.all.size,reports:original.reports,sha256:original.reports[0].sha256,countNote:"构建时统计；订阅由上游持续维护。"});
    continue;
  }
  for(const c of splitSet(original)){

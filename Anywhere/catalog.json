@@ -63,7 +63,7 @@
     "global": [
       "地区",
       "PROXY",
-      "境外服务兜底；默认代理时通常无需导入。",
+      "境外服务的独立代理策略。",
       true
     ],
     "apple_cn": [
@@ -99,7 +99,7 @@
     "microsoft": [
       "Microsoft",
       "OPTIONAL",
-      "微软基础服务；含共享 CDN，按需。",
+      "Microsoft 基础服务与共享 CDN。",
       true
     ],
     "microsoft_cdn": [
@@ -117,7 +117,7 @@
     "teleproto": [
       "通信",
       "PROXY",
-      "Telegram IP 专项；与 Telegram 二选一。",
+      "Telegram IP 专项，适合独立 IP 分流。",
       true
     ],
     "cdn": [
@@ -162,7 +162,7 @@
       "id": "GitHub",
       "group": "开发",
       "policy": "PROXY",
-      "description": "原 Hub GitHub 专项；代码托管及容器仓库。",
+      "description": "代码托管、开发协作与容器仓库。",
       "optional": false,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
@@ -177,7 +177,7 @@
       "id": "YouTube",
       "group": "媒体",
       "policy": "PROXY",
-      "description": "原 Hub YouTube 专项；独立视频出口。",
+      "description": "视频播放与独立流量出口。",
       "optional": false,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
@@ -192,7 +192,7 @@
       "id": "ChatGPT",
       "group": "AI",
       "policy": "PROXY",
-      "description": "原 Hub OpenAI / ChatGPT / Codex 专项。",
+      "description": "OpenAI、ChatGPT 与 Codex。",
       "optional": false,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
@@ -207,7 +207,7 @@
       "id": "Claude",
       "group": "AI",
       "policy": "PROXY",
-      "description": "原 Hub Anthropic / Claude Code 专项。",
+      "description": "Anthropic、Claude 与 Claude Code。",
       "optional": false,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
@@ -222,7 +222,7 @@
       "id": "Gemini",
       "group": "AI",
       "policy": "PROXY",
-      "description": "原 Hub Google AI / AI Studio / Antigravity 专项。",
+      "description": "Google AI、AI Studio 与 Antigravity。",
       "optional": false,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
@@ -237,7 +237,7 @@
       "id": "Grok",
       "group": "AI",
       "policy": "OPTIONAL",
-      "description": "xAI / Grok；先测试直连，需要时再设代理，不预设大陆可达性。",
+      "description": "xAI 与 Grok，优先测试直连，根据连接质量选择出口。",
       "optional": true,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
@@ -252,7 +252,7 @@
       "id": "Muse",
       "group": "AI",
       "policy": "PROXY",
-      "description": "原 Hub Meta AI 专项。",
+      "description": "Meta AI 与 Muse。",
       "optional": true,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
@@ -267,7 +267,7 @@
       "id": "Google",
       "group": "Google",
       "policy": "OPTIONAL",
-      "description": "仅需要为 Google 固定出口时使用。",
+      "description": "Google 服务的统一出口。",
       "optional": true,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
@@ -282,7 +282,7 @@
       "id": "OneDrive",
       "group": "Microsoft",
       "policy": "OPTIONAL",
-      "description": "根据实际上传下载性能选择直连或代理。",
+      "description": "文件同步与传输，根据连接质量选择出口。",
       "optional": true,
       "external": true,
       "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
