@@ -8,7 +8,10 @@
     "reject-drop",
     "reject-no-drop",
     "reject_extra",
-    "reject_phishing"
+    "reject_phishing",
+    "ai",
+    "stream",
+    "streaming"
   ],
   "merge": {
     "china_ip_ipv6": "china_ip"
@@ -105,12 +108,6 @@
       "Windows、Office、VS Code 等微软 CDN。",
       false
     ],
-    "ai": [
-      "AI",
-      "PROXY",
-      "Sukka 聚合 AI；与独立专项有重叠，按需。",
-      true
-    ],
     "telegram": [
       "通信",
       "PROXY",
@@ -157,12 +154,6 @@
       "开发",
       "PROXY",
       "GitLab 专项。",
-      true
-    ],
-    "stream": [
-      "媒体",
-      "PROXY",
-      "Sukka 流媒体聚合；与地区或独立媒体规则重叠。",
       true
     ]
   },
@@ -305,6 +296,10 @@
   ],
   "excludePrefixes": [
     "reject-",
-    "reject_"
+    "reject_",
+    "stream_",
+    "stream-",
+    "streaming_",
+    "streaming-"
   ]
 }

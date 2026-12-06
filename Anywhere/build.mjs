@@ -156,7 +156,7 @@ for(const file of files){
 }
 for(const k of ["apple_cdn","microsoft_cdn","domestic","telegram"])if(!grouped.has(k))throw Error("Missing SKK provider "+k);
 const catalog=[...grouped].map(([stem,sources])=>{
- const [group,policy,description,optional]=config.metadata[stem]||(stem.startsWith("stream_")?["媒体","PROXY","Sukka 地区流媒体："+stem,true]:["Sukka 其他","OPTIONAL","Sukka 原始分类："+stem,true]);
+ const [group,policy,description,optional]=config.metadata[stem]||["Sukka 其他","OPTIONAL","Sukka 原始分类："+stem,true];
  return {id:config.names[stem]||stem,group,policy,description,optional,sources,widen:true,allowSingle:stem==="lan",allowEmptySource:true,family:"Sukka",upstreamName:stem};
 }).concat(config.supplements.map(x=>({...x,family:"原 Hub"})));
 async function load(source){
@@ -183,7 +183,7 @@ for(const item of catalog){
  compiled.push(c);
 }
 const audit=finalize(compiled);
-for(const c of compiled){if(c.item.policy==="REJECT"||/^reject(?:$|[-_])/i.test(c.item.upstreamName||c.item.id))throw Error("Reject is excluded: "+c.item.id);if(!c.all.size||(c.item.external&&c.all.size>100000))throw Error("Bad rule count: "+c.item.id);}
+for(const c of compiled){if(c.item.policy==="REJECT"||/^(?:reject|stream(?:ing)?)(?:$|[-_])/i.test(c.item.upstreamName||c.item.id)||c.item.upstreamName==="ai")throw Error("Excluded category: "+c.item.id);if(!c.all.size||(c.item.external&&c.all.size>100000))throw Error("Bad rule count: "+c.item.id);}
 await mkdir(resolve(target,"Rules"),{recursive:true});
 const rows=[];
 for(const original of compiled){
