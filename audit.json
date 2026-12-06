@@ -12077,5 +12077,5 @@
     }
   ],
   "samplesLimitedTo": 2000,
-  "limitations": "Exact-pattern and domain-suffix audit only. No IP containment, keyword collision or real-traffic testing."
+  "scope": "Exact-pattern duplicates and cross-policy domain-suffix overlaps."
 }

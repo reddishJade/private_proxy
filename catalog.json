@@ -508,7 +508,7 @@
     "id": "global",
     "group": "地区",
     "policy": "PROXY",
-    "description": "境外服务兜底；默认代理时通常无需导入。",
+    "description": "境外服务的独立代理策略。",
     "optional": true,
     "sources": [
       {
@@ -537,7 +537,7 @@
         "sha256": "bb251089a08bf0790927e9bc3e00bb1c6e896c105e9c0f481b1e0b5982f19b2e"
       }
     ],
-    "sha256": "0a9bd4b12cb7067559723e521d50cc23afdf701e691675d1a3400ed3f251fb8d"
+    "sha256": "8967f0c7b165e3852d525fe46750d6388150adeff7e2a93d7baf3ef7298542fe"
   },
   {
     "id": "icloud_private_relay",
@@ -630,7 +630,7 @@
     "id": "MicrosoftServices",
     "group": "Microsoft",
     "policy": "OPTIONAL",
-    "description": "微软基础服务；含共享 CDN，按需。",
+    "description": "Microsoft 基础服务与共享 CDN。",
     "optional": true,
     "sources": [
       {
@@ -659,7 +659,7 @@
         "sha256": "64402cb9be1ecc9d3a13b8d0f4b7e3e5ed422beb19dbdb5128908cf150cb1147"
       }
     ],
-    "sha256": "e9a0be9aef34ec27f40852396d18a59b2ee21d76b855d06602da8cd52cdf8035"
+    "sha256": "5dc8924cbb8a0e77cc2a73f17054c52df6659987f131cc3b012ab73c13ea509a"
   },
   {
     "id": "MicrosoftCDN",
@@ -787,7 +787,7 @@
     "id": "Teleproto",
     "group": "通信",
     "policy": "PROXY",
-    "description": "Telegram IP 专项；与 Telegram 二选一。",
+    "description": "Telegram IP 专项，适合独立 IP 分流。",
     "optional": true,
     "sources": [
       {
@@ -816,13 +816,13 @@
         "sha256": "7d0b5cc67d9001df24e5ec2cc555ac41060445578fd846f2f777ca7ee10b7b63"
       }
     ],
-    "sha256": "d14e5e8d372b3e7a74f747858543361228f4e362da81a97a5ca65d092057c908"
+    "sha256": "18f54222ca5856a0577184b9d4feeaf92c36d3972835511865fca725ca7e5058"
   },
   {
     "id": "GitHub",
     "group": "开发",
     "policy": "PROXY",
-    "description": "原 Hub GitHub 专项；代码托管及容器仓库。",
+    "description": "代码托管、开发协作与容器仓库。",
     "optional": false,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
@@ -849,13 +849,13 @@
       }
     ],
     "sha256": "d4bca3dc8c6e4b9b52e42d87a2899e18c8cb803088ea3cae952288a86a7c58eb",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "YouTube",
     "group": "媒体",
     "policy": "PROXY",
-    "description": "原 Hub YouTube 专项；独立视频出口。",
+    "description": "视频播放与独立流量出口。",
     "optional": false,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
@@ -882,13 +882,13 @@
       }
     ],
     "sha256": "8bd3d05bb28ab00dc9f0a3ae5c65e6b6b165bffc9358dac73680e978ac3b65c9",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "ChatGPT",
     "group": "AI",
     "policy": "PROXY",
-    "description": "原 Hub OpenAI / ChatGPT / Codex 专项。",
+    "description": "OpenAI、ChatGPT 与 Codex。",
     "optional": false,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
@@ -915,13 +915,13 @@
       }
     ],
     "sha256": "99d93bf981041c8b9d57b1222d6c9c43f6d5f196df71243feb78956dae108e54",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "Claude",
     "group": "AI",
     "policy": "PROXY",
-    "description": "原 Hub Anthropic / Claude Code 专项。",
+    "description": "Anthropic、Claude 与 Claude Code。",
     "optional": false,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
@@ -948,13 +948,13 @@
       }
     ],
     "sha256": "521d3d88f67c37a5f4189393860b65f69db805bc3723d22f67b84dadec1b6be1",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "Gemini",
     "group": "AI",
     "policy": "PROXY",
-    "description": "原 Hub Google AI / AI Studio / Antigravity 专项。",
+    "description": "Google AI、AI Studio 与 Antigravity。",
     "optional": false,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
@@ -981,13 +981,13 @@
       }
     ],
     "sha256": "5e705700dc68e5c55f4065c74020135f100a37b58cd5821110cc3817a0fa7093",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "Grok",
     "group": "AI",
     "policy": "OPTIONAL",
-    "description": "xAI / Grok；先测试直连，需要时再设代理，不预设大陆可达性。",
+    "description": "xAI 与 Grok，优先测试直连，根据连接质量选择出口。",
     "optional": true,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
@@ -1014,13 +1014,13 @@
       }
     ],
     "sha256": "96c414694a5047adba045e60ebbb8e9e445aec8f87fcfbfa67bd4767e090a802",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "Muse",
     "group": "AI",
     "policy": "PROXY",
-    "description": "原 Hub Meta AI 专项。",
+    "description": "Meta AI 与 Muse。",
     "optional": true,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
@@ -1047,13 +1047,13 @@
       }
     ],
     "sha256": "d8395f6a56ba031f5396751e77f604ae86e9c5cd075e71449062e02b36da4568",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "Google",
     "group": "Google",
     "policy": "OPTIONAL",
-    "description": "仅需要为 Google 固定出口时使用。",
+    "description": "Google 服务的统一出口。",
     "optional": true,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
@@ -1080,13 +1080,13 @@
       }
     ],
     "sha256": "116fcb9fbfdabdf6207000e75ca6c44d5d9debbb7260218f56c83ca85957c13b",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   },
   {
     "id": "OneDrive",
     "group": "Microsoft",
     "policy": "OPTIONAL",
-    "description": "根据实际上传下载性能选择直连或代理。",
+    "description": "文件同步与传输，根据连接质量选择出口。",
     "optional": true,
     "external": true,
     "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
@@ -1113,6 +1113,6 @@
       }
     ],
     "sha256": "c4fe04c8b904af3ac081f4b060af0b7aa909dafd891b6f79d01f923b3062ee1a",
-    "countNote": "构建时审计的域名/IP/关键词数量；实际外部订阅由上游维护"
+    "countNote": "构建时统计；订阅由上游持续维护。"
   }
 ]

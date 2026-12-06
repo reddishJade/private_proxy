@@ -1,5 +1,5 @@
 # NAME: global
-# DESCRIPTION: 境外服务兜底；默认代理时通常无需导入。
+# DESCRIPTION: 境外服务的独立代理策略。
 # RULES: 1168
 # RECOMMENDED: PROXY
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-global.yaml); accepted=1168; widened=7; exact skipped=0; unsupported=100; excluded=0; telemetry=0; marker=1
