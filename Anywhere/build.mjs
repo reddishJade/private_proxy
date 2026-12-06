@@ -201,5 +201,6 @@ await writeFile(resolve(target,"unavailable.json"),JSON.stringify({excluded:conf
 await writeFile(resolve(target,"catalog.json"),JSON.stringify(rows,null,2)+"\n");
 await writeFile(resolve(target,"audit.json"),JSON.stringify(audit,null,2)+"\n");
 await writeFile(resolve(target,"index.html"),await readFile(resolve(root,"Anywhere/index.html")));
+await writeFile(resolve(target,"import.html"),await readFile(resolve(root,"Anywhere/import.html")));
 await writeFile(resolve(target,".nojekyll"),"");
 console.log("Built",rows.length,"sets; duplicate patterns:",audit.duplicateCount,"cross-policy suffix overlaps:",audit.conflictCount);
