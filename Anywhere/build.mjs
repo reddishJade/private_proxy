@@ -30,6 +30,10 @@ function parse(s, source, item) {
      if(line.startsWith("+."))put(2,line.slice(2));
      else if(line.startsWith("*." )||line.startsWith(".")){stats.unsupported++}
      else put(2,line,true);
+   }else if(source.format==="domainset"){
+     if(line.startsWith("."))put(2,line.slice(1));
+     else if(line.startsWith("+."))put(2,line.slice(2));
+     else put(2,line,true);
    }else if(source.format==="v2"){
      if(/\s@telemetry\b/.test(line)){stats.telemetry++;continue}
      line=line.split(/\s+#/)[0].split(/\s+@/)[0].trim();
@@ -103,6 +107,8 @@ function selftest(){
  if(c.all.size!==2||!c.all.has("2, example.com")||!c.all.has("0, 10.0.0.0/8")||c.reports[0].exactSkipped!==1||c.reports[0].markers!==1)throw Error("yaml test failed");
  const x=parse("DOMAIN-SUFFIX,example.com\nDOMAIN,api.example.com\nDOMAIN-KEYWORD,example\nIP-CIDR6,2001:db8::/32",{format:"classical"},{widen:true});
  if(x.rows.size!==3||x.stats.exactWidened!==1||x.stats.unsupported!==1)throw Error("classical test failed");
+ const d=parse(".ads.example.com\nexact.example.com",{format:"domainset"},{});
+ if(d.rows.size!==1||!d.rows.has("2, ads.example.com")||d.stats.exactSkipped!==1)throw Error("domainset test failed");
  const y=parse("example.com\nfull:api.example.com @telemetry\ninclude:other\nregexp:foo",{format:"v2"},{widen:true});
  if(y.rows.size!==1||y.stats.telemetry!==1||y.stats.unsupported!==2)throw Error("v2 test failed");
  const a={item:{id:"a",policy:"DIRECT"},all:new Set(["2, example.com"])},b={item:{id:"b",policy:"PROXY"},all:new Set(["2, api.example.com"])};

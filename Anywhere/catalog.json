@@ -402,7 +402,7 @@
     "sources": [
       {
         "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list",
-        "format": "classical"
+        "format": "domainset"
       }
     ],
     "optional": true
