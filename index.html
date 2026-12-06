@@ -16,7 +16,7 @@ function render(rows){
  if(!groups.has(r.group)){const s=node("section");s.append(node("h2",r.group));groups.set(r.group,s);list.append(s)}
  const a=node("article");a.append(node("h3",r.id),node("small",r.family+" · "+r.policy+" · "+r.count.toLocaleString()+" 条"+(r.optional?" · 可选":" · 推荐")),node("div",r.description));
  const url=r.external?r.url:rawBase+encodeURIComponent(r.id)+".arrs";
- const nav=node("nav");const importLink=node("a","导入 Anywhere","action");importLink.href="anywhere://add-rule-set?link="+encodeURIComponent(url);const view=node("a","规则原文");view.href=url;
+ const nav=node("nav");const importLink=node("a","导入 Anywhere","action");importLink.href="./import.html?link="+encodeURIComponent(url);const view=node("a","规则原文");view.href=url;
  const copy=node("button","复制订阅");copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(url);state.textContent="已复制 "+r.id}catch{state.textContent=url}});
  nav.append(importLink,copy,view);a.append(nav);
  const d=node("details");d.append(node("summary","规则来源"));
