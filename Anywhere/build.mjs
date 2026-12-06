@@ -200,7 +200,26 @@ for(const original of compiled){
 await writeFile(resolve(target,"unavailable.json"),JSON.stringify({excluded:config.exclude,excludedPrefixes:config.excludePrefixes,unavailable},null,2)+"\n");
 await writeFile(resolve(target,"catalog.json"),JSON.stringify(rows,null,2)+"\n");
 await writeFile(resolve(target,"audit.json"),JSON.stringify(audit,null,2)+"\n");
-await writeFile(resolve(target,"index.html"),await readFile(resolve(root,"Anywhere/index.html")));
-await writeFile(resolve(target,"import.html"),await readFile(resolve(root,"Anywhere/import.html")));
-await writeFile(resolve(target,".nojekyll"),"");
+const rawBase="https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/";
+const recommendations=[["基础直连",["LAN","ChinaDomain","ChinaIP","direct","domestic_cdn"]],["Apple 与 Microsoft",["AppleCN","AppleCDN","AppleServices","MicrosoftCDN","OneDrive"]],["AI 专项",["ChatGPT","Claude","Gemini","Grok","Muse","AppleIntelligence"]],["开发、通信与视频",["GitHub","Telegram","YouTube"]]];
+const overrides={"AppleServices":"DIRECT（按需）","OneDrive":"直连优先","Grok":"直连优先","AppleIntelligence":"PROXY（按需）","Muse":"PROXY（按需）"};
+function markdownTable(items,withCount=false){
+ const header=withCount?"| 规则 | 策略 | 条数 | 订阅 | 导入地址 |\n| --- | --- | ---: | --- | --- |":"| 规则 | 策略 | 订阅 | 导入地址 |\n| --- | --- | --- | --- |";
+ return header+"\n"+items.map(x=>{
+ const url=x.external?x.url:rawBase+x.id+".arrs";
+ const policy=overrides[x.id]|| (x.policy==="OPTIONAL"?"按需":x.policy);
+ return "| "+x.id+" | "+policy+" | "+(withCount?x.count.toLocaleString("en-US")+" | ":"")+"[订阅]("+url+") | `anywhere://add-rule-set?link="+url+"` |";
+ }).join("\n")+"\n";
+}
+const rank=new Map(recommendations.flatMap(([title,ids],i)=>ids.map((id,j)=>[id,i*100+j])));
+const selected=rows.filter(x=>rank.has(x.parent||x.id)).sort((a,b)=>rank.get(a.parent||a.id)-rank.get(b.parent||b.id)||(a.part||0)-(b.part||0));
+const rest=rows.filter(x=>!rank.has(x.parent||x.id));
+const doc=["# Anywhere · 规则目录","","复制订阅链接至 Anywhere Routing，或复制导入地址至 Safari 地址栏。","", "## 推荐规则",""];
+for(const [title,ids] of recommendations){
+ const group=selected.filter(x=>ids.includes(x.parent||x.id));
+ if(group.length)doc.push("### "+title,"",markdownTable(group,true));
+}
+if(rest.length)doc.push("## 其他规则","",markdownTable(rest,true));
+doc.push("[配置说明](https://github.com/reddishJade/private_proxy/blob/main/Anywhere/README.md) · [规则来源](catalog.json) · [规则审计](audit.json)","");
+await writeFile(resolve(target,"README.md"),doc.join("\n"));
 console.log("Built",rows.length,"sets; duplicate patterns:",audit.duplicateCount,"cross-policy suffix overlaps:",audit.conflictCount);

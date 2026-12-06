@@ -1,4 +1,4 @@
-name: Anywhere rules and Hub
+name: Update Anywhere rules
 on:
   workflow_dispatch:
   schedule:
@@ -26,7 +26,7 @@ jobs:
       - name: Validate and build
         run: |
           node Anywhere/build.mjs --test
-          node Anywhere/build.mjs "$RUNNER_TEMP/anywhere-site"
+          node Anywhere/build.mjs "$RUNNER_TEMP/anywhere-output"
       - name: Publish stable raw subscriptions
         shell: bash
         run: |
@@ -43,24 +43,9 @@ jobs:
           fi
           # The dedicated publication branch contains generated files only.
           git -C "$dest" rm -rf --ignore-unmatch .
-          cp -a "$RUNNER_TEMP/anywhere-site/." "$dest/"
+          cp -a "$RUNNER_TEMP/anywhere-output/." "$dest/"
           git -C "$dest" add -A
           if ! git -C "$dest" diff --cached --quiet; then
-            git -C "$dest" commit -m 'Publish Anywhere rule sets and Hub'
+            git -C "$dest" commit -m 'Publish Anywhere rule sets and catalog'
             git -C "$dest" push origin HEAD:refs/heads/anywhere-published
           fi
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: ${{ runner.temp }}/anywhere-site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/deploy-pages@v4
-        id: deployment

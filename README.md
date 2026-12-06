@@ -1,6 +1,6 @@
 # Private Proxy
 
-面向 Mihomo / Clash Meta、Shadowrocket 和 sing-box 的代理规则集合与规则生成工具。
+面向 Mihomo / Clash Meta、Shadowrocket、sing-box 和 Anywhere 的代理规则集合与规则生成工具。
 
 本项目从多个公开规则源获取规则，按用途合并、去重、校验，并输出为不同客户端可以直接使用的格式。
 
@@ -66,6 +66,10 @@ rules:
 ### Shadowrocket
 
 导入 [Shadowrocket/config.conf](Shadowrocket/config.conf)，再选择自己的代理节点。配置直接引用 [Sukka 的 Surge 规则](https://ruleset.skk.moe/)，下载和 CDN 流量使用 `PROXY`。
+
+### Anywhere
+
+[推荐规则与订阅地址](Anywhere/README.md) · [完整规则目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md)
 
 ### sing-box
 
