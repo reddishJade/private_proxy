@@ -3,7 +3,12 @@
     "sogouinput",
     "neteasemusic",
     "clash_fake_ip_filter",
-    "reject-url-regex"
+    "reject-url-regex",
+    "reject",
+    "reject-drop",
+    "reject-no-drop",
+    "reject_extra",
+    "reject_phishing"
   ],
   "merge": {
     "china_ip_ipv6": "china_ip"
@@ -19,7 +24,6 @@
     "microsoft": "MicrosoftServices",
     "microsoft_cdn": "MicrosoftCDN",
     "telegram": "Telegram",
-    "reject": "Reject",
     "teleproto": "Teleproto"
   },
   "metadata": {
@@ -153,36 +157,6 @@
       "开发",
       "PROXY",
       "GitLab 专项。",
-      true
-    ],
-    "reject": [
-      "拦截",
-      "REJECT",
-      "Sukka 主广告拦截，按需导入所有分片。",
-      true
-    ],
-    "reject-drop": [
-      "拦截",
-      "REJECT",
-      "Sukka DROP 集合；Anywhere REJECT 与 DROP 不完全等价。",
-      true
-    ],
-    "reject-no-drop": [
-      "拦截",
-      "REJECT",
-      "Sukka no-drop 集合；Anywhere REJECT 与原行为不完全等价。",
-      true
-    ],
-    "reject_extra": [
-      "拦截",
-      "REJECT",
-      "Sukka 扩展拦截，体积大。",
-      true
-    ],
-    "reject_phishing": [
-      "拦截",
-      "REJECT",
-      "Sukka 钓鱼域名拦截。",
       true
     ],
     "stream": [
@@ -328,5 +302,9 @@
         }
       ]
     }
+  ],
+  "excludePrefixes": [
+    "reject-",
+    "reject_"
   ]
 }

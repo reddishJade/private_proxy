@@ -119,7 +119,7 @@ function splitSet(c){
 }
 
 function ruleFile(c){
- const route=c.item.policy==="DIRECT"?1:c.item.policy==="REJECT"?2:0;
+ const route=c.item.policy==="DIRECT"?1:0;
  return ["# NAME: "+c.item.id,"# DESCRIPTION: "+c.item.description,"# RULES: "+c.all.size,"# RECOMMENDED: "+c.item.policy,...c.reports.map(x=>"# SOURCE: "+x.source+"; accepted="+x.accepted+"; widened="+x.exactWidened+"; exact skipped="+x.exactSkipped+"; unsupported="+x.unsupported+"; excluded="+x.excluded+"; telemetry="+x.telemetry+"; marker="+x.markers),"name = "+c.item.id,"routing = "+route,"",...[...c.all].sort(),""].join("\n");
 }
 
@@ -149,12 +149,12 @@ const files=(await readdir(resolve(root,"Mihomo/Provider"))).filter(x=>/^skk-.*\
 const grouped=new Map(),unavailable=[];
 for(const file of files){
  const stem=file.slice(4,-5).replace(/@ip$/,"");
- if(config.exclude.includes(stem))continue;
+ if(config.exclude.includes(stem)||config.excludePrefixes.some(prefix=>stem.startsWith(prefix)))continue;
  const group=config.merge[stem]||stem;
  if(!grouped.has(group))grouped.set(group,[]);
  grouped.get(group).push({path:"Mihomo/Provider/"+file,format:"yaml",origin:"https://ruleset.skk.moe/ (Code/skk_ruleset.py → "+file+")"});
 }
-for(const k of ["apple_cdn","microsoft_cdn","domestic","telegram","reject"])if(!grouped.has(k))throw Error("Missing SKK provider "+k);
+for(const k of ["apple_cdn","microsoft_cdn","domestic","telegram"])if(!grouped.has(k))throw Error("Missing SKK provider "+k);
 const catalog=[...grouped].map(([stem,sources])=>{
  const [group,policy,description,optional]=config.metadata[stem]||(stem.startsWith("stream_")?["媒体","PROXY","Sukka 地区流媒体："+stem,true]:["Sukka 其他","OPTIONAL","Sukka 原始分类："+stem,true]);
  return {id:config.names[stem]||stem,group,policy,description,optional,sources,widen:true,allowSingle:stem==="lan",allowEmptySource:true,family:"Sukka",upstreamName:stem};
@@ -183,7 +183,7 @@ for(const item of catalog){
  compiled.push(c);
 }
 const audit=finalize(compiled);
-for(const c of compiled){if(!c.all.size||(c.item.external&&c.all.size>100000))throw Error("Bad rule count: "+c.item.id);}
+for(const c of compiled){if(c.item.policy==="REJECT"||/^reject(?:$|[-_])/i.test(c.item.upstreamName||c.item.id))throw Error("Reject is excluded: "+c.item.id);if(!c.all.size||(c.item.external&&c.all.size>100000))throw Error("Bad rule count: "+c.item.id);}
 await mkdir(resolve(target,"Rules"),{recursive:true});
 const rows=[];
 for(const original of compiled){
@@ -197,7 +197,7 @@ for(const original of compiled){
    rows.push({...c.item,count:c.all.size,reports:c.reports,sha256:createHash("sha256").update(body).digest("hex")});
  }
 }
-await writeFile(resolve(target,"unavailable.json"),JSON.stringify({excluded:config.exclude,unavailable},null,2)+"\n");
+await writeFile(resolve(target,"unavailable.json"),JSON.stringify({excluded:config.exclude,excludedPrefixes:config.excludePrefixes,unavailable},null,2)+"\n");
 await writeFile(resolve(target,"catalog.json"),JSON.stringify(rows,null,2)+"\n");
 await writeFile(resolve(target,"audit.json"),JSON.stringify(audit,null,2)+"\n");
 await writeFile(resolve(target,"index.html"),await readFile(resolve(root,"Anywhere/index.html")));
