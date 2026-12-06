@@ -1,0 +1,34 @@
+# NAME: GitHub
+# DESCRIPTION: 代码托管、Release、容器镜像；排除通用 npm 与 Copilot 根域名。
+# RULES: 26
+# RECOMMENDED: PROXY
+# SOURCE: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list; accepted=26; widened=0; exact skipped=0; unsupported=1; excluded=4; telemetry=0; marker=0
+name = GitHub
+routing = 0
+
+2, atom.io
+2, dependabot.com
+2, ghcr.io
+2, git.io
+2, github-atom-io-herokuapp-com.freetls.fastly.net
+2, github-avatars.oss-cn-hongkong.aliyuncs.com
+2, github-cloud.s3.amazonaws.com
+2, github.blog
+2, github.com
+2, github.community
+2, github.dev
+2, github.io
+2, githubapp.com
+2, githubassets.com
+2, githubhackathon.com
+2, githubpreview.dev
+2, githubstatus.com
+2, githubuniverse.com
+2, githubusercontent.com
+2, myoctocat.com
+2, npm.community
+2, opensource.guide
+2, rawgit.com
+2, rawgithub.com
+2, repo.new
+2, thegithubshop.com

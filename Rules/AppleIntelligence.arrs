@@ -1,0 +1,13 @@
+# NAME: AppleIntelligence
+# DESCRIPTION: Apple Intelligence 专项；需要时固定地区，规则无法解除账号/设备限制。
+# RULES: 5
+# RECOMMENDED: PROXY
+# SOURCE: https://ruleset.skk.moe/Clash/non_ip/apple_intelligence.txt; accepted=5; widened=5; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = AppleIntelligence
+routing = 0
+
+2, apple-relay.apple.com
+2, apple-relay.cloudflare.com
+2, apple-relay.fastly-edge.com
+2, cp4.cloudflare.com
+2, gspe1-ssl.ls.apple.com

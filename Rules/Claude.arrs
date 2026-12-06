@@ -1,0 +1,29 @@
+# NAME: Claude
+# DESCRIPTION: Anthropic / Claude Code 专用域名，排除共享分析和 MCP 通用生态。
+# RULES: 21
+# RECOMMENDED: PROXY
+# SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic; accepted=19; widened=1; exact skipped=0; unsupported=0; excluded=0; telemetry=2; marker=0
+name = Claude
+routing = 0
+
+2, ant.dev
+2, anthropic.auth0.com
+2, anthropic.com
+2, anthropic.com.cdn.cloudflare.net
+2, anthropic.team
+2, antspace.dev
+2, chatbotclaude.com
+2, clau.de
+2, claude.ai
+2, claude.app
+2, claude.com
+2, claude.dev
+2, claude.new
+2, claude.site
+2, claudeacademy.com
+2, claudemcpclient.com
+2, claudemcpcontent.com
+2, claudepages.dev
+2, claudestudio.com
+2, claudeusercontent.com
+2, servd-anthropic-website.b-cdn.net

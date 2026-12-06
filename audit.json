@@ -1,0 +1,4626 @@
+{
+  "duplicates": [
+    {
+      "row": "2, pkoplink.com",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, szbdyd.com",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, getui.cn",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, xycdn.com",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, jiguang.cn",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, jpush.cn",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, jpush.io",
+      "ids": [
+        "ChinaDomain",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, dl.delivery.mp.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, officewebapps.cn",
+      "ids": [
+        "ChinaDomain",
+        "MicrosoftCN"
+      ]
+    },
+    {
+      "row": "2, outlook.cn",
+      "ids": [
+        "ChinaDomain",
+        "MicrosoftCN"
+      ]
+    },
+    {
+      "row": "2, sharepoint.cn",
+      "ids": [
+        "ChinaDomain",
+        "MicrosoftCN"
+      ]
+    },
+    {
+      "row": "2, gspe19-cn-ssl.ls.apple.com",
+      "ids": [
+        "AppleCN",
+        "AppleCDN"
+      ]
+    },
+    {
+      "row": "2, gs-loc-cn.apple.com",
+      "ids": [
+        "AppleCN",
+        "AppleCDN"
+      ]
+    },
+    {
+      "row": "2, iadsdk.apple.com",
+      "ids": [
+        "AppleCDN",
+        "Reject"
+      ]
+    },
+    {
+      "row": "2, gspe1-ssl.ls.apple.com",
+      "ids": [
+        "AppleIntelligence",
+        "AppleNews"
+      ]
+    },
+    {
+      "row": "2, onedrive.com",
+      "ids": [
+        "MicrosoftServices",
+        "OneDrive"
+      ]
+    },
+    {
+      "row": "2, sharepoint.com",
+      "ids": [
+        "MicrosoftServices",
+        "OneDrive"
+      ]
+    },
+    {
+      "row": "2, sharepointonline.com",
+      "ids": [
+        "MicrosoftServices",
+        "OneDrive"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "narrow": "AppleCN",
+      "domain": "cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
+      "domain": "cn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
+      "domain": "cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
+      "domain": "gspe19-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
+      "domain": "appleintelligencefeedback.care.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
+      "domain": "gs-loc-cn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "adcdownload.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "amp-api.media.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "app-site-association.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "appldnld.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "appldnld.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "appleid.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn-cn1.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn-cn2.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn-cn3.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn-cn4.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn1.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn2.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn3.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdn4.apple-mapkit.com",
+      "broad": "AppleServices",
+      "suffix": "apple-mapkit.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cds-cdn.v.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cds.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cdsassets.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "certs.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl1.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl2-cn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl2.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl3.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl4-cn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl4.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cl5.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "clientflow.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cn-smp-paymentservices.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "configuration.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "crl.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cstat.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "cstat.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "dejavu.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "devimages-cdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "devstreaming-cdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "download.developer.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "experiments.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gs-loc-cn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gs-loc.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp10-ssl-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp11-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp12-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp13-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp4-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp5-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gsp85-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe11-2-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe19-2-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe19-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe19-cn.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe21-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe35-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "gspe79-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "guzzoni-apple-com.v.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "guzzoni.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "guzzoni.smoot.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "iadsdk.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "init-kt.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "init-p01md-lb.push-apple.com.akadns.net",
+      "broad": "AppleServices",
+      "suffix": "push-apple.com.akadns.net"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "init-p01md.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "init-p01st-lb.push-apple.com.akadns.net",
+      "broad": "AppleServices",
+      "suffix": "push-apple.com.akadns.net"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "init-s01st-lb.push-apple.com.akadns.net",
+      "broad": "AppleServices",
+      "suffix": "push-apple.com.akadns.net"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "init.ess.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "iosapps.itunes.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "ipcdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "iphone-ld.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "itunesconnect.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "mensura.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "mesu.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "ml.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "music.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "ocsp.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "ocsp2.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "oscdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "osxapps.itunes.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "pancake.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "pba0.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "probe.siri.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "publicassets.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "seed-sequoia.siri.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "seed-swallow.siri.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "seed.siri.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "sequoia.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "sh-pod2-smp-device.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "shazam-insights.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "smp-device-content.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "static.gc.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "stocks-sparkline.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "store.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "store.storeimages.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "support.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swallow-apple-com.v.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swallow.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swcatalog.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swcdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swcdn.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swdist.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "swscan.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "sylvan.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "tj-pod1-smp-device.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "updates-http.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "updates.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "valid.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "weather-data.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "weather-map.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "weather-map2.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "weatherkit.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "www.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCDN",
+      "domain": "xp.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleIntelligence",
+      "domain": "apple-relay.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleIntelligence",
+      "domain": "gspe1-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "hls-amt.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "hls-amt.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "hls.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "hls.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "np-edge.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "np-edge.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "play-edge.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "play-edge.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "uts-api.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "uts-api.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleTV",
+      "domain": "tv.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleNews",
+      "domain": "gspe1-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleNews",
+      "domain": "news-client-search.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "TestFlight",
+      "domain": "beta.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "TestFlight",
+      "domain": "testflight.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "MicrosoftCN",
+      "domain": "cn.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "MicrosoftCN",
+      "domain": "ditu.live.com",
+      "broad": "MicrosoftServices",
+      "suffix": "live.com"
+    },
+    {
+      "narrow": "MicrosoftCN",
+      "domain": "r.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "MicrosoftCN",
+      "domain": "th.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "MicrosoftCN",
+      "domain": "bj1.api.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "MicrosoftCN",
+      "domain": "shell.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "b.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "ctldl.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "download.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "f.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res-1.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res-2.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res-h3.public.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "statics.teams.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCopilot",
+      "domain": "sydney.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "YouTube",
+      "domain": "youtubei.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "GitHub",
+      "domain": "github-avatars.oss-cn-hongkong.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "geller-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "generativelanguage.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "proactivebackend-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "robinfrontend-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "alkalicore-pa.clients6.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "alkalimakersuite-pa.clients6.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "webchannel-alkalimakersuite-pa.clients6.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "makersuite.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "aistudio.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "bard.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "gemini.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "gemini.gstatic.com",
+      "broad": "Google",
+      "suffix": "gstatic.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "geminiweb-pa.clients.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "geminiweb-pa.clients6.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "appsgenaiserver-pa.clients.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "appsgenaiserver-pa.clients6.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "appsgenaiserver-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "cloudaicompanion.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "cloudcode-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "daily-cloudcode-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "notebooklm-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "notebooklm.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "labstailwind.pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "notebook.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "notebooklm.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "jules.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "labs.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "flow.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "aisandbox-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "aicode.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "aida.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "opal.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "antigravity-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Gemini",
+      "domain": "antigravity.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "a0.app.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "abtest-ch.snssdk.com",
+      "broad": "ChinaDomain",
+      "suffix": "snssdk.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad-cdn.qingting.fm",
+      "broad": "ChinaDomain",
+      "suffix": "qingting.fm"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad-download.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad-scope.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad-sdk-config.youdao.com",
+      "broad": "ChinaDomain",
+      "suffix": "youdao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.12306.cn",
+      "broad": "ChinaDomain",
+      "suffix": "12306.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.api.3g.youku.com",
+      "broad": "ChinaDomain",
+      "suffix": "youku.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.bn.netease.com",
+      "broad": "ChinaDomain",
+      "suffix": "netease.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.cctv.com",
+      "broad": "ChinaDomain",
+      "suffix": "cctv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.duoduo.link",
+      "broad": "ChinaDomain",
+      "suffix": "duoduo.link"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.iot.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.jia.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.life.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.maoyan.com",
+      "broad": "ChinaDomain",
+      "suffix": "maoyan.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.partner.gifshow.com",
+      "broad": "ChinaDomain",
+      "suffix": "gifshow.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.player.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.qingting.fm",
+      "broad": "ChinaDomain",
+      "suffix": "qingting.fm"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.tencentmusic.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencentmusic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.toutiao.com",
+      "broad": "ChinaDomain",
+      "suffix": "toutiao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.v3mh.com",
+      "broad": "ChinaDomain",
+      "suffix": "v3mh.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.winrar.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.ximalaya.com",
+      "broad": "ChinaDomain",
+      "suffix": "ximalaya.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ad4.sina.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adapi.izuiyou.com",
+      "broad": "ChinaDomain",
+      "suffix": "izuiyou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adash-emas.cn-hangzhou.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adashbc.ut.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adashx.m.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adashxgc.ut.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adbox.sina.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adc.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adcdn.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adcdn.tencentmusic.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencentmusic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adclick.tencentmusic.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencentmusic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "addata.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adeng.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adexpo.tencentmusic.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencentmusic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adfilter.imtt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adimg.uve.weibo.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adks.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adlog.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adm.funshion.com",
+      "broad": "ChinaDomain",
+      "suffix": "funshion.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adreq.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-api-o.api.leiniao.com",
+      "broad": "ChinaDomain",
+      "suffix": "leiniao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-img-al.xhscdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xhscdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-img-bak.xhscdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xhscdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-img-qc.xhscdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xhscdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-marketing-vivofs.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-shopping.shouqianba.com",
+      "broad": "ChinaDomain",
+      "suffix": "shouqianba.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-video-al.xhscdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xhscdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-video-qc.xhscdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xhscdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads-vp5.xhscdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xhscdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.95516.com",
+      "broad": "ChinaDomain",
+      "suffix": "95516.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.cup.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "cup.com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.cup.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.ishansong.com",
+      "broad": "ChinaDomain",
+      "suffix": "ishansong.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.service.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.v3mh.com",
+      "broad": "ChinaDomain",
+      "suffix": "v3mh.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads.youtube.com",
+      "broad": "YouTube",
+      "suffix": "youtube.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads3-normal-hl.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads3-normal-lf.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads3-normal-lq.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads3-normal.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads5-normal-hl.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads5-normal-lf.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads5-normal-lq.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ads5-normal.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adscdn.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsdk.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adse.test.ximalaya.com",
+      "broad": "ChinaDomain",
+      "suffix": "ximalaya.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adse.wsa.ximalaya.com",
+      "broad": "ChinaDomain",
+      "suffix": "ximalaya.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adse.ximalaya.com",
+      "broad": "ChinaDomain",
+      "suffix": "ximalaya.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsebs.ximalaya.com",
+      "broad": "ChinaDomain",
+      "suffix": "ximalaya.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adservice.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adserviceretry.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfile.bssdlbig.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfile.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfilebssdlbig.ali.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfileretry.service.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfs-sdkconfig.heytapimage.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapimage.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfs.heytapimage.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapimage.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsfs.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adslvfile.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsmind.gdtimg.com",
+      "broad": "ChinaDomain",
+      "suffix": "gdtimg.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adsp.xunlei.com",
+      "broad": "ChinaDomain",
+      "suffix": "xunlei.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adstat.izuiyou.com",
+      "broad": "ChinaDomain",
+      "suffix": "izuiyou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adstats.tencentmusic.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencentmusic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adstextview.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adstore-1252524079.file.myqcloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "myqcloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adstore-index-1252524079.file.myqcloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "myqcloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adstrategy.biz.weibo.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adtrack.quark.cn",
+      "broad": "ChinaDomain",
+      "suffix": "quark.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adui.tg.meitu.com",
+      "broad": "ChinaDomain",
+      "suffix": "meitu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adv.sec.intl.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adv.sec.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adx-open-service.youku.com",
+      "broad": "ChinaDomain",
+      "suffix": "youku.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adx.ads.heytapmobi.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapmobi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adx.ads.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adx.appsdk.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adxlog-adnet.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adxlog.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adxserver.ad.cmvideo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "cmvideo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "adxstatic.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "aegis.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "agn.aty.sohu.com",
+      "broad": "ChinaDomain",
+      "suffix": "sohu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "aiseet.aa.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ali-ad.a.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ali-p2p-v2.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "alltbcsp2p.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "als.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "amdcopen.m.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "analysis.chatglm.cn",
+      "broad": "ChinaDomain",
+      "suffix": "chatglm.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "analytics.oceanengine.com",
+      "broad": "ChinaDomain",
+      "suffix": "oceanengine.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "analytics.woozooo.com",
+      "broad": "ChinaDomain",
+      "suffix": "woozooo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "android.bugly.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "andrqd.play.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ap.dongdianqiu.com",
+      "broad": "ChinaDomain",
+      "suffix": "dongdianqiu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ap.dongqiudi.com",
+      "broad": "ChinaDomain",
+      "suffix": "dongqiudi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "apd-pcdnwxlogin.teg.tencent-cloud.net",
+      "broad": "ChinaDomain",
+      "suffix": "tencent-cloud.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "apd-pcdnwxnat.teg.tencent-cloud.net",
+      "broad": "ChinaDomain",
+      "suffix": "tencent-cloud.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "apd-pcdnwxstat.teg.tencent-cloud.net",
+      "broad": "ChinaDomain",
+      "suffix": "tencent-cloud.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api-ad-data.kajicam.com",
+      "broad": "ChinaDomain",
+      "suffix": "kajicam.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api-ad-product.huxiu.com",
+      "broad": "ChinaDomain",
+      "suffix": "huxiu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api-ad.kajicam.com",
+      "broad": "ChinaDomain",
+      "suffix": "kajicam.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api-adservices.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api-gd.hiaiabc.com",
+      "broad": "ChinaDomain",
+      "suffix": "hiaiabc.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api.e.kuaishou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kuaishou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api.htp.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api.installer.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api.kingdata.ksyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "ksyun.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "api5-normal-quic-lf.ixigua.com",
+      "broad": "ChinaDomain",
+      "suffix": "ixigua.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "apmplus.volces.com",
+      "broad": "ChinaDomain",
+      "suffix": "volces.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "appcfg.v.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "applog-perf.uc.cn",
+      "broad": "ChinaDomain",
+      "suffix": "uc.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "applog.lc.quark.cn",
+      "broad": "ChinaDomain",
+      "suffix": "quark.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "applog.uc.cn",
+      "broad": "ChinaDomain",
+      "suffix": "uc.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "applog.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "audid-api.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "b1-data.ads.heytapmobi.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapmobi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "badjs.weixinbridge.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixinbridge.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "baichuan-sdk.alicdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "alicdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "baichuan-sdk.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bdad.123pan.cn",
+      "broad": "ChinaDomain",
+      "suffix": "123pan.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bdapi-ads.realmemobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "realmemobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bdapi-in-ads.realmemobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "realmemobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bdapi.ads.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "beacon-api.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "beacon.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "beaconcdn.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bes-mtj.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bgg.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "biz.weibo.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "books-analytics-events.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "boost-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bootpreload.uve.weibo.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "brandadsstatic.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "browser.events.data.msn.cn",
+      "broad": "MicrosoftCN",
+      "suffix": "msn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "browser.events.data.msn.com",
+      "broad": "MicrosoftServices",
+      "suffix": "msn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "bsrv.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "c.gj.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "c.kuaiduizuoye.com",
+      "broad": "ChinaDomain",
+      "suffix": "kuaiduizuoye.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "c.sayhi.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "c2.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "canvas-cdn.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cbjs.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ccc-x.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cdn-ad.wtzw.com",
+      "broad": "ChinaDomain",
+      "suffix": "wtzw.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cdn-ads.oss-cn-shanghai.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cdn-plugin-sync-upgrade-juui.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cdn.hpplay.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cdn.iads.unitychina.cn",
+      "broad": "ChinaDomain",
+      "suffix": "unitychina.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cdn.ynuf.aliapp.org",
+      "broad": "ChinaDomain",
+      "suffix": "aliapp.org"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cfg.imtt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "chat1.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ck.ads.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "click.oneplus.cn",
+      "broad": "ChinaDomain",
+      "suffix": "oneplus.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "client-upload.cn-shanghai.log.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "clog.miguvideo.com",
+      "broad": "ChinaDomain",
+      "suffix": "miguvideo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "collect.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "commdata.v.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "commercial.shouji.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "conf.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "cpro.baidustatic.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidustatic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "crash2.zhihu.com",
+      "broad": "ChinaDomain",
+      "suffix": "zhihu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "crashlyticsreports-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "data-sdk-uuid-log.d.meituan.net",
+      "broad": "ChinaDomain",
+      "suffix": "meituan.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "data.ads.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "data.mistat.india.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "data.mistat.rus.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "data.mistat.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "datacollection.uve.weibo.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "diagnosis.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dm.toutiao.com",
+      "broad": "ChinaDomain",
+      "suffix": "toutiao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dsp-x.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dsp.fcbox.com",
+      "broad": "ChinaDomain",
+      "suffix": "fcbox.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dsplog-adnet.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "du-app.cn-hangzhou.log.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dualstack-logs.amap.com",
+      "broad": "ChinaDomain",
+      "suffix": "amap.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dxp.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dyp2p-ali.douyucdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "douyucdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "dyp2p-hw.douyucdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "douyucdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "e.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "eclick.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ef-dongfeng.tanx.com",
+      "broad": "ChinaDomain",
+      "suffix": "tanx.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "entry.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "fclog.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "feed-image.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "file.daihuo.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "firebaselogging-pa.googleapis.com",
+      "broad": "Google",
+      "suffix": "googleapis.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "fp-it.fengkongcloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "fengkongcloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "frontend-perf-service.e.kuaishou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kuaishou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "fxgate.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "g-adnet.hiaiabc.com",
+      "broad": "ChinaDomain",
+      "suffix": "hiaiabc.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "g.cn.miaozhen.com",
+      "broad": "ChinaDomain",
+      "suffix": "miaozhen.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "g.dtv.cn.miaozhen.com",
+      "broad": "ChinaDomain",
+      "suffix": "miaozhen.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "gdfp.gifshow.com",
+      "broad": "ChinaDomain",
+      "suffix": "gifshow.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ggx.cmvideo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "cmvideo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ggx01.miguvideo.com",
+      "broad": "ChinaDomain",
+      "suffix": "miguvideo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ggx03.miguvideo.com",
+      "broad": "ChinaDomain",
+      "suffix": "miguvideo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "globalapi.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "gorgon.youdao.com",
+      "broad": "ChinaDomain",
+      "suffix": "youdao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "grs.dbankcloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "dbankcloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "grs.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "gslb.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "gvideo.qpic.cn",
+      "broad": "ChinaDomain",
+      "suffix": "qpic.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "gw5.push.mcp.weibo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "gw6.push.mcp.weibo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "h-adashx.ut.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "h.trace.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "h5.analytics.126.net",
+      "broad": "ChinaDomain",
+      "suffix": "126.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "h5.hpplay.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hc-ssp.sm.cn",
+      "broad": "ChinaDomain",
+      "suffix": "sm.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hm.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hmma.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hotupgrade.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "houyi.kkmh.com",
+      "broad": "ChinaDomain",
+      "suffix": "kkmh.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hpplay.cdn.cibn.cc",
+      "broad": "ChinaDomain",
+      "suffix": "cibn.cc"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "httpdns.bcelive.com",
+      "broad": "ChinaDomain",
+      "suffix": "bcelive.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "httpdns.ocloud.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hugelog.fcbox.com",
+      "broad": "ChinaDomain",
+      "suffix": "fcbox.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "huichuan-mc.sm.cn",
+      "broad": "ChinaDomain",
+      "suffix": "sm.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "huichuan.sm.cn",
+      "broad": "ChinaDomain",
+      "suffix": "sm.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "huodong.ios.shouji.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "huodong.weibo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hw-ot-ad.a.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hw-p2p.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hybrid.miniapp.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hye.comp.360os.com",
+      "broad": "ChinaDomain",
+      "suffix": "360os.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "hyt.comp.360os.com",
+      "broad": "ChinaDomain",
+      "suffix": "360os.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iad.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iad.g.163.com",
+      "broad": "ChinaDomain",
+      "suffix": "163.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iadcontent.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iadmoo.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iadmusicmat.music.126.net",
+      "broad": "ChinaDomain",
+      "suffix": "126.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iadsdk.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ifacelog.iqiyi.com",
+      "broad": "ChinaDomain",
+      "suffix": "iqiyi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ifs.tanx.com",
+      "broad": "ChinaDomain",
+      "suffix": "tanx.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ii.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "image-ad.sm.cn",
+      "broad": "ChinaDomain",
+      "suffix": "sm.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "image.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "imdns.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "img-c.heytapimage.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapimage.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "img-x.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "img2.360buyimg.com",
+      "broad": "ChinaDomain",
+      "suffix": "360buyimg.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "imp-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ios.bugly.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iot-eu-logser.realme.com",
+      "broad": "ChinaDomain",
+      "suffix": "realme.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "iot-logser.realme.com",
+      "broad": "ChinaDomain",
+      "suffix": "realme.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ipv4.kkmh.com",
+      "broad": "ChinaDomain",
+      "suffix": "kkmh.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ixav-cse.avlyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "avlyun.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "janapi.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "jpush.html5.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "jswebcollects.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "kde.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "kepler.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "knicks.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ks-p2p-v2.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ks-p2p.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ks.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "kwpush.kuwo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "kuwo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "lf-event-manager.oceanengine.com",
+      "broad": "ChinaDomain",
+      "suffix": "oceanengine.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "liveats-vod.video.ptqy.gitv.tv",
+      "broad": "ChinaDomain",
+      "suffix": "gitv.tv"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "livep.l.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "lives.l.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "lives.l.ott.video.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "livewebbs2pcdn.msstatic.com",
+      "broad": "ChinaDomain",
+      "suffix": "msstatic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "loading-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-api-mn.huxiu.com",
+      "broad": "ChinaDomain",
+      "suffix": "huxiu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-api.huxiu.com",
+      "broad": "ChinaDomain",
+      "suffix": "huxiu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-auth.zztfly.com",
+      "broad": "ChinaDomain",
+      "suffix": "zztfly.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-sdk.gifshow.com",
+      "broad": "ChinaDomain",
+      "suffix": "gifshow.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-sdk.ksapisrv.com",
+      "broad": "ChinaDomain",
+      "suffix": "ksapisrv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-upload.mihoyo.com",
+      "broad": "ChinaDomain",
+      "suffix": "mihoyo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-verify.dutils.com",
+      "broad": "ChinaDomain",
+      "suffix": "dutils.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log-verify.hiaiabc.com",
+      "broad": "ChinaDomain",
+      "suffix": "hiaiabc.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.aispeech.com",
+      "broad": "ChinaDomain",
+      "suffix": "aispeech.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.amemv.com",
+      "broad": "ChinaDomain",
+      "suffix": "amemv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.avlyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "avlyun.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.iflytek.com",
+      "broad": "ChinaDomain",
+      "suffix": "iflytek.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.ireader.com",
+      "broad": "ChinaDomain",
+      "suffix": "ireader.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.kuwo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "kuwo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.stat.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.tbs.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.web.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "log1.cmpassport.com",
+      "broad": "ChinaDomain",
+      "suffix": "cmpassport.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logbak.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logs-bigdata.yeehaw.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logs.amap.com",
+      "broad": "ChinaDomain",
+      "suffix": "amap.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logservice.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logservice1.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logtj.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logupdate.avlyun.sec.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logv2.ireader.com",
+      "broad": "ChinaDomain",
+      "suffix": "ireader.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "logwebs.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "lookup.api.bsb.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "luimg.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "m-adnet.hiaiabc.com",
+      "broad": "ChinaDomain",
+      "suffix": "hiaiabc.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "m.ad.zhangyue.com",
+      "broad": "ChinaDomain",
+      "suffix": "zhangyue.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "m.atm.youku.com",
+      "broad": "ChinaDomain",
+      "suffix": "youku.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "m1.ad.10010.com",
+      "broad": "ChinaDomain",
+      "suffix": "10010.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mapi.m.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "masdkv6.3g.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mazu.m.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mbdlog.iqiyi.com",
+      "broad": "ChinaDomain",
+      "suffix": "iqiyi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "metrics.data.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "metrics.icloud.com",
+      "broad": "AppleServices",
+      "suffix": "icloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "metrics2.data.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mi.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "miav-cse.avlyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "avlyun.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "miui-fxcse.avlyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "avlyun.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mnqlog.ldmnq.com",
+      "broad": "ChinaDomain",
+      "suffix": "ldmnq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobads-logs.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobads-pre-config.cdn.bcebos.com",
+      "broad": "ChinaDomain",
+      "suffix": "bcebos.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobads.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobaliyun.res.mgtv.com",
+      "broad": "ChinaDomain",
+      "suffix": "mgtv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobile.da.mgtv.com",
+      "broad": "ChinaDomain",
+      "suffix": "mgtv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobilead.kuwo.cn",
+      "broad": "ChinaDomain",
+      "suffix": "kuwo.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mobilelog.kugou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kugou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "monitor-uu.play.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "monitor.music.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "music.qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "monitor.music.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "monitor.uu.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "monsetting.toutiao.com",
+      "broad": "ChinaDomain",
+      "suffix": "toutiao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "msg-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mssdk.volces.com",
+      "broad": "ChinaDomain",
+      "suffix": "volces.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mssdk.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "mtj.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "nadvideo2.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "nex.163.com",
+      "broad": "ChinaDomain",
+      "suffix": "163.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "notes-analytics-events.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "notify.sec.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "nsclick.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "o2o.api.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ogads-pa.clients6.google.com",
+      "broad": "Google",
+      "suffix": "google.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "omgmta.play.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "open.e.kuaishou.cn",
+      "broad": "ChinaDomain",
+      "suffix": "kuaishou.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "open.e.kuaishou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kuaishou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "open.kuaishouzt.com",
+      "broad": "ChinaDomain",
+      "suffix": "kuaishouzt.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "open.kwaizt.com",
+      "broad": "ChinaDomain",
+      "suffix": "kwaizt.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "open.snssdk.com",
+      "broad": "ChinaDomain",
+      "suffix": "snssdk.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "optimus-ads.amap.com",
+      "broad": "ChinaDomain",
+      "suffix": "amap.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "orbit.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "oth.eve.mdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "oth.str.mdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "otheve.play.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "outlookads.live.com",
+      "broad": "MicrosoftServices",
+      "suffix": "live.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "p.l.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "p.s.360.cn",
+      "broad": "ChinaDomain",
+      "suffix": "360.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "p2pchunk-table.douyucdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "douyucdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "p2plive-ali.douyucdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "douyucdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "p2pupdate.gamedl.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "p2pupgrade.gamedl.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "paster-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pcdn.xmcdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "xmcdn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pcdn.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pcm-img.zhls.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pgdt.gtimg.cn",
+      "broad": "ChinaDomain",
+      "suffix": "gtimg.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pig.pupuapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "pupuapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pin.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pl.cp31.ott.cibntv.net",
+      "broad": "ChinaDomain",
+      "suffix": "cibntv.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pms.mb.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "policy.video.ptqy.gitv.tv",
+      "broad": "ChinaDomain",
+      "suffix": "gitv.tv"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "pos.baidu.com",
+      "broad": "ChinaDomain",
+      "suffix": "baidu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "promotion-partner.kuaishou.com",
+      "broad": "ChinaDomain",
+      "suffix": "kuaishou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "proxy.advp.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "public.gdtimg.com",
+      "broad": "ChinaDomain",
+      "suffix": "gdtimg.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "q.i.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "qn-cdnfile1pcdn.msstatic.com",
+      "broad": "ChinaDomain",
+      "suffix": "msstatic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "qqdata.ab.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "qzs.gdtimg.com",
+      "broad": "ChinaDomain",
+      "suffix": "gdtimg.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "recmd-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "report.tencentmusic.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencentmusic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "report.tv.kohesport.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "res.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "res1.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "res2.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "res3.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "resource-cmp.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "review.gdtimg.com",
+      "broad": "ChinaDomain",
+      "suffix": "gdtimg.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "roi.soulapp.cn",
+      "broad": "ChinaDomain",
+      "suffix": "soulapp.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "rp.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "rps.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "rpt.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "saas.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "safebrowsing.urlsec.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdk-cache.video.ptqy.gitv.tv",
+      "broad": "ChinaDomain",
+      "suffix": "gitv.tv"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdk.adhuanxiao.com",
+      "broad": "ChinaDomain",
+      "suffix": "adhuanxiao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdk.e.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdk.markmedia.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkapp.uve.weibo.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkauth.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkconf.avlyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "avlyun.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkconfig.ad.intl.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkconfig.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkconfig.play.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkconfig.video.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkoptedge.chinanetcenter.com",
+      "broad": "ChinaDomain",
+      "suffix": "chinanetcenter.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdkreport.e.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sdktmp.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "search.ixigua.com",
+      "broad": "ChinaDomain",
+      "suffix": "ixigua.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "search3-search.ixigua.com",
+      "broad": "ChinaDomain",
+      "suffix": "ixigua.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "search5-search-hl.ixigua.com",
+      "broad": "ChinaDomain",
+      "suffix": "ixigua.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "search5-search.ixigua.com",
+      "broad": "ChinaDomain",
+      "suffix": "ixigua.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "securemetrics.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sensors-log.dongqiudi.com",
+      "broad": "ChinaDomain",
+      "suffix": "dongqiudi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sentry.music.163.com",
+      "broad": "ChinaDomain",
+      "suffix": "163.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "shihuo-new.log.shihuocdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "shihuocdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "shihuo.log.shihuocdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "shihuocdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "shouji.sogou.com",
+      "broad": "ChinaDomain",
+      "suffix": "sogou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "skdisplay.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sl.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "slb-p2p.vcloud.ks-live.com",
+      "broad": "ChinaDomain",
+      "suffix": "ks-live.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "smartad.10010.com",
+      "broad": "ChinaDomain",
+      "suffix": "10010.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sms.ads.oppomobile.com",
+      "broad": "ChinaDomain",
+      "suffix": "oppomobile.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sngmta.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "snowflake.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "staging-notify.sec.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "stat.dongqiudi.com",
+      "broad": "ChinaDomain",
+      "suffix": "dongqiudi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "stat.y.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "y.qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "stat.y.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "static-s.iqiyi.com",
+      "broad": "ChinaDomain",
+      "suffix": "iqiyi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "statichf.shihuocdn.cn",
+      "broad": "ChinaDomain",
+      "suffix": "shihuocdn.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "statics.woozooo.com",
+      "broad": "ChinaDomain",
+      "suffix": "woozooo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "stg-data.ads.heytapmobi.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapmobi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "stun.hitv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hitv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "sv-video.play.aiseet.atianqi.com",
+      "broad": "ChinaDomain",
+      "suffix": "atianqi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "syh-imp.cdnjtzy.com",
+      "broad": "ChinaDomain",
+      "suffix": "cdnjtzy.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "syh.zybang.com",
+      "broad": "ChinaDomain",
+      "suffix": "zybang.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t-dsp.pinduoduo.com",
+      "broad": "ChinaDomain",
+      "suffix": "pinduoduo.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t.l.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t.track.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t002.ottcn.com",
+      "broad": "ChinaDomain",
+      "suffix": "ottcn.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t1.a.market.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t2.a.market.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t3.a.market.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "t7z.cupid.ptqy.gitv.tv",
+      "broad": "ChinaDomain",
+      "suffix": "gitv.tv"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tangram.e.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tdc.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tdsdk.cpatrk.net",
+      "broad": "ChinaDomain",
+      "suffix": "cpatrk.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tencent-dtv.m.cn.miaozhen.com",
+      "broad": "ChinaDomain",
+      "suffix": "miaozhen.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "test.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "test.e.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tj.b.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tj.video.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmead.y.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "y.qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmead.y.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmeadcomm.y.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "y.qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmeadcomm.y.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmfmazu-wangka.m.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmfmazu.m.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmfsdk.m.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tmfsdktcpv4.m.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc0-bjlgy.zijieapi.com",
+      "broad": "ChinaDomain",
+      "suffix": "zijieapi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc3-aliec2.bytedance.com",
+      "broad": "ChinaDomain",
+      "suffix": "bytedance.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc3-aliec2.snssdk.com",
+      "broad": "ChinaDomain",
+      "suffix": "snssdk.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc3-alisc1.bytedance.com",
+      "broad": "ChinaDomain",
+      "suffix": "bytedance.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc3-alisc1.snssdk.com",
+      "broad": "ChinaDomain",
+      "suffix": "snssdk.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc3-bjlgy.bytedance.com",
+      "broad": "ChinaDomain",
+      "suffix": "bytedance.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tnc3-bjlgy.snssdk.com",
+      "broad": "ChinaDomain",
+      "suffix": "snssdk.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tpa-hcdn.iqiyi.com",
+      "broad": "ChinaDomain",
+      "suffix": "iqiyi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "trace.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "track.lc.quark.cn",
+      "broad": "ChinaDomain",
+      "suffix": "quark.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "track.uc.cn",
+      "broad": "ChinaDomain",
+      "suffix": "uc.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tracker-prd.aldi.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tracker.ai.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tracker.gitee.com",
+      "broad": "ChinaDomain",
+      "suffix": "gitee.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tracking-adnet.vivo.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tracking.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tracking.rus.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tuiguang.meitu.com",
+      "broad": "ChinaDomain",
+      "suffix": "meitu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tvapp.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tx-ad.a.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tx-kmpaudio.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tx-p2p-v2.pull.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tytx.m.cn.miaozhen.com",
+      "broad": "ChinaDomain",
+      "suffix": "miaozhen.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "tz.sec.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "uapi.ads.heytapmobi.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapmobi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "uedas.qidian.com",
+      "broad": "ChinaDomain",
+      "suffix": "qidian.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ulog-sdk.gifshow.com",
+      "broad": "ChinaDomain",
+      "suffix": "gifshow.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ulogjs.gifshow.com",
+      "broad": "ChinaDomain",
+      "suffix": "gifshow.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "umengacs.m.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "umengjmacs.m.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "union-record.oss-cn-zhangjiakou.aliyuncs.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyuncs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "upc.zztfly.com",
+      "broad": "ChinaDomain",
+      "suffix": "zztfly.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "update.avlyun.sec.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "upgrade-update.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "uranus.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "us.l.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v.adx.hubcloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v1-ad.video.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v2-ad.video.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v2-api-channel-launcher.hismarttv.com",
+      "broad": "ChinaDomain",
+      "suffix": "hismarttv.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v2.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v2mi.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v3-ad.video.yximgs.com",
+      "broad": "ChinaDomain",
+      "suffix": "yximgs.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "v3.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "vd6.l.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "vi.l.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "video-ad.sm.cn",
+      "broad": "ChinaDomain",
+      "suffix": "sm.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "video-dsp.pddpic.com",
+      "broad": "ChinaDomain",
+      "suffix": "pddpic.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "video.dispatch.tc.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "video.market.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "vipauth.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "vipgslb.hpplay.cn",
+      "broad": "ChinaDomain",
+      "suffix": "hpplay.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "virusinfo-cloudscan-cn.heytapmobi.com",
+      "broad": "ChinaDomain",
+      "suffix": "heytapmobi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "vlive.qqvideo.tc.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "w.l.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "w1.kskwai.com",
+      "broad": "ChinaDomain",
+      "suffix": "kskwai.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wcp.taobao.com",
+      "broad": "ChinaDomain",
+      "suffix": "taobao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "weather-analytics-events.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "webstat.qiumibao.com",
+      "broad": "ChinaDomain",
+      "suffix": "qiumibao.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "win.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wn.x.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ws-keyboard.shouji.sogou.com",
+      "broad": "ChinaDomain",
+      "suffix": "sogou.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ws.sj.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxa.wxs.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxaintpcos.wxqcloud.qq.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wximg.wxs.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxsmw.wxs.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxsnsad.tc.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxsnsdy.tc.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxsnsdy.wxs.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "wxsnsdythumb.wxs.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "xc.gdt.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "xiaomi-dtv.m.cn.miaozhen.com",
+      "broad": "ChinaDomain",
+      "suffix": "miaozhen.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "xlog.jd.com",
+      "broad": "ChinaDomain",
+      "suffix": "jd.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "yk-ssp-ad.cp31.ott.cibntv.net",
+      "broad": "ChinaDomain",
+      "suffix": "cibntv.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "yk-ssp.ad.youku.com",
+      "broad": "ChinaDomain",
+      "suffix": "youku.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ykad-data.cp31.ott.cibntv.net",
+      "broad": "ChinaDomain",
+      "suffix": "cibntv.net"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ykad-data.youku.com",
+      "broad": "ChinaDomain",
+      "suffix": "youku.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "ykad-gateway.youku.com",
+      "broad": "ChinaDomain",
+      "suffix": "youku.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "zeus.ad.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "zhihu-web-analytics.zhihu.com",
+      "broad": "ChinaDomain",
+      "suffix": "zhihu.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "zjres-ad.kajicam.com",
+      "broad": "ChinaDomain",
+      "suffix": "kajicam.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "zxid-m.mobileservice.cn",
+      "broad": "ChinaDomain",
+      "suffix": "mobileservice.cn"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "a.market.xiaomi.com",
+      "broad": "ChinaDomain",
+      "suffix": "xiaomi.com"
+    },
+    {
+      "narrow": "Reject",
+      "domain": "data.hicloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "hicloud.com"
+    }
+  ]
+}

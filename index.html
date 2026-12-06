@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Private Proxy · Anywhere</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{max-width:950px;margin:auto;padding:24px 18px}h1{letter-spacing:-.04em;margin:0}p{opacity:.8}header{margin-bottom:24px}input{font:inherit;padding:10px;width:100%;box-sizing:border-box;border:1px solid #8886;border-radius:9px;background:transparent}section{margin:22px 0}article{padding:14px;border:1px solid #8885;border-radius:12px;margin:10px 0;display:grid;gap:8px}h3{margin:0}small{opacity:.75}nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}a,button{font:inherit;color:inherit}a.action{background:#2463cf;color:white;padding:7px 12px;border-radius:8px;text-decoration:none}button{padding:6px 10px;border:1px solid #8886;border-radius:8px;background:transparent;cursor:pointer}details{font-size:13px;overflow-wrap:anywhere}code{font-size:12px}footer{opacity:.7}#state{white-space:pre-wrap}
+</style></head><body><header><h1>Private Proxy · Anywhere</h1><p>精简、可审计、按网络用途分流。每个规则独立订阅，更新不会覆盖本地策略。先把内置服务设为 Default；同层最长后缀优先、相同规则按列表顺序。代理规则首次导入是 Default，若需覆盖国家直连或固定出口，请在 App 中显式选择 PROXY 或节点。</p><input id="filter" placeholder="搜索规则、上游、用途…" aria-label="搜索规则"></header><main id="list"></main><p id="state" role="status"></p><footer><a href="catalog.json">构建来源与转换报告</a> · <a href="audit.json">规则冲突审计</a> · <a href="https://github.com/reddishJade/private_proxy/tree/main/Anywhere">源码与维护说明</a> · <a href="https://github.com/chikacya/anywhere-hub">原 Hub 导入机制参考</a></footer>
+<script type="module">
+const list=document.querySelector("#list"),state=document.querySelector("#state"),filter=document.querySelector("#filter");
+const rawBase="https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/";
+function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+function render(rows){
+ list.replaceChildren();
+ const q=filter.value.toLowerCase();
+ const groups=new Map();
+ for(const r of rows){
+ if(q&&!JSON.stringify(r).toLowerCase().includes(q))continue;
+ if(!groups.has(r.group)){const s=node("section");s.append(node("h2",r.group));groups.set(r.group,s);list.append(s)}
+ const a=node("article");a.append(node("h3",r.id),node("small",r.policy+" · "+r.count.toLocaleString()+" 条"+(r.optional?" · 可选":" · 推荐")),node("div",r.description));
+ const url=rawBase+encodeURIComponent(r.id)+".arrs";
+ const nav=node("nav");const importLink=node("a","导入 Anywhere","action");importLink.href="anywhere://add-rule-set?link="+encodeURIComponent(url);const view=node("a","规则原文");view.href=url;
+ const copy=node("button","复制订阅");copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(url);state.textContent="已复制 "+r.id}catch{state.textContent=url}});
+ nav.append(importLink,copy,view);a.append(nav);
+ const d=node("details");d.append(node("summary","来源及转换统计"));
+ for(const report of r.reports){const p=node("p");p.textContent=report.source+" · 收录 "+report.accepted+" · 精确扩展 "+report.exactWidened+" · 跳过精确 "+report.exactSkipped+" · 不支持 "+report.unsupported+" · 排除 "+report.excluded+" · 遥测 "+report.telemetry;d.append(p)}
+ a.append(d);groups.get(r.group).append(a)
+ }
+}
+try{const response=await fetch("./catalog.json");if(!response.ok)throw Error("HTTP "+response.status);const rows=await response.json();filter.addEventListener("input",()=>render(rows));render(rows)}catch(e){state.textContent="目录加载失败："+e.message}
+</script></body></html>

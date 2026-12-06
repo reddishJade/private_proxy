@@ -1,0 +1,18 @@
+# NAME: Google
+# DESCRIPTION: Google 常用核心域名兜底；有固定出口需求才导入，默认代理无需重复。
+# RULES: 10
+# RECOMMENDED: OPTIONAL
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/master/data/google; accepted=10; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+name = Google
+routing = 0
+
+2, gmail.com
+2, google.co.jp
+2, google.co.uk
+2, google.com
+2, google.com.hk
+2, googleapis.com
+2, googlemail.com
+2, googlesource.com
+2, googleusercontent.com
+2, gstatic.com

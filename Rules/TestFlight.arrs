@@ -1,0 +1,10 @@
+# NAME: TestFlight
+# DESCRIPTION: TestFlight 独立代理仅在直连不佳时启用。
+# RULES: 2
+# RECOMMENDED: PROXY
+# SOURCE: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TestFlight/TestFlight.list; accepted=2; widened=2; exact skipped=0; unsupported=1; excluded=0; telemetry=0; marker=0
+name = TestFlight
+routing = 0
+
+2, beta.apple.com
+2, testflight.apple.com

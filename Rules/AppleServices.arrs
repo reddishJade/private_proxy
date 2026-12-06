@@ -1,0 +1,24 @@
+# NAME: AppleServices
+# DESCRIPTION: Apple 基础服务兜底；默认不导入，确有直连或固定出口需求再设置。
+# RULES: 16
+# RECOMMENDED: OPTIONAL
+# SOURCE: https://ruleset.skk.moe/Clash/non_ip/apple_services.txt; accepted=16; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = AppleServices
+routing = 0
+
+2, aaplimg.com
+2, apple-cloudkit.com
+2, apple-dns.net
+2, apple-mapkit.com
+2, apple.co
+2, apple.com
+2, apple.news
+2, appsto.re
+2, appstore.com
+2, cdn-apple.com
+2, icloud-content.com
+2, icloud.com
+2, itunes.com
+2, me.com
+2, organicfruitapps.com
+2, push-apple.com.akadns.net

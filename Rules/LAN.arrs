@@ -1,0 +1,76 @@
+# NAME: LAN
+# DESCRIPTION: 私有网络、局域网和本地服务；不代理内网。
+# RULES: 67
+# RECOMMENDED: DIRECT
+# SOURCE: https://ruleset.skk.moe/Clash/non_ip/lan.txt; accepted=49; widened=11; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: Code/config.yaml#private@ip; accepted=18; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+name = LAN
+routing = 1
+
+0, 10.0.0.0/8
+0, 100.64.0.0/10
+0, 127.0.0.0/8
+0, 169.254.0.0/16
+0, 172.16.0.0/12
+0, 192.0.0.0/24
+0, 192.0.2.0/24
+0, 192.168.0.0/16
+0, 198.18.0.0/15
+0, 198.51.100.0/24
+0, 203.0.113.0/24
+0, 224.0.0.0/3
+1, 100::/64
+1, 2001:db8::/32
+1, ::1/128
+1, fc00::/7
+1, fe80::/10
+1, ff00::/8
+2, 10.in-addr.arpa
+2, 16.172.in-addr.arpa
+2, 168.192.in-addr.arpa
+2, 17.172.in-addr.arpa
+2, 18.172.in-addr.arpa
+2, 19.172.in-addr.arpa
+2, 20.172.in-addr.arpa
+2, 21.172.in-addr.arpa
+2, 22.172.in-addr.arpa
+2, 23.172.in-addr.arpa
+2, 24.172.in-addr.arpa
+2, 25.172.in-addr.arpa
+2, 254.169.in-addr.arpa
+2, 26.172.in-addr.arpa
+2, 27.172.in-addr.arpa
+2, 28.172.in-addr.arpa
+2, 29.172.in-addr.arpa
+2, 30.172.in-addr.arpa
+2, 31.172.in-addr.arpa
+2, asusrouter.com
+2, aterm.me
+2, console.gl-inet.com
+2, home
+2, home.arpa
+2, homerouter.cpe
+2, huaweimobilewifi.com
+2, instant.arubanetworks.com
+2, internal
+2, lan
+2, local
+2, localdomain
+2, mobile.hotspot
+2, ntt.setup
+2, pi.hole
+2, plex.direct
+2, repeater.asus.com
+2, router
+2, router.asus.com
+2, routerlogin.com
+2, routerlogin.net
+2, setmeup.arubanetworks.com
+2, tplinkap.net
+2, tplinkmodem.net
+2, tplinkplclogin.net
+2, tplinkrepeater.net
+2, tplinkwifi.net
+2, tplogin.cn
+2, ui.direct
+2, unifi

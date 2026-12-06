@@ -1,0 +1,17 @@
+# NAME: AppleCN
+# DESCRIPTION: 中国区 iCloud、地图与定位服务。
+# RULES: 9
+# RECOMMENDED: DIRECT
+# SOURCE: https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt; accepted=9; widened=3; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+name = AppleCN
+routing = 1
+
+2, api.smoot.apple.cn
+2, apple.com.cn
+2, appleintelligencefeedback.care.apple.com
+2, cn-ssl.ls.apple.com
+2, cn.apple.com
+2, cn.ls.apple.com
+2, gs-loc-cn.apple.com
+2, gspe19-cn-ssl.ls.apple.com
+2, icloud.com.cn
