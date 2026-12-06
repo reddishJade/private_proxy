@@ -1,9 +1,10 @@
-# 更新时间: 2026-12-06 12:26:29（北京时间）
-# 规则数量: 285
+# 更新时间: 2026-12-07 12:47:49（北京时间）
+# 规则数量: 399
 payload:
   - +.123u.com
   - +.17173.com
   - +.17173cdn.com
+  - +.17roco.com
   - +.1y.com
   - +.1ycdn.com
   - +.3304399.com
@@ -54,11 +55,18 @@ payload:
   - +.9game.cn
   - +.9xgame.com
   - +.abdf002.com
+  - +.aki-game.com
+  - +.aki-game2.com
   - +.akspeedy.com
   - +.aligames.com
+  - +.anticheatexpert.com
   - +.appeeres.com
   - +.arcaea.cn
+  - +.arknights.com
+  - +.arknights.com.cn
   - +.astral-vector.com
+  - +.battlecare.net
+  - +.bcfmglobal.com
   - +.benfuip.com
   - +.benghuai.com
   - +.bh3.com
@@ -71,6 +79,7 @@ payload:
   - +.biligame.net
   - +.biubiu001.com
   - +.bohejiasuqi.com
+  - +.brawlstars.cn
   - +.buke999.com
   - +.bx1k.com
   - +.cbjq.com
@@ -80,6 +89,7 @@ payload:
   - +.changyou.com
   - +.chunithm.wahlap.com
   - +.client-update.queniuqe.com
+  - +.codm.com
   - +.cowlevel.net
   - +.csgo.com.cn
   - +.csgo.wmsj.cn
@@ -95,6 +105,7 @@ payload:
   - +.et-api.com
   - +.et001.com
   - +.feihuo.com
+  - +.ffbuddy.com
   - +.fhyx.com
   - +.fnjiasu.com
   - +.forevernine.com
@@ -102,26 +113,55 @@ payload:
   - +.funnycore.com
   - +.fxt365.com
   - +.gameabc.com
+  - +.gamebonfire.com
+  - +.gameitop.com
+  - +.gameloop.com
   - +.gamemei.com
   - +.gangwan.com
+  - +.gcloudcs.com
+  - +.gcloudcstest.com
+  - +.gcloudcstestonly.com
+  - +.gclouddolphin.com
+  - +.gcloudsdk.com
+  - +.gcloudsvcs.com
   - +.ggkuai.com
   - +.gijsq.com
   - +.golink.com
   - +.golinkapi.com
   - +.golinkcn.com
+  - +.goto-game.com
+  - +.goto-game.mobi
+  - +.goto-game.net.cn
+  - +.goto-game.org
+  - +.gotolink.net
+  - +.gouhuo.qq.com
   - +.gstore.val.manlaxy.com
+  - +.gtgres.com
   - +.guaiku.com
   - +.guoping123.com
   - +.haohaowan.net
   - +.happyelements.com
+  - +.happyhlddz.com
+  - +.haydaypop.cn
+  - +.hdyxgame.com
   - +.heavenlywind.cc
   - +.hero.com
   - +.heroesports.com
   - +.herogame.com
+  - +.hgto.cc
+  - +.hkgcloudcs.com
   - +.htjsq.com
   - +.htjsq.mobi
   - +.huanle.com
+  - +.hycdn.cn
+  - +.hycdn.com
+  - +.hypergryph.cn
+  - +.hypergryph.com
+  - +.hypergryph.com.cn
+  - +.hypergryph.net
   - +.i3839.com
+  - +.ihappystudio.cn
+  - +.ihappystudio.com
   - +.ihykb.com
   - +.img4399.com
   - +.jiaoyimao.cn
@@ -131,6 +171,11 @@ payload:
   - +.juwan.com
   - +.kk1.vip
   - +.ku25.com
+  - +.kurobbs.com
+  - +.kurogame.com
+  - +.kurogame.xyz
+  - +.kurogames.com
+  - +.labycore.cn
   - +.langrenclub.com
   - +.laohu.com
   - +.ldmnq.com
@@ -147,13 +192,21 @@ payload:
   - +.lovengame.com
   - +.ls66.cn
   - +.lsplayer.com
+  - +.ludosuperstar.cn
+  - +.ludoworld.net
   - +.lxjiasu.com
+  - +.mahjongai.net
+  - +.mahjongcup.cn
+  - +.mahjongcup.com
+  - +.mahjongcup.net
   - +.mail4399.com
   - +.maimai.wahlap.com
   - +.maindown4399.com
   - +.me4399.com
+  - +.metalrevolution.com
   - +.mhystatic.com
   - +.mhyurl.cn
+  - +.midasbuy.com
   - +.mihayo.com
   - +.mihayou.com
   - +.mihoyo.com
@@ -162,33 +215,60 @@ payload:
   - +.mihoyomall.com
   - +.miyoushe.com
   - +.morefreegame.com
+  - +.mszdld.cn
+  - +.mszdld.com
+  - +.mszdld.net
   - +.my4399.com
   - +.mysiteres.com
+  - +.nagcloudcs.com
   - +.nalrer.cn
+  - +.nextstudios.com
+  - +.nextworkshop.net
   - +.nikkigames.cn
   - +.nikkigames.com.cn
   - +.nn.com
   - +.nnbooster.com
   - +.nzsiteres.com
+  - +.octavedge.com
   - +.oojsq.com
   - +.papegames.cn
   - +.papegames.com
   - +.phira.cn
   - +.playcool.com
+  - +.proximabeta.com
+  - +.pubghelper.com
+  - +.pubgno1.cn
+  - +.pubgtool.com
   - +.qiyou.cn
   - +.qq163.com
   - +.qq163.net
+  - +.qqgameapp.com
+  - +.realcybertron.com
   - +.rmbgame.net
+  - +.rmwxgame.com
+  - +.ro.com
+  - +.roblox.cn
+  - +.roblox.qq.com
+  - +.robloxdev.cn
+  - +.roco.qq.com
   - +.rpglogs.cn
   - +.ruyi.cn
   - +.sanguosha.cn
   - +.sanguosha.com
+  - +.sccreator.cn
+  - +.sccreators.cn
+  - +.scescdn.cn
+  - +.scid.cn
+  - +.scsentry.cn
   - +.sdo.com
   - +.seasungames.cn
   - +.seasungames.com
   - +.seasunwbl.com
   - +.shengqugames.com
   - +.shyxhy.com
+  - +.skland.com
+  - +.skland.net
+  - +.skydweller.cn
   - +.sl916.com
   - +.st.dl.bscstorage.net
   - +.st.dl.eccdnx.com
@@ -200,20 +280,37 @@ payload:
   - +.steamserver.net
   - +.steamstatic.com.8686c.com
   - +.steamusercontent.com
+  - +.supercellcommunity.cn
+  - +.supercellsupport.cn
+  - +.syxlgame.com
   - +.tanwan.com
+  - +.tapapks.com
+  - +.tapimg.com
+  - +.tapimg.net
+  - +.taptap.cn
+  - +.taptap.com
+  - +.taptapdada.com
+  - +.tcfmglobal.com
+  - +.tencent-gcloud.com
+  - +.tencentstart.com
   - +.testplus.cn
+  - +.texasholdemcup.cn
+  - +.texasholdemcup.com
+  - +.texasholdemcup.net
   - +.tgk-wcaime.wahlap.com
   - +.tgpro.top
   - +.tgprocs.net
   - +.themisweeps.com
   - +.tiancity.com
   - +.tiancitycdn.com
+  - +.timibase.com
   - +.tmjiasuqi.com
   - +.tuer123.com
   - +.tuyoo.com
   - +.twyx.cn
   - +.twyxh.com
   - +.uu.163.com
+  - +.videoxiaoyouxi.com
   - +.vrzwk.cn
   - +.vrzwk.com
   - +.vrzwk.net
@@ -223,16 +320,27 @@ payload:
   - +.wan.com
   - +.wanmei.com
   - +.wanwan4399.com
+  - +.wcbygame.com
   - +.we4399.com
   - +.webgame163.com
+  - +.wegame.com
+  - +.wegame.com.cn
+  - +.wegameplus.com
+  - +.werepository.com.cn
   - +.winegame.net
   - +.wmsj.cn
   - +.wmsjsteam.com
   - +.wmupd.com
   - +.wo1wan.com
+  - +.wutheringwaves.cn
+  - +.xd.cn
+  - +.xd.com
+  - +.xdcdn.net
   - +.xhlsgs.com
+  - +.xindong.com
   - +.xinwuji.com
   - +.xishanju.com
+  - +.xn--owtw8cc49ajfl.cn
   - +.xoyo.com
   - +.xoyocdn.com
   - +.xunyou.com
@@ -251,11 +359,17 @@ payload:
   - +.youba.com
   - +.yuanshen.com
   - +.yuelun.com
+  - +.yxdmgame.com
   - +.yxhapi.com
   - +.yxhhdl.com
   - +.yxhimg.com
+  - +.yximg.cn
+  - +.yxwsgame.com
   - +.yysls.cn
+  - +.yzyxgame.com
+  - +.zcjbgame.com
   - +.zhuoyou.com
+  - +.zhuoyuegame.com
   - +.zjshulong.com
   - +.zt-g.com
   - +.ztgame.com
