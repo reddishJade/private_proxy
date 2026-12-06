@@ -3,7 +3,16 @@
     "sogouinput",
     "neteasemusic",
     "clash_fake_ip_filter",
-    "reject-url-regex"
+    "reject-url-regex",
+    "reject",
+    "reject-drop",
+    "reject-no-drop",
+    "reject_extra",
+    "reject_phishing"
+  ],
+  "excludedPrefixes": [
+    "reject-",
+    "reject_"
   ],
   "unavailable": [
     {
