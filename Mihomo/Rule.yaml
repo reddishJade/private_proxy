@@ -7,6 +7,7 @@ rules:
   - RULE-SET,private,DIRECT
   - RULE-SET,reject-drop,REJECT-DROP
   - RULE-SET,reject,REJECT
+  - RULE-SET,direct,DIRECT
 
   - RULE-SET,speedtest,Proxy
 
@@ -29,8 +30,8 @@ rules:
   - RULE-SET,apple,Proxy
   - RULE-SET,microsoft,Proxy
 
-  - RULE-SET,direct,DIRECT
   - RULE-SET,google,Proxy
+  - RULE-SET,applications,DIRECT
   - RULE-SET,proxy,Proxy
   - RULE-SET,domestic,DIRECT
 
@@ -122,6 +123,13 @@ rule-providers:
     interval: 43200
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/direct.yaml
     path: ./rules/direct.yaml
+  applications:
+    type: http
+    format: yaml
+    behavior: classical
+    interval: 43200
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/applications.yaml
+    path: ./rules/applications.yaml
   domestic:
     type: http
     format: mrs

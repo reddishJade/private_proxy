@@ -48,6 +48,7 @@ dns:
     - RULE-SET,private,real-ip
     - RULE-SET,reject-drop,fake-ip
     - RULE-SET,reject,real-ip
+    - RULE-SET,direct,real-ip
     - RULE-SET,fakeip-filter,real-ip
 
     - RULE-SET,speedtest,fake-ip
@@ -71,7 +72,6 @@ dns:
     - RULE-SET,apple,fake-ip
     - RULE-SET,microsoft,fake-ip
 
-    - RULE-SET,direct,real-ip
     - RULE-SET,google,fake-ip
     - RULE-SET,proxy,fake-ip
     - RULE-SET,domestic,real-ip
@@ -89,12 +89,17 @@ dns:
   direct-nameserver-follow-policy: true
   nameserver-policy:
     'rule-set:connectivity-check,private': [system]
+    'rule-set:reject-drop': *proxy_dns
     'rule-set:reject': [rcode://success]
-    'rule-set:ai@cn,google@cn,microsoft@cn,game@cn': &domestic_dns
+    'rule-set:direct': &domestic_dns
       - 'https://dns.alidns.com/dns-query#DIRECT'
       - 'https://doh.pub/dns-query#DIRECT'
-    'rule-set:ai': *proxy_dns
-    'rule-set:apple@cn,apple-services,neteasemusic,direct,domestic': *domestic_dns
+    'rule-set:speedtest': *proxy_dns
+    'rule-set:ai@cn,google@cn,microsoft@cn,game@cn': *domestic_dns
+    'rule-set:ai,streaming,telegram': *proxy_dns
+    'rule-set:apple@cn,apple-services,neteasemusic': *domestic_dns
+    'rule-set:download,cdn,game,apple,microsoft,google,proxy': *proxy_dns
+    'rule-set:domestic': *domestic_dns
 
 sniffer:
   enable: true
@@ -158,6 +163,7 @@ rule-providers:
   cdn@ip:              {<<: *mi, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/cdn@ip.mrs, path: ./rules/cdn@ip.mrs}
   connectivity-check:  {<<: *md, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/connectivity-check.mrs, path: ./rules/connectivity-check.mrs}
   direct:         {type: http, format: yaml, behavior: classical, interval: 43200, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/direct.yaml,          path: ./rules/direct.yaml}
+  applications: {type: http, format: yaml, behavior: classical, interval: 43200, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/applications.yaml,          path: ./rules/applications.yaml}
   domestic:       {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/domestic.mrs,        path: ./rules/domestic.mrs}
   domestic@ip:    {<<: *mi, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/domestic@ip.mrs,     path: ./rules/domestic@ip.mrs}
   download:       {<<: *md, url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download.mrs,        path: ./rules/download.mrs}
@@ -193,6 +199,7 @@ rules:
   - RULE-SET,private,DIRECT
   - RULE-SET,reject-drop,REJECT-DROP
   - RULE-SET,reject,REJECT
+  - RULE-SET,direct,DIRECT
 
   - RULE-SET,speedtest,Proxy
 
@@ -215,8 +222,8 @@ rules:
   - RULE-SET,apple,Proxy
   - RULE-SET,microsoft,Proxy
 
-  - RULE-SET,direct,DIRECT
   - RULE-SET,google,Proxy
+  - RULE-SET,applications,DIRECT
   - RULE-SET,proxy,Proxy
   - RULE-SET,domestic,DIRECT
 

@@ -116,6 +116,7 @@
 - path: output/direct.yaml
   format: yaml
   behavior: classical
+  include_rule_types: [DOMAIN, DOMAIN-SUFFIX, DOMAIN-KEYWORD, DOMAIN-WILDCARD, DOMAIN-REGEX]
   upstream:
     skk_direct:
       type: http
@@ -127,6 +128,22 @@
     #   url: "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Special.yaml"
     #   format: yaml
     #   behavior: classical
+
+- path: output/applications.yaml
+  format: yaml
+  behavior: classical
+  include_rule_types: [PROCESS-NAME, PROCESS-PATH, PROCESS-NAME-REGEX, PROCESS-PATH-REGEX]
+  upstream:
+    skk_direct:
+      type: http
+      url: "https://ruleset.skk.moe/Clash/non_ip/direct.txt"
+      format: txt
+      behavior: classical
+    DustinWin_applications:
+      type: http
+      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/applications.list"
+      format: text
+      behavior: classical
 
 - path: output/domestic.yaml
   format: yaml

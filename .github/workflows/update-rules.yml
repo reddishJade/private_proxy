@@ -23,6 +23,9 @@ jobs:
         run: |
           pip install -r Code/requirements.txt
 
+      - name: Test rule type filtering
+        run: python -m unittest discover -s Code/tests
+
       - name: Run mihomo script
         run: |
           cd Code/
@@ -51,6 +54,11 @@ jobs:
           for yaml_file in *.yaml; do
             if [[ -f "$yaml_file" ]]; then
               filename=$(basename "$yaml_file" .yaml)
+              # Process rules require a classical YAML provider.
+              if [[ "$filename" == "applications" ]]; then
+                echo "Skipping classical process provider: $yaml_file"
+                continue
+              fi
               echo "Converting $yaml_file to ${filename}.mrs"
 
               if [[ "$filename" == *"@ip"* ]]; then
@@ -91,7 +99,7 @@ jobs:
                        if entry.get('upstream') and entry.get('format') == 'yaml'}
           for source in sorted(Path('Mihomo/Provider').glob('*.yaml')):
               name = source.stem
-              if name.startswith(('skk-', 'dler-')):
+              if name == 'applications' or name.startswith(('skk-', 'dler-')):
                   continue
               target = Path('SingBox/Source') / f'{name}.json'
               binary = Path('SingBox/RuleSet') / f'{name}.srs'

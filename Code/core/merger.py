@@ -263,6 +263,14 @@ class RulesMerger:
         return self._collect_processing_results(futures)
 
     def _write_config_rules(self, config: Dict, rules: List[str]) -> None:
+        include_types = config.get("include_rule_types")
+        if include_types is not None:
+            if config.get("behavior") != "classical":
+                raise ValueError("include_rule_types requires classical behavior")
+            allowed = {rule_type.upper() for rule_type in include_types}
+            rules = [rule for rule in rules if rule.split(",", 1)[0].strip().upper() in allowed]
+            if not rules:
+                raise ValueError(f"No matching rules for {config['path']}")
         final_rules = self.processor.deduplicate_and_sort(rules)
         self._write_rules(config["path"], final_rules, config.get("format", "yaml"))
 
