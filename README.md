@@ -29,7 +29,8 @@
 - TUN 模式
 - Fake-IP DNS
 - 规则模式（`mode: rule`）
-- 自动下载本项目的 MRS 规则集
+- 自动下载 MRS 域名/IP 规则集及 classical YAML 规则集
+- 四个通用策略组：`Proxy`、`AI`、`CDN`、`Final`，按需选择节点
 
 如果客户端没有 TUN、DNS 监听或管理员权限，请根据客户端能力关闭或调整对应配置。
 
@@ -61,7 +62,7 @@ rules:
   - MATCH,DIRECT
 ```
 
-也可以直接参考 [Mihomo/Rule.yaml](Mihomo/Rule.yaml) 中的完整 `rule-providers` 与 `rules` 示例。
+也可以直接参考 [Mihomo/Rule.yaml](Mihomo/Rule.yaml) 中的完整 `rule-providers` 与 `rules` 示例。示例与完整模板采用相同的规则顺序和策略组名称。流媒体、测速与 Telegram 域名等专项规则仍可在 Provider 目录按需引用。
 
 ### Shadowrocket
 
@@ -87,7 +88,8 @@ rules:
 | `ai` / `ai@cn` | AI 服务；`@cn` 为国内直连或国内服务拆分 |
 | `apple` / `apple@cn` | Apple 服务 |
 | `cdn` / `cdn@ip` | CDN 域名与 IP-CIDR |
-| `direct` | 适合直连的规则 |
+| `direct` | 明确直连的域名规则（classical YAML，含域名关键词） |
+| `applications` | 下载器、代理工具等应用的进程直连规则（classical YAML，仅用于连接分流） |
 | `domestic` / `domestic@ip` | 国内域名与 IP-CIDR |
 | `download` / `download@ip` | 下载相关服务与地址 |
 | `games` / `games@cn` / `games@ip` | 游戏服务 |
