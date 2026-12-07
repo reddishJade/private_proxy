@@ -1,0 +1,3 @@
+# YouTube video/audio delivery; keep the website and API on Proxy.
+payload:
+  - +.googlevideo.com

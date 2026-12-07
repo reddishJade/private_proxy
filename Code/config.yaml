@@ -102,6 +102,11 @@
       url: "https://ruleset.skk.moe/Clash/non_ip/cdn.txt"
       format: txt
       behavior: classical
+    local_cdn:
+      type: file
+      path: "local/cdn.yaml"
+      format: yaml
+      behavior: domain
 
 - path: output/cdn@ip.yaml
   format: yaml
