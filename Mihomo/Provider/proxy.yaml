@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:48:00（北京时间）
-# 规则数量: 26505
+# 更新时间: 2026-12-12 12:37:38（北京时间）
+# 规则数量: 26506
 payload:
   - +.000webhost.com
   - +.01.org
@@ -17012,7 +17012,6 @@ payload:
   - +.ntp.t.ring.gr.jp
   - +.ntp.tohoku.ac.jp
   - +.ntp.tut.ac.jp
-  - +.ntp.ufe.cz
   - +.ntp0.ring.gr.jp
   - +.ntp1.jst.mfeed.ad.jp
   - +.ntp1.plala.or.jp
@@ -19219,6 +19218,8 @@ payload:
   - +.qwant.de
   - +.qwant.fr
   - +.qwant.it
+  - +.qwen.ai
+  - +.qwenlm.ai
   - +.qysg.cc
   - +.qysg7.buzz
   - +.qysg8.buzz
@@ -22345,7 +22346,6 @@ payload:
   - +.time-messenger.ru
   - +.time.com
   - +.time.gov
-  - +.time.nrc.ca
   - +.timefxapp.com
   - +.timeinc.net
   - +.timelinestoryteller.com
@@ -26451,8 +26451,8 @@ payload:
   - muse.jhu.edu
   - nbbb1bb7.pmhcjk.com
   - news.ycombinator.com
-  - ntp-c.colorado.edu
   - ntp.time.nl
+  - ntp.ufe.cz
   - ntp0.ntp-servers.net
   - ntp1.ntp-servers.net
   - ntp1.time.nl
@@ -26491,13 +26491,14 @@ payload:
   - rsshub.umzzz.com
   - rsshub.woodland.cafe
   - rsshub2.asailor.org
+  - stdtime.gov.hk
   - store.ui.com.cn
   - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
   - testflight.apple.com
-  - ut1-time.colorado.edu
-  - utcnist.colorado.edu
-  - utcnist2.colorado.edu
-  - utcnist3.colorado.edu
+  - time.chu.nrc.ca
+  - time.nrc.ca
+  - time.smg.gov.mo
+  - time.ufe.cz
   - vsmarketplacebadge.apphb.com
   - wego.here.com
   - widgets.stripst.com

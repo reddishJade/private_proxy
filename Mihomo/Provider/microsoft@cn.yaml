@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:47:50（北京时间）
-# 规则数量: 237
+# 更新时间: 2026-12-12 12:37:25（北京时间）
+# 规则数量: 234
 payload:
   - +.21vbc.com
   - +.21vbluecloud.com
@@ -80,7 +80,6 @@ payload:
   - +.cn.bing.net
   - +.cn.mm.bing.net
   - +.collaborate.download.prss.microsoft.com
-  - +.collaborateppe.download.prss.microsoft.com
   - +.ctldl.windowsupdate.com
   - +.dcg.microsoft.com
   - +.ditu.live.com
@@ -127,7 +126,6 @@ payload:
   - +.msauth.cn
   - +.msauthimages.cn
   - +.mschcdn.com
-  - +.msdn.download.prss.microsoft.com
   - +.msdprod-ad.download.prss.microsoft.com
   - +.msftauth.cn
   - +.msftauthimages.cn
@@ -170,7 +168,6 @@ payload:
   - +.sovcloud.cn
   - +.storecorefulfillment.download.prss.microsoft.com
   - +.storeedge.microsoft.com
-  - +.surface.download.prss.microsoft.com
   - +.surface.downloads.prss.microsoft.com
   - +.th.bing.com
   - +.trafficmanager.cn

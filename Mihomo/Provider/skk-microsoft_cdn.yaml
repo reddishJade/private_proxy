@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:48:04（北京时间）
-# 规则数量: 51
+# 更新时间: 2026-12-12 12:37:43（北京时间）
+# 规则数量: 48
 payload:
   - +.azuremigrate.download.prss.microsoft.com
   - +.azuremigratetest.download.prss.microsoft.com
@@ -8,7 +8,6 @@ payload:
   - +.b.c2r.ts.cdn.office.net
   - +.cbdstest.download.prss.microsoft.com
   - +.collaborate.download.prss.microsoft.com
-  - +.collaborateppe.download.prss.microsoft.com
   - +.ctldl.windowsupdate.com
   - +.dl.delivery.mp.microsoft.com
   - +.download.visualstudio.microsoft.com
@@ -24,7 +23,6 @@ payload:
   - +.mpnbenefits.download.prss.microsoft.com
   - +.mpnbenefitsrtl.download.prss.microsoft.com
   - +.mpnbenefitsrtluat.download.prss.microsoft.com
-  - +.msdn.download.prss.microsoft.com
   - +.msdprod-ad.download.prss.microsoft.com
   - +.msproduct.download.prss.microsoft.com
   - +.myvs.download.prss.microsoft.com
@@ -39,7 +37,6 @@ payload:
   - +.software.download.prss.microsoft.com
   - +.storecorefulfillment.download.prss.microsoft.com
   - +.storeedge.microsoft.com
-  - +.surface.download.prss.microsoft.com
   - +.surface.downloads.prss.microsoft.com
   - +.vlportal.download.prss.microsoft.com
   - +.volic.download.prss.microsoft.com

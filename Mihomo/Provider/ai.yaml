@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:47:44（北京时间）
-# 规则数量: 253
+# 更新时间: 2026-12-12 12:37:17（北京时间）
+# 规则数量: 255
 payload:
   - +.agentclientprotocol.com
   - +.ai.com
@@ -171,6 +171,8 @@ payload:
   - +.pplx.ai
   - +.proactivebackend-pa.googleapis.com
   - +.qoder.com
+  - +.qwen.ai
+  - +.qwenlm.ai
   - +.robinfrontend-pa.googleapis.com
   - +.searchgpt.com
   - +.sider.ai

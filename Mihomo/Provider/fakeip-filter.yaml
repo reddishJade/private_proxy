@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:47:49（北京时间）
-# 规则数量: 583
+# 更新时间: 2026-12-12 12:37:23（北京时间）
+# 规则数量: 580
 payload:
   - +.126.net
   - +.3gppnetwork.org
@@ -64,7 +64,6 @@ payload:
   - +.ntp.t.ring.gr.jp
   - +.ntp.tohoku.ac.jp
   - +.ntp.tut.ac.jp
-  - +.ntp.ufe.cz
   - +.ntp0.ring.gr.jp
   - +.ntp1.jst.mfeed.ad.jp
   - +.ntp1.plala.or.jp
@@ -92,7 +91,6 @@ payload:
   - +.test
   - +.test.steampowered.com
   - +.time.edu.cn
-  - +.time.nrc.ca
   - +.uu.163.com
   - +.wargaming.net
   - +.wggames.cn
@@ -134,14 +132,11 @@ payload:
   - na.b.g-tun.com
   - networkcheck.kde.org
   - nmcheck.gnome.org
-  - ntp-b.nist.gov
-  - ntp-c.colorado.edu
-  - ntp-d.nist.gov
-  - ntp-wwv.nist.gov
   - ntp.aliyun.com
   - ntp.tencent.com
   - ntp.time.nl
   - ntp.ubuntu.com
+  - ntp.ufe.cz
   - ntp0.ntp-servers.net
   - ntp1.aliyun.com
   - ntp1.ntp-servers.net
@@ -180,6 +175,7 @@ payload:
   - songsearch.kugou.com
   - static.adtidy.org
   - staticauth.openrelay.metered.ca
+  - stdtime.gov.hk
   - streamoc.music.tc.qq.com
   - stun.12connect.com
   - stun.12voip.com
@@ -555,12 +551,17 @@ payload:
   - time.apple.com
   - time.asia.apple.com
   - time.aws.com
+  - time.chu.nrc.ca
   - time.cloudflare.com
   - time.euro.apple.com
   - time.facebook.com
   - time.google.com
+  - time.hko.hk
   - time.izatcloud.net
   - time.nist.gov
+  - time.nrc.ca
+  - time.smg.gov.mo
+  - time.ufe.cz
   - time.windows.com
   - time.xtracloud.net
   - time1.facebook.com
@@ -573,11 +574,7 @@ payload:
   - time4.google.com
   - time5.facebook.com
   - trackercdn.kugou.com
-  - ut1-time.colorado.edu
   - ut1-wwv.nist.gov
-  - utcnist.colorado.edu
-  - utcnist2.colorado.edu
-  - utcnist3.colorado.edu
   - wifi.vivo.com.cn
   - www.gstatic.com
   - www.qualcomm.cn

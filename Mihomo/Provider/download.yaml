@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:47:49（北京时间）
-# 规则数量: 1972
+# 更新时间: 2026-12-12 12:37:23（北京时间）
+# 规则数量: 1974
 payload:
   - +.1fichier.com
   - +.1fichier.info
@@ -945,6 +945,7 @@ payload:
   - fedora.nic.cz
   - fedorapeople.org
   - file.chobit.cc
+  - files.vmpal.com
   - files2.freedownloadmanager.org
   - filters.cdn.skk.moe
   - formulae.brew.sh
@@ -1954,6 +1955,7 @@ payload:
   - updates.istatmenus.app
   - updates.openlogi.org
   - updates.vibeisland.app
+  - uploads.github.com
   - us.dyi.ng
   - version.cyberduck.io
   - versioncheck-bg.addons.mozilla.org

@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:48:29（北京时间）
-# 规则数量: 3526
+# 更新时间: 2026-12-12 12:38:16（北京时间）
+# 规则数量: 3560
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -272,6 +272,7 @@ payload:
   - fast.blackbearfiber.com
   - fast.kabi.tk
   - fastme.ir
+  - fetcy1.seed.net.tw
   - fetdl2.seed.net.tw
   - fetkt1.seed.net.tw
   - fetml1.seed.net.tw
@@ -455,6 +456,7 @@ payload:
   - madvpdspeedtesta.voiped.com
   - mars-speedtest.guzel.net.tr
   - marseille3.d2m.c2d.liveservices.fr
+  - mci-rtr1.guwin.us
   - mct-speed.twmbroadband.com
   - medidor.nortelecom.com.br
   - melndm1speed1.wireline.com.au
@@ -563,6 +565,7 @@ payload:
   - ookla-ita.asanet.tec.br
   - ookla-ks.mercuryfiber.com
   - ookla-lax.extentit.com
+  - ookla-lhr.as36231.net
   - ookla-london.briantbroadband.com
   - ookla-london01.tropicalgames.net
   - ookla-london3.tropicalhosting.net
@@ -659,6 +662,7 @@ payload:
   - ookla.pye.as6453.net
   - ookla.radishnetworks.net
   - ookla.rbn.gr
+  - ookla.services.proxad.net
   - ookla.sh.com.tr
   - ookla.siditelecom-isp.com.br
   - ookla.slewes.ch
@@ -959,6 +963,7 @@ payload:
   - speed.alliedcorporation.co.in
   - speed.alsalamnet.net
   - speed.amazonett.com.br
+  - speed.ambalanet.com
   - speed.as151799.net.au
   - speed.as198997.net
   - speed.beachnet.com.br
@@ -1550,6 +1555,7 @@ payload:
   - speedtest.as38915.net
   - speedtest.as53597.net
   - speedtest.asbn.va.wtsky.net
+  - speedtest.ash.rolltide.network
   - speedtest.asimonetworks.com
   - speedtest.asmfibra.es
   - speedtest.asvt.ru
@@ -2036,6 +2042,7 @@ payload:
   - speedtest.longlines.com
   - speedtest.lorscheid-edv.de
   - speedtest.lrecok.net
+  - speedtest.lsan.ca.ogital.ai
   - speedtest.lsvl.cooptel.ca
   - speedtest.lucas.company
   - speedtest.lumianetwork.it
@@ -3112,11 +3119,19 @@ payload:
   - st02.fynncloud.net
   - st02.mtnsat.net
   - st02.mynet.it
+  - st02.speedtest.techminds.ca
+  - st03.speedtest.techminds.ca
   - st04.mtnsat.net
   - st04.mynet.it
+  - st05.speedtest.techminds.ca
   - st06.mynet.it
+  - st06.speedtest.techminds.ca
+  - st07.speedtest.techminds.ca
+  - st08.speedtest.techminds.ca
+  - st09.speedtest.techminds.ca
   - st1-lax.panaops.com
   - st1.anonet.in
+  - st1.cfhcable.net
   - st1.digitalglobe.it
   - st1.htva.net
   - st1.liberty-connect.com
@@ -3127,6 +3142,13 @@ payload:
   - st1.tbaytel.net
   - st1.tzulo.com
   - st1.worldfibernet.com
+  - st11.speedtest.techminds.ca
+  - st12.speedtest.techminds.ca
+  - st13.speedtest.techminds.ca
+  - st14.speedtest.techminds.ca
+  - st15.speedtest.techminds.ca
+  - st17.speedtest.techminds.ca
+  - st18.speedtest.techminds.ca
   - st1alguazas.borecom.com
   - st2-lax.panaops.com
   - st2-msn.5nines.com
@@ -3135,11 +3157,23 @@ payload:
   - st2.octopustelecom.co.uk
   - st2.wificanarias.com
   - st20.netspeed.tr
+  - st22.speedtest.techminds.ca
+  - st24.speedtest.techminds.ca
+  - st26.speedtest.techminds.ca
+  - st27.speedtest.techminds.ca
+  - st28.speedtest.techminds.ca
   - st2a.les.net
   - st3.rocketway.it
   - st3.surajnetwork.com
   - st3.wificanarias.com
+  - st31.speedtest.techminds.ca
+  - st32.speedtest.techminds.ca
+  - st33.speedtest.techminds.ca
   - st34ata.netspeed.tr
+  - st35.speedtest.techminds.ca
+  - st36.speedtest.techminds.ca
+  - st37.speedtest.techminds.ca
+  - st38.speedtest.techminds.ca
   - staffdigital.com.br
   - stajax.netcrawler.ca
   - stajax.rogers.com

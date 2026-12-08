@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-07 12:47:44（北京时间）
-# 规则数量: 133
+# 更新时间: 2026-12-12 12:37:17（北京时间）
+# 规则数量: 131
 payload:
   - +.ai-indeed.com
   - +.aispeech.com
@@ -93,8 +93,6 @@ payload:
   - +.qianwen.aliyun.com
   - +.qianwen.com
   - +.qianwenai.com
-  - +.qwen.ai
-  - +.qwenlm.ai
   - +.rwkv.cn
   - +.rwkv.com
   - +.safeskill.cn
