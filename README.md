@@ -10,7 +10,7 @@
 | --- | --- | ---: | --- | --- |
 | LAN | DIRECT | 60 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/LAN.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/LAN.arrs` |
 | ChinaDomain | DIRECT | 876 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs` |
-| ChinaIP | DIRECT | 5,167 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
+| ChinaIP | DIRECT | 5,166 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
 | direct | DIRECT | 164 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs` |
 | domestic_cdn | DIRECT | 45 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs` |
 
