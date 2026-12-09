@@ -1,8 +1,8 @@
 # NAME: speedtest
 # DESCRIPTION: 测速服务。
-# RULES: 3528
+# RULES: 3546
 # RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml); accepted=3528; widened=3415; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml); accepted=3546; widened=3433; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
 name = speedtest
 routing = 0
 
@@ -869,6 +869,7 @@ routing = 0
 2, speed.alliedcorporation.co.in
 2, speed.alsalamnet.net
 2, speed.amazonett.com.br
+2, speed.ambalanet.com
 2, speed.as151799.net.au
 2, speed.as198997.net
 2, speed.beachnet.com.br
@@ -1474,6 +1475,7 @@ routing = 0
 2, speedtest.as38915.net
 2, speedtest.as53597.net
 2, speedtest.asbn.va.wtsky.net
+2, speedtest.ash.rolltide.network
 2, speedtest.asimonetworks.com
 2, speedtest.asmfibra.es
 2, speedtest.asvt.ru
@@ -3114,9 +3116,13 @@ routing = 0
 2, st02.mtnsat.net
 2, st02.mynet.it
 2, st02.speedtest.techminds.ca
+2, st03.speedtest.techminds.ca
 2, st04.mtnsat.net
 2, st04.mynet.it
+2, st05.speedtest.techminds.ca
 2, st06.mynet.it
+2, st07.speedtest.techminds.ca
+2, st09.speedtest.techminds.ca
 2, st1-lax.panaops.com
 2, st1.anonet.in
 2, st1.digitalglobe.it
@@ -3129,6 +3135,11 @@ routing = 0
 2, st1.tbaytel.net
 2, st1.tzulo.com
 2, st1.worldfibernet.com
+2, st12.speedtest.techminds.ca
+2, st13.speedtest.techminds.ca
+2, st14.speedtest.techminds.ca
+2, st15.speedtest.techminds.ca
+2, st17.speedtest.techminds.ca
 2, st1alguazas.borecom.com
 2, st2-lax.panaops.com
 2, st2-msn.5nines.com
@@ -3137,11 +3148,18 @@ routing = 0
 2, st2.octopustelecom.co.uk
 2, st2.wificanarias.com
 2, st20.netspeed.tr
+2, st22.speedtest.techminds.ca
+2, st24.speedtest.techminds.ca
 2, st2a.les.net
 2, st3.rocketway.it
 2, st3.surajnetwork.com
 2, st3.wificanarias.com
+2, st32.speedtest.techminds.ca
+2, st33.speedtest.techminds.ca
 2, st34ata.netspeed.tr
+2, st35.speedtest.techminds.ca
+2, st36.speedtest.techminds.ca
+2, st37.speedtest.techminds.ca
 2, staffdigital.com.br
 2, stajax.netcrawler.ca
 2, stajax.rogers.com
