@@ -1,8 +1,8 @@
 # NAME: speedtest
 # DESCRIPTION: 测速服务。
-# RULES: 3525
+# RULES: 3528
 # RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml); accepted=3525; widened=3412; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml); accepted=3528; widened=3415; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
 name = speedtest
 routing = 0
 
@@ -350,6 +350,7 @@ routing = 0
 2, madvpdspeedtesta.voiped.com
 2, mars-speedtest.guzel.net.tr
 2, marseille3.d2m.c2d.liveservices.fr
+2, mci-rtr1.guwin.us
 2, mct-speed.twmbroadband.com
 2, measurement-lab.org
 2, measurementlab.net
@@ -565,6 +566,7 @@ routing = 0
 2, ookla.radishnetworks.net
 2, ookla.rbn.gr
 2, ookla.rcp.net
+2, ookla.services.proxad.net
 2, ookla.sh.com.tr
 2, ookla.siditelecom-isp.com.br
 2, ookla.slewes.ch
@@ -3111,6 +3113,7 @@ routing = 0
 2, st02.fynncloud.net
 2, st02.mtnsat.net
 2, st02.mynet.it
+2, st02.speedtest.techminds.ca
 2, st04.mtnsat.net
 2, st04.mynet.it
 2, st06.mynet.it
