@@ -29,7 +29,7 @@
         "accepted": 159,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cdn.yaml)",
         "path": "Mihomo/Provider/skk-apple_cdn.yaml",
-        "sha256": "c799d74c3c443f3584275062fcc8b5f9f1c170ab0d3474f1929ab2c3160344c2"
+        "sha256": "77b5f4affdaee01d56aad0a798abfb5727e0b413b8ff7c4612085944a66e12ed"
       }
     ],
     "sha256": "6fa2dbbe3166b0ec99a4cda87be0d2316014e5431025437c1923f191c4e9c734"
@@ -64,7 +64,7 @@
         "accepted": 9,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cn.yaml)",
         "path": "Mihomo/Provider/skk-apple_cn.yaml",
-        "sha256": "f48338665b3fd2debb241f85d27bd39c3fae1d020de563ccd667b06e1c3c9b92"
+        "sha256": "72d952f407aee9fcf39e8344a3bbad14f32adbe6bc310904dfccc67f631c14c4"
       }
     ],
     "sha256": "4df6da2ed956ab0ac195f92ae81393c964af3f5d99cf4db03b60ca1e32a9b5ed"
@@ -99,7 +99,7 @@
         "accepted": 5,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_intelligence.yaml)",
         "path": "Mihomo/Provider/skk-apple_intelligence.yaml",
-        "sha256": "dd11f88c4d1bdc12448921c34d4271720885d0ce6e2243bb727fb92c5686ad72"
+        "sha256": "2374d660346c083097434c43f8a52ea82dfbe3a6b578c7bb95868912645bb0db"
       }
     ],
     "sha256": "a9ea26befb64de1bb22f04cf5a0c52d376cebfdbc2175477c8d856196a59c34c"
@@ -139,7 +139,7 @@
         "accepted": 16,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml)",
         "path": "Mihomo/Provider/skk-apple_services.yaml",
-        "sha256": "eca3b310b63c4293f47b660574f096c04fa40b7ee2598c3603f3cb5ff2544c23"
+        "sha256": "bc43870f08716ca23259d0a5bf136eab8007c68ecd85770807dadca8218e303b"
       },
       {
         "exactWidened": 0,
@@ -151,7 +151,7 @@
         "accepted": 10,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml)",
         "path": "Mihomo/Provider/skk-apple_services@ip.yaml",
-        "sha256": "0119db39477e15b0fae96ca158a9b019dbddf0a79a73602f4c4fae0a0b316955"
+        "sha256": "25859ef6e23d74eb3e50fac9e1a2271ee8fa11919f0b3a42f96e8d73dfdaabfb"
       }
     ],
     "sha256": "c103c9fa7545848e20cec00843c27b66cba4a115c7534b2169a1e467a6f0c341"
@@ -191,7 +191,7 @@
         "accepted": 4706,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml)",
         "path": "Mihomo/Provider/skk-cdn.yaml",
-        "sha256": "0858733bdfb12f282def88a837ed6227a6373c4caed27adb412946b5e775e0ff"
+        "sha256": "5fbd10860a0953bfc1e0907bc5d9c292269f056b3728cfdb6c9d81f10fe2c145"
       },
       {
         "exactWidened": 0,
@@ -203,7 +203,7 @@
         "accepted": 3,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml)",
         "path": "Mihomo/Provider/skk-cdn@ip.yaml",
-        "sha256": "55f6f6d3b6a3a871e34ef63d3c261d8bdea2b723421a1b323bda2db832c122d6"
+        "sha256": "ca605905ab7516214d21eae312c41157e40b2f6927cef244db0542cebf803963"
       }
     ],
     "sha256": "04e463eb857404d326ece3dd320f7ae9449cbc3a92281a0cb58f4daaaba2af20"
@@ -231,7 +231,7 @@
     "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "china_ip",
-    "count": 5162,
+    "count": 5151,
     "reports": [
       {
         "exactWidened": 0,
@@ -240,10 +240,10 @@
         "excluded": 0,
         "telemetry": 0,
         "markers": 0,
-        "accepted": 3875,
+        "accepted": 3864,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml)",
         "path": "Mihomo/Provider/skk-china_ip@ip.yaml",
-        "sha256": "2178bc2735a86893ffa89862ccd9a5f0d03c12cbeeec71d130dac04c5c0c6249"
+        "sha256": "316cee81e83c21cf58f66737d011621ba576e81e86a4f12f4056603d8c26d688"
       },
       {
         "exactWidened": 0,
@@ -255,10 +255,10 @@
         "accepted": 1287,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml)",
         "path": "Mihomo/Provider/skk-china_ip_ipv6@ip.yaml",
-        "sha256": "0e778ed784fc3b8a3227deb0791fd0a600e134da57281c5eeefa3eef934093e3"
+        "sha256": "99f7109b161e53fd2f4f37796f5d3c178353eb5c45672af46e6f1a80ef7981fe"
       }
     ],
-    "sha256": "8a1c6c1ec74e2817f038db64d556bdd59a2a890f5dc3f96e75969db4da160c90"
+    "sha256": "36e38add3aa08bc10dbfdd5df655d5e0be2ccebb3e723e31bc629c64d9bc86f0"
   },
   {
     "id": "direct",
@@ -290,7 +290,7 @@
         "accepted": 164,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-direct.yaml)",
         "path": "Mihomo/Provider/skk-direct.yaml",
-        "sha256": "26633ca40bbcfe9c8465597e5f472b6454bc73a4542dd0d4567a749b48c19562"
+        "sha256": "2841ac81b042de47fda7d807639d0419573fe26aae2d427b68d58b68dbbea32c"
       }
     ],
     "sha256": "8450e4cc3f6ea6adb2a1f68dc715e7bb283c0325414957744e211ef14d01ae5b"
@@ -330,7 +330,7 @@
         "accepted": 874,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml)",
         "path": "Mihomo/Provider/skk-domestic.yaml",
-        "sha256": "0b1459217d22cc365b153149fe33b4ccbf5de364b4cc714288b31a030d5550ce"
+        "sha256": "014ce4981f92362a248b72b941a066db93f6e6e57a7b26afc9e8f419c5a6f22c"
       },
       {
         "exactWidened": 0,
@@ -342,7 +342,7 @@
         "accepted": 2,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml)",
         "path": "Mihomo/Provider/skk-domestic@ip.yaml",
-        "sha256": "c83cdd8152cb563ef66ea2ef718f1298f7accbe9d2c9887d9eb85fa4e5758592"
+        "sha256": "aba2797d4084ef6a4c921956aff059fa7daf8772d9e08c2288899a33c97e1da3"
       }
     ],
     "sha256": "9bf5eddc3bbf153d50cebd9f15538e721b7ff0a56a07270da6c0ab42bfd280a2"
@@ -377,7 +377,7 @@
         "accepted": 45,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml)",
         "path": "Mihomo/Provider/skk-domestic_cdn.yaml",
-        "sha256": "d55340f41d888417a92683ee157c2e4ee954c258681b4ed9634c79b112c58fee"
+        "sha256": "afad15fda7a02d65b0e554ee50d65d4ce64e4c2c0705d49e514ac3c8b1101249"
       }
     ],
     "sha256": "59d9105bf7442b96605954e1b13a115c4bda8274be27a922f292c123f7d2ee57"
@@ -417,7 +417,7 @@
         "accepted": 1971,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml)",
         "path": "Mihomo/Provider/skk-download.yaml",
-        "sha256": "99796a8c7e9e90e2e9f917ca6c93ecd9fa1b30907b3979012a02d98003964424"
+        "sha256": "f53d401514416816fb400113b4294338b47e6f4cb7a92c4ae1d1e4ef4d59e82c"
       },
       {
         "exactWidened": 0,
@@ -429,7 +429,7 @@
         "accepted": 11,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml)",
         "path": "Mihomo/Provider/skk-download@ip.yaml",
-        "sha256": "425285957eb1f9242debbe40f28d0065fdff7485354855f312c0ff7d6144e8a5"
+        "sha256": "480e717ded348047031a26506064a3bd89c538568e1393eeff49dd282fa9c874"
       }
     ],
     "sha256": "9b7edb29dd570dbca8ec321b64b84d9d93631da3e5eb875d82905f2c1001888a"
@@ -464,7 +464,7 @@
         "accepted": 52,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-game-download.yaml)",
         "path": "Mihomo/Provider/skk-game-download.yaml",
-        "sha256": "e63559cc830183836232212c9ce8735467c1a09c39fd1d3d6d514d15ec576aaf"
+        "sha256": "ee9f2bdaa46849cd613a13b6989c5087a39d70c6ba1d3ef261e0810544a6e667"
       }
     ],
     "sha256": "fa7b19391e29578e072847ad04408749f9affe281b29b4f68561451d57747e14"
@@ -499,7 +499,7 @@
         "accepted": 1,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-gitlab.yaml)",
         "path": "Mihomo/Provider/skk-gitlab.yaml",
-        "sha256": "a8f70e7d20acd0642645a6ae2b92fff72b9e6338572462cfa4fc1ca60b07b947"
+        "sha256": "5d91298143c54bed769b7501396446a6dcc1d7c6581e344e7ed88290f2651912"
       }
     ],
     "sha256": "aeccb2be22945f25c178c9d9f189dc3552376c250dd96da8c277412ee82bd02b"
@@ -534,7 +534,7 @@
         "accepted": 1168,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-global.yaml)",
         "path": "Mihomo/Provider/skk-global.yaml",
-        "sha256": "ae86f89415a8d1c7fb6f85546bda1afe23d057774dffd0c4be569146a24b771d"
+        "sha256": "6214121f9ed6ff355252d4efd830dbd510ed0a9de85b66af1ba263e94e34ac1a"
       }
     ],
     "sha256": "8967f0c7b165e3852d525fe46750d6388150adeff7e2a93d7baf3ef7298542fe"
@@ -569,7 +569,7 @@
         "accepted": 6,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-icloud_private_relay.yaml)",
         "path": "Mihomo/Provider/skk-icloud_private_relay.yaml",
-        "sha256": "e5a2b2e1cd7a6ac54db6115da38d1913f808f458c62a2c4ba669b3a4ae1504e8"
+        "sha256": "5e651c9c663c8b1f2a2b884d8d99e04a5ddedea48910292e99a674faed927f30"
       }
     ],
     "sha256": "6ad90dd536f738af710f185c5451154c979e0058e34049723bcb3a1576bef261"
@@ -609,7 +609,7 @@
         "accepted": 49,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan.yaml)",
         "path": "Mihomo/Provider/skk-lan.yaml",
-        "sha256": "b5307d9e38373f2091332039f4d9200de6425812b4213f8dd70904362ca449ac"
+        "sha256": "5a7f8e3eff9c60368ae0a67fbab6b64f0bc4110dabc8349eab1113fc95cfa4f4"
       },
       {
         "exactWidened": 0,
@@ -621,7 +621,7 @@
         "accepted": 11,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan@ip.yaml)",
         "path": "Mihomo/Provider/skk-lan@ip.yaml",
-        "sha256": "fa3bccf64fe071da56407cc5edf422421cf21290a4533c6a164343fefff64567"
+        "sha256": "01750e45989afd7f23af591dfebda5ada56c99afd57b423e390e218e50f0f00f"
       }
     ],
     "sha256": "64f0de7e4879f6500dbb9f8a144f406b6c9a9e5ae3c6c3892d7b7d0c160c93ba"
@@ -656,7 +656,7 @@
         "accepted": 80,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft.yaml)",
         "path": "Mihomo/Provider/skk-microsoft.yaml",
-        "sha256": "be95d88902f230e6794dac0c32973a98e1c0a28d81d30a34d594efa31d83dcad"
+        "sha256": "a87ad6ec5b0818670ae84e40757c2c1247587b5a0921623a33ba8af60fbe2c7b"
       }
     ],
     "sha256": "5dc8924cbb8a0e77cc2a73f17054c52df6659987f131cc3b012ab73c13ea509a"
@@ -691,7 +691,7 @@
         "accepted": 50,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft_cdn.yaml)",
         "path": "Mihomo/Provider/skk-microsoft_cdn.yaml",
-        "sha256": "d22ca99fff303ac6c2b220a7c8204eaeb4573e2f7b9d424e75557e16d4653e7d"
+        "sha256": "8ac6f0968d4d09805c912a99b75c30b489951ddb32055b0caf2a6534c1296373"
       }
     ],
     "sha256": "b6b4a8be6e9b6cbc80c2805fc3f5d395bc512540cb922c73eee90ea31e47e0f6"
@@ -726,7 +726,7 @@
         "accepted": 3546,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml)",
         "path": "Mihomo/Provider/skk-speedtest.yaml",
-        "sha256": "f8d20701177cf1ecf479a7f05a2d53dd7cd90c93f3a9ce24254bce4a5f65a0bf"
+        "sha256": "d709977069723ce708586c5abb0c872fb6e5727e0e00d6004d817db5af2ea1c8"
       }
     ],
     "sha256": "5341bfe061595f82e6e1a511132b47094f0673c104f2f21f0729ad1cc21e838a"
@@ -766,7 +766,7 @@
         "accepted": 14,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram.yaml)",
         "path": "Mihomo/Provider/skk-telegram.yaml",
-        "sha256": "4cbf8852c604c318f3925ed0a725aa373fd54ec243daa9215128ddfbe0df23f7"
+        "sha256": "ad01ea151e221dfae4bcdfd8e179bc3b1c5269a0e57ebdaea3729eeae507987d"
       },
       {
         "exactWidened": 0,
@@ -778,7 +778,7 @@
         "accepted": 14,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram@ip.yaml)",
         "path": "Mihomo/Provider/skk-telegram@ip.yaml",
-        "sha256": "1e96588c3c15e9dcaebd5f69bec557324426d490d0c6741a636026aec6a7f253"
+        "sha256": "cfe0584666e66924ba8ecadf07618cf37ec40b71cfac71604c297f593d779e2c"
       }
     ],
     "sha256": "6f00da9f80613fd558cce38d54d243266f74a211b1817754fa2798248b1c9aba"
@@ -813,7 +813,7 @@
         "accepted": 14,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-teleproto@ip.yaml)",
         "path": "Mihomo/Provider/skk-teleproto@ip.yaml",
-        "sha256": "1e96588c3c15e9dcaebd5f69bec557324426d490d0c6741a636026aec6a7f253"
+        "sha256": "cfe0584666e66924ba8ecadf07618cf37ec40b71cfac71604c297f593d779e2c"
       }
     ],
     "sha256": "18f54222ca5856a0577184b9d4feeaf92c36d3972835511865fca725ca7e5058"
