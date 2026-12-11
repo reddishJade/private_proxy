@@ -1,6 +1,6 @@
 {
   "duplicateCount": 257,
-  "conflictCount": 1697,
+  "conflictCount": 1694,
   "byPair": {
     "duplicate: AppleCDN / AppleCN": 2,
     "duplicate: AppleCDN / speedtest": 1,
@@ -63,7 +63,7 @@
     "suffix: game-download / ChinaDomain": 3,
     "suffix: game-download / global": 10,
     "suffix: global / ChinaDomain": 2,
-    "suffix: MicrosoftCDN / download": 36,
+    "suffix: MicrosoftCDN / download": 33,
     "suffix: MicrosoftCDN / MicrosoftServices": 9,
     "suffix: MicrosoftCDN / cdn": 1,
     "suffix: speedtest / global": 14,
@@ -11489,12 +11489,6 @@
     },
     {
       "narrow": "MicrosoftCDN",
-      "domain": "collaborateppe.download.prss.microsoft.com",
-      "broad": "download",
-      "suffix": "download.prss.microsoft.com"
-    },
-    {
-      "narrow": "MicrosoftCDN",
       "domain": "ctldl.windowsupdate.com",
       "broad": "MicrosoftServices",
       "suffix": "windowsupdate.com"
@@ -11579,12 +11573,6 @@
     },
     {
       "narrow": "MicrosoftCDN",
-      "domain": "msdn.download.prss.microsoft.com",
-      "broad": "download",
-      "suffix": "download.prss.microsoft.com"
-    },
-    {
-      "narrow": "MicrosoftCDN",
       "domain": "msdprod-ad.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
@@ -11646,12 +11634,6 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "storecorefulfillment.download.prss.microsoft.com",
-      "broad": "download",
-      "suffix": "download.prss.microsoft.com"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "surface.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
     },

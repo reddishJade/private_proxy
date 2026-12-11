@@ -1,8 +1,8 @@
 # NAME: speedtest
 # DESCRIPTION: 测速服务。
-# RULES: 3546
+# RULES: 3557
 # RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml); accepted=3546; widened=3433; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml); accepted=3557; widened=3444; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
 name = speedtest
 routing = 0
 
@@ -165,6 +165,7 @@ routing = 0
 2, fast.com
 2, fast.kabi.tk
 2, fastme.ir
+2, fetcy1.seed.net.tw
 2, fetdl2.seed.net.tw
 2, fetkt1.seed.net.tw
 2, fetml1.seed.net.tw
@@ -463,6 +464,7 @@ routing = 0
 2, ookla-ita.asanet.tec.br
 2, ookla-ks.mercuryfiber.com
 2, ookla-lax.extentit.com
+2, ookla-lhr.as36231.net
 2, ookla-london.briantbroadband.com
 2, ookla-london01.tropicalgames.net
 2, ookla-london3.tropicalhosting.net
@@ -3121,10 +3123,13 @@ routing = 0
 2, st04.mynet.it
 2, st05.speedtest.techminds.ca
 2, st06.mynet.it
+2, st06.speedtest.techminds.ca
 2, st07.speedtest.techminds.ca
+2, st08.speedtest.techminds.ca
 2, st09.speedtest.techminds.ca
 2, st1-lax.panaops.com
 2, st1.anonet.in
+2, st1.cfhcable.net
 2, st1.digitalglobe.it
 2, st1.htva.net
 2, st1.liberty-connect.com
@@ -3135,11 +3140,13 @@ routing = 0
 2, st1.tbaytel.net
 2, st1.tzulo.com
 2, st1.worldfibernet.com
+2, st11.speedtest.techminds.ca
 2, st12.speedtest.techminds.ca
 2, st13.speedtest.techminds.ca
 2, st14.speedtest.techminds.ca
 2, st15.speedtest.techminds.ca
 2, st17.speedtest.techminds.ca
+2, st18.speedtest.techminds.ca
 2, st1alguazas.borecom.com
 2, st2-lax.panaops.com
 2, st2-msn.5nines.com
@@ -3150,10 +3157,14 @@ routing = 0
 2, st20.netspeed.tr
 2, st22.speedtest.techminds.ca
 2, st24.speedtest.techminds.ca
+2, st26.speedtest.techminds.ca
+2, st27.speedtest.techminds.ca
+2, st28.speedtest.techminds.ca
 2, st2a.les.net
 2, st3.rocketway.it
 2, st3.surajnetwork.com
 2, st3.wificanarias.com
+2, st31.speedtest.techminds.ca
 2, st32.speedtest.techminds.ca
 2, st33.speedtest.techminds.ca
 2, st34ata.netspeed.tr

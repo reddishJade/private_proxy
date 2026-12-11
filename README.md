@@ -10,7 +10,7 @@
 | --- | --- | ---: | --- | --- |
 | LAN | DIRECT | 60 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/LAN.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/LAN.arrs` |
 | ChinaDomain | DIRECT | 876 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs` |
-| ChinaIP | DIRECT | 5,151 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
+| ChinaIP | DIRECT | 5,156 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
 | direct | DIRECT | 164 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs` |
 | domestic_cdn | DIRECT | 45 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs` |
 
@@ -21,7 +21,7 @@
 | AppleCN | DIRECT | 9 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleCN.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleCN.arrs` |
 | AppleCDN | DIRECT | 159 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleCDN.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleCDN.arrs` |
 | AppleServices | DIRECT（按需） | 26 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleServices.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleServices.arrs` |
-| MicrosoftCDN | DIRECT | 50 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/MicrosoftCDN.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/MicrosoftCDN.arrs` |
+| MicrosoftCDN | DIRECT | 47 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/MicrosoftCDN.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/MicrosoftCDN.arrs` |
 | OneDrive | 直连优先 | 15 | [订阅](https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs` |
 
 ### AI 专项
@@ -54,7 +54,7 @@
 | global | PROXY | 1,168 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/global.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/global.arrs` |
 | icloud_private_relay | 按需 | 6 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/icloud_private_relay.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/icloud_private_relay.arrs` |
 | MicrosoftServices | 按需 | 80 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/MicrosoftServices.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/MicrosoftServices.arrs` |
-| speedtest | 按需 | 3,546 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/speedtest.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/speedtest.arrs` |
+| speedtest | 按需 | 3,557 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/speedtest.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/speedtest.arrs` |
 | Teleproto | PROXY | 14 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/Teleproto.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/Teleproto.arrs` |
 | Google | 按需 | 25 | [订阅](https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs` |
 
