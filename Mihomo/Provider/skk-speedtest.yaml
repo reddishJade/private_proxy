@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-12 12:38:16（北京时间）
-# 规则数量: 3560
+# 更新时间: 2026-12-13 11:23:51（北京时间）
+# 规则数量: 3561
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -1636,6 +1636,7 @@ payload:
   - speedtest.chi.gigenet.com
   - speedtest.chi.sharktech.net
   - speedtest.chi1.nitelusa.net
+  - speedtest.chicago.xiber.net
   - speedtest.chickasawphone.net
   - speedtest.chie.fdcservers.net
   - speedtest.chisholmbb.com

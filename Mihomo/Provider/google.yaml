@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-12 12:37:24（北京时间）
-# 规则数量: 1079
+# 更新时间: 2026-12-13 11:23:05（北京时间）
+# 规则数量: 1085
 payload:
   - +.0emm.com
   - +.1e100.net
@@ -846,7 +846,11 @@ payload:
   - admob-cn.com
   - adservice.google.com
   - ai.google.dev
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
   - alt1-mtalk.google.com
   - alt2-mtalk.google.com
@@ -860,6 +864,7 @@ payload:
   - android.googlesource.com
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - app-analytics-services.com
   - app-measurement-cn.com
   - app-measurement.com
@@ -1071,6 +1076,7 @@ payload:
   - update.crashlytics.com
   - update.googleapis.com
   - wear.googleapis.com
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - www-google-analytics.l.google.com
   - www-googletagmanager.l.google.com
