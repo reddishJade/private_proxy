@@ -3,28 +3,23 @@
     "sogouinput",
     "neteasemusic",
     "clash_fake_ip_filter",
-    "reject-url-regex",
     "reject",
-    "reject-drop",
-    "reject-no-drop",
-    "reject_extra",
-    "reject_phishing",
-    "ai",
     "stream",
-    "streaming"
+    "streaming",
+    "gitlab",
+    "cloudmounter",
+    "teleproto",
+    "game-download",
+    "speedtest",
+    "icloud_private_relay"
   ],
   "excludedPrefixes": [
     "reject-",
     "reject_",
-    "stream_",
     "stream-",
-    "streaming_",
-    "streaming-"
+    "stream_",
+    "streaming-",
+    "streaming_"
   ],
-  "unavailable": [
-    {
-      "id": "cloudmounter",
-      "reason": "兼容路由条目：0"
-    }
-  ]
+  "unavailable": []
 }

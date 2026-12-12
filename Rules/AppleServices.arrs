@@ -1,11 +1,9 @@
 # NAME: AppleServices
-# DESCRIPTION: Apple 基础服务，包含域名和 IP。
+# DESCRIPTION: Sukka apple_services
 # RULES: 26
-# RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml); accepted=16; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml); accepted=10; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml); accepted=16; widened=0; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml); accepted=10; widened=0; exact skipped=0; unsupported=0; marker=0
 name = AppleServices
-routing = 0
 
 0, 139.178.128.0/18
 0, 144.178.0.0/19

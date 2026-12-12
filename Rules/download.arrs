@@ -1,11 +1,9 @@
 # NAME: download
-# DESCRIPTION: 通用下载，按需选择。
+# DESCRIPTION: Sukka download
 # RULES: 1982
-# RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml); accepted=1971; widened=1435; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml); accepted=1971; widened=1435; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; marker=0
 name = download
-routing = 0
 
 0, 162.208.16.0/24
 0, 185.206.24.0/22

@@ -1,11 +1,9 @@
 # NAME: cdn
-# DESCRIPTION: 通用 CDN，按需选择。
+# DESCRIPTION: Sukka cdn
 # RULES: 4709
-# RECOMMENDED: OPTIONAL
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4706; widened=3473; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml); accepted=3; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4706; widened=3473; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml); accepted=3; widened=0; exact skipped=0; unsupported=0; marker=0
 name = cdn
-routing = 0
 
 0, 162.159.200.1/32
 0, 162.159.200.123/32

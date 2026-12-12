@@ -1,10 +1,8 @@
 # NAME: direct
-# DESCRIPTION: Sukka 额外直连规则。
+# DESCRIPTION: Sukka direct
 # RULES: 164
-# RECOMMENDED: DIRECT
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-direct.yaml); accepted=164; widened=17; exact skipped=0; unsupported=9; excluded=0; telemetry=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-direct.yaml); accepted=164; widened=17; exact skipped=0; unsupported=9; marker=1
 name = direct
-routing = 1
 
 2, 10.in-addr.arpa
 2, 127.skk.moe

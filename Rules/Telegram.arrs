@@ -1,11 +1,9 @@
 # NAME: Telegram
-# DESCRIPTION: Sukka Telegram 域名与 IP。
+# DESCRIPTION: Sukka telegram
 # RULES: 28
-# RECOMMENDED: PROXY
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram@ip.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram@ip.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; marker=0
 name = Telegram
-routing = 0
 
 0, 149.154.160.0/20
 0, 185.76.151.0/24

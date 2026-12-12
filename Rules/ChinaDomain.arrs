@@ -1,11 +1,9 @@
 # NAME: ChinaDomain
-# DESCRIPTION: Sukka 人工维护国内服务。
+# DESCRIPTION: Sukka domestic
 # RULES: 876
-# RECOMMENDED: DIRECT
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=874; widened=29; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=1
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; excluded=0; telemetry=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=874; widened=29; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaDomain
-routing = 1
 
 0, 140.205.1.0/24
 0, 162.14.0.0/18

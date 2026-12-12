@@ -1,86 +1,69 @@
 {
-  "duplicateCount": 257,
-  "conflictCount": 1694,
+  "duplicateCount": 161,
+  "conflictCount": 1730,
   "byPair": {
+    "suffix: ai / global": 2,
+    "duplicate: ai / global": 1,
+    "duplicate: ai / cdn": 1,
+    "suffix: AppleCDN / AppleServices": 110,
     "duplicate: AppleCDN / AppleCN": 2,
-    "duplicate: AppleCDN / speedtest": 1,
-    "duplicate: Google / cdn": 4,
+    "suffix: AppleCN / AppleServices": 6,
+    "suffix: AppleCN / ChinaDomain": 2,
+    "suffix: AppleIntelligence / AppleServices": 2,
+    "suffix: AppleIntelligence / global": 3,
     "duplicate: cdn / global": 60,
+    "suffix: cdn / ai": 10,
+    "suffix: cdn / global": 896,
+    "suffix: cdn / MicrosoftServices": 53,
     "duplicate: MicrosoftServices / cdn": 8,
+    "suffix: cdn / ChinaDomain": 4,
     "duplicate: cdn / download": 5,
+    "suffix: download / global": 466,
     "duplicate: Telegram / cdn": 1,
-    "duplicate: cdn / game-download": 2,
-    "duplicate: download / game-download": 52,
-    "duplicate: Google / global": 11,
-    "duplicate: GitHub / cdn": 3,
-    "duplicate: GitHub / global": 5,
-    "duplicate: ChatGPT / cdn": 3,
-    "duplicate: YouTube / cdn": 1,
-    "duplicate: YouTube / global": 3,
-    "duplicate: Google / YouTube": 6,
-    "duplicate: Claude / cdn": 1,
+    "suffix: cdn / Telegram": 10,
     "duplicate: ChinaDomain / cdn": 1,
-    "duplicate: OneDrive / cdn": 1,
+    "suffix: cdn / AppleServices": 9,
+    "suffix: cdn / AppleCDN": 1,
+    "suffix: cdn / download": 2,
+    "suffix: cdn / domestic_cdn": 2,
     "duplicate: LAN / direct": 42,
+    "suffix: direct / global": 4,
+    "suffix: direct / ChinaDomain": 3,
+    "suffix: direct / AppleServices": 2,
+    "suffix: direct / cdn": 1,
     "duplicate: ChinaDomain / direct": 1,
     "duplicate: ChinaDomain / domestic_cdn": 22,
     "duplicate: ChinaDomain / global": 1,
-    "duplicate: ChinaDomain / MicrosoftCDN": 1,
-    "duplicate: download / global": 9,
-    "duplicate: MicrosoftCDN / download": 2,
-    "duplicate: Claude / download": 1,
-    "duplicate: download / speedtest": 1,
-    "duplicate: gitlab / global": 1,
-    "duplicate: Muse / global": 1,
-    "duplicate: ChatGPT / global": 4,
-    "duplicate: MicrosoftServices / global": 4,
-    "duplicate: Gemini / global": 1,
-    "duplicate: global / speedtest": 2,
-    "duplicate: MicrosoftServices / OneDrive": 3,
-    "duplicate: Telegram / Teleproto": 14,
-    "suffix: AppleCDN / AppleServices": 110,
-    "suffix: AppleCN / AppleServices": 6,
-    "suffix: AppleIntelligence / AppleServices": 2,
-    "suffix: cdn / global": 896,
-    "suffix: cdn / ChinaDomain": 4,
-    "suffix: cdn / ChatGPT": 16,
-    "suffix: cdn / GitHub": 4,
-    "suffix: cdn / Claude": 8,
-    "suffix: cdn / Telegram": 10,
-    "suffix: cdn / AppleCDN": 1,
-    "suffix: cdn / YouTube": 1,
-    "suffix: cdn / domestic_cdn": 2,
-    "suffix: direct / AppleServices": 2,
-    "suffix: direct / global": 4,
-    "suffix: direct / cdn": 1,
     "suffix: ChinaDomain / download": 2,
-    "suffix: download / global": 466,
-    "suffix: download / ChinaDomain": 34,
-    "suffix: download / GitHub": 4,
-    "suffix: download / Claude": 2,
-    "suffix: download / ChatGPT": 1,
-    "suffix: download / gitlab": 1,
-    "suffix: game-download / ChinaDomain": 3,
-    "suffix: game-download / global": 10,
-    "suffix: global / ChinaDomain": 2,
+    "duplicate: ChinaDomain / MicrosoftCDN": 1,
     "suffix: MicrosoftCDN / download": 33,
+    "suffix: domestic_cdn / ChinaDomain": 23,
+    "duplicate: download / global": 9,
+    "suffix: download / MicrosoftServices": 16,
+    "suffix: download / ChinaDomain": 34,
+    "suffix: download / cdn": 19,
+    "duplicate: MicrosoftCDN / download": 2,
     "suffix: MicrosoftCDN / MicrosoftServices": 9,
-    "suffix: MicrosoftCDN / cdn": 1,
-    "suffix: speedtest / global": 14,
-    "suffix: speedtest / ChinaDomain": 9,
-    "suffix: YouTube / Google": 2,
-    "suffix: YouTube / cdn": 1,
-    "suffix: ChatGPT / download": 2,
-    "suffix: ChatGPT / MicrosoftServices": 4,
-    "suffix: ChatGPT / cdn": 5,
-    "suffix: Claude / cdn": 1,
-    "suffix: Claude / ChinaDomain": 1,
-    "suffix: Gemini / Google": 17,
-    "suffix: Gemini / cdn": 1,
-    "suffix: Grok / global": 1,
-    "suffix: OneDrive / global": 1
+    "suffix: download / ai": 3,
+    "duplicate: MicrosoftServices / global": 4,
+    "suffix: global / ChinaDomain": 2,
+    "suffix: MicrosoftCDN / cdn": 1
   },
   "duplicates": [
+    {
+      "row": "2, deepmind.com",
+      "ids": [
+        "ai",
+        "global"
+      ]
+    },
+    {
+      "row": "2, oaistatic.com",
+      "ids": [
+        "ai",
+        "cdn"
+      ]
+    },
     {
       "row": "2, gs-loc-cn.apple.com",
       "ids": [
@@ -93,20 +76,6 @@
       "ids": [
         "AppleCDN",
         "AppleCN"
-      ]
-    },
-    {
-      "row": "2, mensura.cdn-apple.com",
-      "ids": [
-        "AppleCDN",
-        "speedtest"
-      ]
-    },
-    {
-      "row": "2, 2mdn.net",
-      "ids": [
-        "cdn",
-        "Google"
       ]
     },
     {
@@ -194,6 +163,13 @@
       ]
     },
     {
+      "row": "2, c.1password.com",
+      "ids": [
+        "cdn",
+        "download"
+      ]
+    },
+    {
       "row": "2, cas-bridge.xethub.hf.co",
       "ids": [
         "cdn",
@@ -211,16 +187,14 @@
       "row": "2, cdn.nintendo.net",
       "ids": [
         "cdn",
-        "download",
-        "game-download"
+        "download"
       ]
     },
     {
       "row": "2, cdn.ubi.com",
       "ids": [
         "cdn",
-        "download",
-        "game-download"
+        "download"
       ]
     },
     {
@@ -238,6 +212,13 @@
       ]
     },
     {
+      "row": "2, cdnstatic.tencentcs.com",
+      "ids": [
+        "cdn",
+        "ChinaDomain"
+      ]
+    },
+    {
       "row": "2, cf-ipfs.com",
       "ids": [
         "cdn",
@@ -246,6 +227,13 @@
     },
     {
       "row": "2, cloudflare-ipfs.com",
+      "ids": [
+        "cdn",
+        "global"
+      ]
+    },
+    {
+      "row": "2, cloudflare.tv",
       "ids": [
         "cdn",
         "global"
@@ -304,24 +292,21 @@
       "row": "2, ggpht.com",
       "ids": [
         "cdn",
-        "global",
-        "Google"
+        "global"
       ]
     },
     {
       "row": "2, github.io",
       "ids": [
         "cdn",
-        "global",
-        "GitHub"
+        "global"
       ]
     },
     {
       "row": "2, githubassets.com",
       "ids": [
         "cdn",
-        "global",
-        "GitHub"
+        "global"
       ]
     },
     {
@@ -335,8 +320,7 @@
       "row": "2, githubusercontent.com",
       "ids": [
         "cdn",
-        "global",
-        "GitHub"
+        "global"
       ]
     },
     {
@@ -347,10 +331,17 @@
       ]
     },
     {
-      "row": "2, intercomcdn.com",
+      "row": "2, godoc.org",
       "ids": [
         "cdn",
-        "ChatGPT"
+        "global"
+      ]
+    },
+    {
+      "row": "2, gstatic.com",
+      "ids": [
+        "cdn",
+        "global"
       ]
     },
     {
@@ -403,24 +394,17 @@
       ]
     },
     {
-      "row": "2, npm.io",
+      "row": "2, nextra.site",
       "ids": [
         "cdn",
         "global"
       ]
     },
     {
-      "row": "2, oaistatic.com",
+      "row": "2, npm.io",
       "ids": [
         "cdn",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, oaiusercontent.com",
-      "ids": [
-        "cdn",
-        "ChatGPT"
+        "global"
       ]
     },
     {
@@ -498,6 +482,13 @@
       "ids": [
         "cdn",
         "global"
+      ]
+    },
+    {
+      "row": "2, s3.us-west-002.backblazeb2.com",
+      "ids": [
+        "cdn",
+        "download"
       ]
     },
     {
@@ -609,73 +600,7 @@
       "row": "2, ytimg.com",
       "ids": [
         "cdn",
-        "global",
-        "YouTube",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, c.1password.com",
-      "ids": [
-        "cdn",
-        "download"
-      ]
-    },
-    {
-      "row": "2, cdn.growthbook.io",
-      "ids": [
-        "cdn",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, cdnstatic.tencentcs.com",
-      "ids": [
-        "cdn",
-        "ChinaDomain"
-      ]
-    },
-    {
-      "row": "2, cloudflare.tv",
-      "ids": [
-        "cdn",
         "global"
-      ]
-    },
-    {
-      "row": "2, godoc.org",
-      "ids": [
-        "cdn",
-        "global"
-      ]
-    },
-    {
-      "row": "2, gstatic.com",
-      "ids": [
-        "cdn",
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, nextra.site",
-      "ids": [
-        "cdn",
-        "global"
-      ]
-    },
-    {
-      "row": "2, s3.us-west-002.backblazeb2.com",
-      "ids": [
-        "cdn",
-        "download"
-      ]
-    },
-    {
-      "row": "2, spoprod-a.akamaihd.net",
-      "ids": [
-        "cdn",
-        "OneDrive"
       ]
     },
     {
@@ -819,7 +744,28 @@
       ]
     },
     {
+      "row": "2, aterm.me",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, console.gl-inet.com",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
       "row": "2, home.arpa",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, homerouter.cpe",
       "ids": [
         "direct",
         "LAN"
@@ -833,7 +779,49 @@
       ]
     },
     {
+      "row": "2, instant.arubanetworks.com",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, mobile.hotspot",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, ntt.setup",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, pi.hole",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
       "row": "2, plex.direct",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, repeater.asus.com",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, router.asus.com",
       "ids": [
         "direct",
         "LAN"
@@ -848,6 +836,13 @@
     },
     {
       "row": "2, routerlogin.net",
+      "ids": [
+        "direct",
+        "LAN"
+      ]
+    },
+    {
+      "row": "2, setmeup.arubanetworks.com",
       "ids": [
         "direct",
         "LAN"
@@ -910,76 +905,6 @@
       ]
     },
     {
-      "row": "2, aterm.me",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, console.gl-inet.com",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, homerouter.cpe",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, instant.arubanetworks.com",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, mobile.hotspot",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, ntt.setup",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, pi.hole",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, repeater.asus.com",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, router.asus.com",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
-      "row": "2, setmeup.arubanetworks.com",
-      "ids": [
-        "direct",
-        "LAN"
-      ]
-    },
-    {
       "row": "2, 360buyimg.com",
       "ids": [
         "ChinaDomain",
@@ -995,6 +920,13 @@
     },
     {
       "row": "2, alipayobjects.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, app.jianguoyun.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -1019,6 +951,13 @@
       "ids": [
         "ChinaDomain",
         "global"
+      ]
+    },
+    {
+      "row": "2, comet.jianguoyun.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
       ]
     },
     {
@@ -1120,28 +1059,14 @@
       ]
     },
     {
-      "row": "2, zhimg.com",
-      "ids": [
-        "ChinaDomain",
-        "domestic_cdn"
-      ]
-    },
-    {
-      "row": "2, app.jianguoyun.com",
-      "ids": [
-        "ChinaDomain",
-        "domestic_cdn"
-      ]
-    },
-    {
-      "row": "2, comet.jianguoyun.com",
-      "ids": [
-        "ChinaDomain",
-        "domestic_cdn"
-      ]
-    },
-    {
       "row": "2, time.xtracloud.net",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, zhimg.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -1162,20 +1087,6 @@
       ]
     },
     {
-      "row": "2, cdn.blizzard.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, cdn.ea.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
       "row": "2, cloudflarestorage.com",
       "ids": [
         "download",
@@ -1183,66 +1094,24 @@
       ]
     },
     {
-      "row": "2, content.cdp.bethesda.net",
+      "row": "2, ctldl.windowsupdate.com",
       "ids": [
         "download",
-        "game-download"
+        "MicrosoftCDN"
       ]
     },
     {
-      "row": "2, content.steampowered.com",
+      "row": "2, download.visualstudio.microsoft.com",
       "ids": [
         "download",
-        "game-download"
+        "MicrosoftCDN"
       ]
     },
     {
-      "row": "2, dl.playstation.net",
+      "row": "2, f-droid.org",
       "ids": [
         "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download.cdp.bethesda.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download.dm.origin.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download.epicgames.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, dyn.riotcdn.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, egdownload.fastly-edge.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, epicgamescdn.com",
-      "ids": [
-        "download",
-        "game-download"
+        "global"
       ]
     },
     {
@@ -1260,230 +1129,6 @@
       ]
     },
     {
-      "row": "2, pixeldrain.com",
-      "ids": [
-        "download",
-        "global"
-      ]
-    },
-    {
-      "row": "2, steamcontent.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, wup.eshop.nintendo.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, wup.shop.nintendo.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, assets1.xboxlive.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, assets2.xboxlive.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, blizzard.gcdn.cloudn.co.kr",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, blzddist1-a.akamaihd.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, blzddist2-a.akamaihd.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, blzddist3-a.akamaihd.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, blzddistkr1-a.akamaihd.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, cdn-patch.swtor.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, content-origin.steampowered.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, ctldl.windowsupdate.com",
-      "ids": [
-        "download",
-        "MicrosoftCDN"
-      ]
-    },
-    {
-      "row": "2, dist.blizzard.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, dlgarenanow-a.akamaihd.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download.hikarifield.co.jp",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download.visualstudio.microsoft.com",
-      "ids": [
-        "download",
-        "MicrosoftCDN"
-      ]
-    },
-    {
-      "row": "2, download.xbox.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download2.epicgames.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download3.epicgames.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, download4.epicgames.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, downloads.claude.ai",
-      "ids": [
-        "download",
-        "Claude"
-      ]
-    },
-    {
-      "row": "2, edge.steam-dns.top.comcast.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, epicgames-download1.akamaized.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, f-droid.org",
-      "ids": [
-        "download",
-        "global"
-      ]
-    },
-    {
-      "row": "2, fastly-download.epicgames.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, gamedownloads-rockstargames-com.akamaized.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, gog-cdn-fastly-cp77.gog.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, gog-cdn-fastly.gog.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, level3.blizzard.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, mirror.nforce.com",
-      "ids": [
-        "download",
-        "speedtest"
-      ]
-    },
-    {
       "row": "2, npm.im",
       "ids": [
         "download",
@@ -1498,122 +1143,10 @@
       ]
     },
     {
-      "row": "2, origin-a.akamaihd.net",
+      "row": "2, pixeldrain.com",
       "ids": [
         "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, packagespc.xboxlive.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, pf-cdn-content-prod.azureedge.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, static.hikarifield.co.jp",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steam.apac.qtlglb.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steam.eca.qtlglb.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steam.naeu.qtlglb.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steam.ru.qtlglb.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steampipe-kr.akamaized.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steampipe-partner.akamaized.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, steampipe.akamaized.net",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, xvcf1.xboxlive.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, xvcf2.xboxlive.com",
-      "ids": [
-        "download",
-        "game-download"
-      ]
-    },
-    {
-      "row": "2, gitlab.com",
-      "ids": [
-        "gitlab",
         "global"
-      ]
-    },
-    {
-      "row": "2, 1e100.net",
-      "ids": [
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, atmeta.com",
-      "ids": [
-        "global",
-        "Muse"
-      ]
-    },
-    {
-      "row": "2, auth0.com",
-      "ids": [
-        "global",
-        "ChatGPT"
       ]
     },
     {
@@ -1631,102 +1164,10 @@
       ]
     },
     {
-      "row": "2, deepmind.com",
-      "ids": [
-        "global",
-        "Gemini"
-      ]
-    },
-    {
-      "row": "2, g.co",
-      "ids": [
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, github.com",
-      "ids": [
-        "global",
-        "GitHub"
-      ]
-    },
-    {
-      "row": "2, githubapp.com",
-      "ids": [
-        "global",
-        "GitHub"
-      ]
-    },
-    {
-      "row": "2, gvt0.com",
-      "ids": [
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, gvt1.com",
-      "ids": [
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, gvt2.com",
-      "ids": [
-        "global",
-        "YouTube",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, gvt3.com",
-      "ids": [
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, intercom.io",
-      "ids": [
-        "global",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, launchdarkly.com",
-      "ids": [
-        "global",
-        "ChatGPT"
-      ]
-    },
-    {
       "row": "2, office365.com",
       "ids": [
         "global",
         "MicrosoftServices"
-      ]
-    },
-    {
-      "row": "2, sentry.io",
-      "ids": [
-        "global",
-        "ChatGPT"
-      ]
-    },
-    {
-      "row": "2, speedtest.net",
-      "ids": [
-        "global",
-        "speedtest"
-      ]
-    },
-    {
-      "row": "2, speedtestcustom.com",
-      "ids": [
-        "global",
-        "speedtest"
       ]
     },
     {
@@ -1735,164 +1176,21 @@
         "global",
         "MicrosoftServices"
       ]
-    },
-    {
-      "row": "2, xn--ngstr-lra8j.com",
-      "ids": [
-        "global",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, youtube.com",
-      "ids": [
-        "global",
-        "YouTube",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, onedrive.com",
-      "ids": [
-        "MicrosoftServices",
-        "OneDrive"
-      ]
-    },
-    {
-      "row": "2, sharepoint.com",
-      "ids": [
-        "MicrosoftServices",
-        "OneDrive"
-      ]
-    },
-    {
-      "row": "2, sharepointonline.com",
-      "ids": [
-        "MicrosoftServices",
-        "OneDrive"
-      ]
-    },
-    {
-      "row": "0, 149.154.160.0/20",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 185.76.151.0/24",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 194.221.250.50/32",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "1, 2001:67c:4e8::/48",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "1, 2001:b28:f23c::/48",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "1, 2001:b28:f23d::/48",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "1, 2001:b28:f23f::/48",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "1, 2a0a:f280::/32",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 91.105.192.0/23",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 91.108.16.0/21",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 91.108.4.0/22",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 91.108.56.0/22",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 91.108.8.0/21",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "0, 95.161.64.0/20",
-      "ids": [
-        "Telegram",
-        "Teleproto"
-      ]
-    },
-    {
-      "row": "2, youtu.be",
-      "ids": [
-        "YouTube",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, youtube-nocookie.com",
-      "ids": [
-        "YouTube",
-        "Google"
-      ]
-    },
-    {
-      "row": "2, yt.be",
-      "ids": [
-        "YouTube",
-        "Google"
-      ]
     }
   ],
   "conflicts": [
+    {
+      "narrow": "ai",
+      "domain": "api.github.com",
+      "broad": "global",
+      "suffix": "github.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "gateway.ai.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
     {
       "narrow": "AppleCDN",
       "domain": "adcdownload.apple.com",
@@ -2122,6 +1420,12 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "AppleCN",
+      "domain": "gs-loc-cn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
       "domain": "gs-loc.apple.com",
       "broad": "AppleServices",
@@ -2183,6 +1487,12 @@
     },
     {
       "narrow": "AppleCDN",
+      "domain": "gspe19-cn-ssl.ls.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
       "domain": "gspe19-cn-ssl.ls.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
@@ -2555,6 +1865,18 @@
     },
     {
       "narrow": "AppleCN",
+      "domain": "apple.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
+    },
+    {
+      "narrow": "AppleCN",
+      "domain": "appleintelligencefeedback.care.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "AppleCN",
       "domain": "cn-ssl.ls.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
@@ -2573,21 +1895,9 @@
     },
     {
       "narrow": "AppleCN",
-      "domain": "gspe19-cn-ssl.ls.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "AppleCN",
-      "domain": "appleintelligencefeedback.care.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
-    },
-    {
-      "narrow": "AppleCN",
-      "domain": "gs-loc-cn.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
+      "domain": "icloud.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
     },
     {
       "narrow": "AppleIntelligence",
@@ -2597,488 +1907,32 @@
     },
     {
       "narrow": "AppleIntelligence",
+      "domain": "apple-relay.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "AppleIntelligence",
+      "domain": "apple-relay.fastly-edge.com",
+      "broad": "global",
+      "suffix": "fastly-edge.com"
+    },
+    {
+      "narrow": "AppleIntelligence",
+      "domain": "cp4.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "AppleIntelligence",
       "domain": "gspe1-ssl.ls.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
     },
     {
       "narrow": "cdn",
-      "domain": "app.gitbook.com",
-      "broad": "global",
-      "suffix": "gitbook.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "app.render.com",
-      "broad": "global",
-      "suffix": "render.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.adidas.com",
-      "broad": "global",
-      "suffix": "adidas.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.as2.amazonaws.com",
-      "broad": "global",
-      "suffix": "amazonaws.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.digitalocean.com",
-      "broad": "global",
-      "suffix": "digitalocean.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.heroku.com",
-      "broad": "global",
-      "suffix": "heroku.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.ibm.com",
-      "broad": "global",
-      "suffix": "ibm.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.shortbread.aws.dev",
-      "broad": "global",
-      "suffix": "aws.dev"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.tumblr.com",
-      "broad": "global",
-      "suffix": "tumblr.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.ubuntu.com",
-      "broad": "global",
-      "suffix": "ubuntu.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "bugly.qcloud.com",
-      "broad": "ChinaDomain",
-      "suffix": "qcloud.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn-lfs-us-1.huggingface.co",
-      "broad": "global",
-      "suffix": "huggingface.co"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn-lfs.huggingface.co",
-      "broad": "global",
-      "suffix": "huggingface.co"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn-uploads.huggingface.co",
-      "broad": "global",
-      "suffix": "huggingface.co"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.bsky.app",
-      "broad": "global",
-      "suffix": "bsky.app"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.chrome.marketplace.aws.dev",
-      "broad": "global",
-      "suffix": "aws.dev"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.greenhouse.io",
-      "broad": "global",
-      "suffix": "greenhouse.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.icann.org",
-      "broad": "global",
-      "suffix": "icann.org"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.ifixit.com",
-      "broad": "global",
-      "suffix": "ifixit.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.medallia.com",
-      "broad": "global",
-      "suffix": "medallia.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.replit.com",
-      "broad": "global",
-      "suffix": "replit.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.skk.moe",
-      "broad": "global",
-      "suffix": "skk.moe"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.survey.medallia.com",
-      "broad": "global",
-      "suffix": "medallia.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn.yandex.net",
-      "broad": "global",
-      "suffix": "yandex.net"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cloud.influxdata.com",
-      "broad": "global",
-      "suffix": "influxdata.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cloud1.influxdata.com",
-      "broad": "global",
-      "suffix": "influxdata.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cloud2.influxdata.com",
-      "broad": "global",
-      "suffix": "influxdata.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cms-cdn.linear.app",
-      "broad": "global",
-      "suffix": "linear.app"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cms.replit.com",
-      "broad": "global",
-      "suffix": "replit.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "content001.bet365.com",
-      "broad": "global",
-      "suffix": "bet365.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "contents.fc2.com",
-      "broad": "global",
-      "suffix": "fc2.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "crash-reports.browser.yandex.net",
-      "broad": "global",
-      "suffix": "yandex.net"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "csp-reporting.cloudflare.com",
-      "broad": "global",
-      "suffix": "cloudflare.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "design-system.economist.com",
-      "broad": "global",
-      "suffix": "economist.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "dweb.eu.org",
-      "broad": "global",
-      "suffix": "eu.org"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "e.crashlytics.com",
-      "broad": "global",
-      "suffix": "crashlytics.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "eu-browse.startpage.com",
-      "broad": "global",
-      "suffix": "startpage.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "eu-proxy.startpage.com",
-      "broad": "global",
-      "suffix": "startpage.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "f.hubspotstarter.net",
-      "broad": "global",
-      "suffix": "hubspotstarter.net"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "files.gitbook.io",
-      "broad": "global",
-      "suffix": "gitbook.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "files.wordpress.com",
-      "broad": "global",
-      "suffix": "wordpress.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "glass.adidas.com",
-      "broad": "global",
-      "suffix": "adidas.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "i.posthog.com",
-      "broad": "global",
-      "suffix": "posthog.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ik.imagekit.io",
-      "broad": "global",
-      "suffix": "imagekit.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ingest.de.sentry.io",
-      "broad": "global",
-      "suffix": "sentry.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ingest.de.sentry.io",
-      "broad": "ChatGPT",
-      "suffix": "sentry.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ingest.sentry.io",
-      "broad": "global",
-      "suffix": "sentry.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ingest.sentry.io",
-      "broad": "ChatGPT",
-      "suffix": "sentry.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ingest.us.sentry.io",
-      "broad": "global",
-      "suffix": "sentry.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "ingest.us.sentry.io",
-      "broad": "ChatGPT",
-      "suffix": "sentry.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "marketing.aws.dev",
-      "broad": "global",
-      "suffix": "aws.dev"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "media.tumblr.com",
-      "broad": "global",
-      "suffix": "tumblr.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "metric.gstatic.com",
-      "broad": "global",
-      "suffix": "gstatic.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "nel.cloudflare.com",
-      "broad": "global",
-      "suffix": "cloudflare.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "permaweb.eu.org",
-      "broad": "global",
-      "suffix": "eu.org"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "pkg.github.com",
-      "broad": "global",
-      "suffix": "github.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "pkg.github.com",
-      "broad": "GitHub",
-      "suffix": "github.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "privacy-gateway.cloudflare.com",
-      "broad": "global",
-      "suffix": "cloudflare.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "proxy.startpage.com",
-      "broad": "global",
-      "suffix": "startpage.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "proxy1.startpage.com",
-      "broad": "global",
-      "suffix": "startpage.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "proxy2.startpage.com",
-      "broad": "global",
-      "suffix": "startpage.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "proxy3.startpage.com",
-      "broad": "global",
-      "suffix": "startpage.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "push.services.mozilla.com",
-      "broad": "global",
-      "suffix": "mozilla.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "res.office365.com",
-      "broad": "global",
-      "suffix": "office365.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "settings.crashlytics.com",
-      "broad": "global",
-      "suffix": "crashlytics.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "stack.imgur.com",
-      "broad": "global",
-      "suffix": "imgur.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static-assets.photoshop.adobe.com",
-      "broad": "global",
-      "suffix": "photoshop.adobe.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static-prod-web.miniclip.com",
-      "broad": "global",
-      "suffix": "miniclip.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.dash.cloudflare.com",
-      "broad": "global",
-      "suffix": "cloudflare.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.flickr.com",
-      "broad": "global",
-      "suffix": "flickr.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "static.gartner.com",
-      "broad": "global",
-      "suffix": "gartner.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "strapi.logto.io",
-      "broad": "global",
-      "suffix": "logto.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "tile.openstreetmap.org",
-      "broad": "global",
-      "suffix": "openstreetmap.org"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "tiles-api.maps.komoot.net",
-      "broad": "global",
-      "suffix": "komoot.net"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "tiles.mapbox.com",
-      "broad": "global",
-      "suffix": "mapbox.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "uploads-ssl.webflow.com",
-      "broad": "global",
-      "suffix": "webflow.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "video.missav.com",
-      "broad": "global",
-      "suffix": "missav.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "vodvideo.cbsnews.com",
-      "broad": "global",
-      "suffix": "cbsnews.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "widgets.marketplace.aws.dev",
-      "broad": "global",
-      "suffix": "aws.dev"
-    },
-    {
-      "narrow": "cdn",
       "domain": "a-cdn.anthropic.com",
-      "broad": "Claude",
+      "broad": "ai",
       "suffix": "anthropic.com"
     },
     {
@@ -3161,6 +2015,18 @@
     },
     {
       "narrow": "cdn",
+      "domain": "alcdn.msauth.net",
+      "broad": "MicrosoftServices",
+      "suffix": "msauth.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "amp.azure.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azure.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "analytics.canarymail.io",
       "broad": "global",
       "suffix": "canarymail.io"
@@ -3233,15 +2099,33 @@
     },
     {
       "narrow": "cdn",
+      "domain": "app.gitbook.com",
+      "broad": "global",
+      "suffix": "gitbook.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "app.quotemedia.com",
       "broad": "global",
       "suffix": "quotemedia.com"
     },
     {
       "narrow": "cdn",
+      "domain": "app.render.com",
+      "broad": "global",
+      "suffix": "render.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "app.roboflow.com",
       "broad": "global",
       "suffix": "roboflow.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "applicationinsights.azure.com",
+      "broad": "MicrosoftServices",
+      "suffix": "azure.com"
     },
     {
       "narrow": "cdn",
@@ -3299,6 +2183,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets-docs.dify.ai",
+      "broad": "ai",
+      "suffix": "dify.ai"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets-fe.change.org",
       "broad": "global",
       "suffix": "change.org"
@@ -3312,7 +2202,7 @@
     {
       "narrow": "cdn",
       "domain": "assets-proxy.anthropic.com",
-      "broad": "Claude",
+      "broad": "ai",
       "suffix": "anthropic.com"
     },
     {
@@ -3323,15 +2213,33 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets-www.xbox.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xbox.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.about.me",
       "broad": "global",
       "suffix": "about.me"
     },
     {
       "narrow": "cdn",
+      "domain": "assets.adidas.com",
+      "broad": "global",
+      "suffix": "adidas.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.apnews.com",
       "broad": "global",
       "suffix": "apnews.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.as2.amazonaws.com",
+      "broad": "global",
+      "suffix": "amazonaws.com"
     },
     {
       "narrow": "cdn",
@@ -3344,12 +2252,6 @@
       "domain": "assets.change.org",
       "broad": "global",
       "suffix": "change.org"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "assets.claudeusercontent.com",
-      "broad": "Claude",
-      "suffix": "claudeusercontent.com"
     },
     {
       "narrow": "cdn",
@@ -3374,6 +2276,18 @@
       "domain": "assets.dictionary.com",
       "broad": "global",
       "suffix": "dictionary.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.dify.ai",
+      "broad": "ai",
+      "suffix": "dify.ai"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.digitalocean.com",
+      "broad": "global",
+      "suffix": "digitalocean.com"
     },
     {
       "narrow": "cdn",
@@ -3425,9 +2339,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets.heroku.com",
+      "broad": "global",
+      "suffix": "heroku.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.holopin.io",
       "broad": "global",
       "suffix": "holopin.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.ibm.com",
+      "broad": "global",
+      "suffix": "ibm.com"
     },
     {
       "narrow": "cdn",
@@ -3473,6 +2399,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets.msn.com",
+      "broad": "MicrosoftServices",
+      "suffix": "msn.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.newrepublic.com",
       "broad": "global",
       "suffix": "newrepublic.com"
@@ -3482,6 +2414,12 @@
       "domain": "assets.nypost.com",
       "broad": "global",
       "suffix": "nypost.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.play.xbox.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xbox.com"
     },
     {
       "narrow": "cdn",
@@ -3521,6 +2459,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets.shortbread.aws.dev",
+      "broad": "global",
+      "suffix": "aws.dev"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.singaporeair.com",
       "broad": "global",
       "suffix": "singaporeair.com"
@@ -3539,9 +2483,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets.tumblr.com",
+      "broad": "global",
+      "suffix": "tumblr.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.twitch.tv",
       "broad": "global",
       "suffix": "twitch.tv"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.ubuntu.com",
+      "broad": "global",
+      "suffix": "ubuntu.com"
     },
     {
       "narrow": "cdn",
@@ -3560,6 +2516,12 @@
       "domain": "assets.vrchat.com",
       "broad": "global",
       "suffix": "vrchat.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "assets.xboxservices.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxservices.com"
     },
     {
       "narrow": "cdn",
@@ -3590,6 +2552,12 @@
       "domain": "attach2.mobile01.com",
       "broad": "global",
       "suffix": "mobile01.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "attachments.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
     },
     {
       "narrow": "cdn",
@@ -3626,6 +2594,12 @@
       "domain": "avatars.plurk.com",
       "broad": "global",
       "suffix": "plurk.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "az700632.vo.msecnd.net",
+      "broad": "MicrosoftServices",
+      "suffix": "msecnd.net"
     },
     {
       "narrow": "cdn",
@@ -3677,6 +2651,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "bugly.qcloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "qcloud.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "bundles.npr.org",
       "broad": "global",
       "suffix": "npr.org"
@@ -3689,6 +2669,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "c.1password.com",
+      "broad": "global",
+      "suffix": "1password.com"
+    },
+    {
+      "narrow": "download",
       "domain": "c.1password.com",
       "broad": "global",
       "suffix": "1password.com"
@@ -3779,15 +2765,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "cafe.github.com",
-      "broad": "GitHub",
-      "suffix": "github.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "cartodb-basemaps-a.global.ssl.fastly.net",
       "broad": "global",
       "suffix": "fastly.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "catalogartifact.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
     },
     {
       "narrow": "cdn",
@@ -3893,6 +2879,18 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cdn-lfs-us-1.huggingface.co",
+      "broad": "global",
+      "suffix": "huggingface.co"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn-lfs.huggingface.co",
+      "broad": "global",
+      "suffix": "huggingface.co"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn-media-0.freecodecamp.org",
       "broad": "global",
       "suffix": "freecodecamp.org"
@@ -3956,6 +2954,12 @@
       "domain": "cdn-thumbs.imagevenue.com",
       "broad": "global",
       "suffix": "imagevenue.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn-uploads.huggingface.co",
+      "broad": "global",
+      "suffix": "huggingface.co"
     },
     {
       "narrow": "cdn",
@@ -4025,15 +3029,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "cdn.auth0.com",
-      "broad": "ChatGPT",
-      "suffix": "auth0.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "cdn.beacondb.net",
       "broad": "global",
       "suffix": "beacondb.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.bsky.app",
+      "broad": "global",
+      "suffix": "bsky.app"
     },
     {
       "narrow": "cdn",
@@ -4055,6 +3059,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cdn.chrome.marketplace.aws.dev",
+      "broad": "global",
+      "suffix": "aws.dev"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn.cnn.com",
       "broad": "global",
       "suffix": "cnn.com"
@@ -4064,6 +3074,12 @@
       "domain": "cdn.cuty.io",
       "broad": "global",
       "suffix": "cuty.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.designerapp.osi.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
     },
     {
       "narrow": "cdn",
@@ -4091,6 +3107,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cdn.forms.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn.freecodecamp.org",
       "broad": "global",
       "suffix": "freecodecamp.org"
@@ -4115,15 +3137,33 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cdn.greenhouse.io",
+      "broad": "global",
+      "suffix": "greenhouse.io"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn.hk01.com",
       "broad": "global",
       "suffix": "hk01.com"
     },
     {
       "narrow": "cdn",
+      "domain": "cdn.icann.org",
+      "broad": "global",
+      "suffix": "icann.org"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn.iconfinder.com",
       "broad": "global",
       "suffix": "iconfinder.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.ifixit.com",
+      "broad": "global",
+      "suffix": "ifixit.com"
     },
     {
       "narrow": "cdn",
@@ -4166,6 +3206,12 @@
       "domain": "cdn.mcauto-images-production.sendgrid.net",
       "broad": "global",
       "suffix": "sendgrid.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.medallia.com",
+      "broad": "global",
+      "suffix": "medallia.com"
     },
     {
       "narrow": "cdn",
@@ -4217,15 +3263,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "cdn.openai.com",
-      "broad": "ChatGPT",
-      "suffix": "openai.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "cdn.pkg.svc.ui.com",
       "broad": "global",
       "suffix": "ui.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.prod.ext.web.purview.azure.com",
+      "broad": "MicrosoftServices",
+      "suffix": "azure.com"
     },
     {
       "narrow": "cdn",
@@ -4244,6 +3290,12 @@
       "domain": "cdn.reimu.net",
       "broad": "global",
       "suffix": "reimu.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.replit.com",
+      "broad": "global",
+      "suffix": "replit.com"
     },
     {
       "narrow": "cdn",
@@ -4277,6 +3329,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cdn.skk.moe",
+      "broad": "global",
+      "suffix": "skk.moe"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn.split.io",
       "broad": "global",
       "suffix": "split.io"
@@ -4292,6 +3350,12 @@
       "domain": "cdn.substack.com",
       "broad": "global",
       "suffix": "substack.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.survey.medallia.com",
+      "broad": "global",
+      "suffix": "medallia.com"
     },
     {
       "narrow": "cdn",
@@ -4379,6 +3443,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cdn.yandex.net",
+      "broad": "global",
+      "suffix": "yandex.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cdn.you.com",
       "broad": "global",
       "suffix": "you.com"
@@ -4417,12 +3487,6 @@
       "narrow": "cdn",
       "domain": "cdn2.auth0.com",
       "broad": "global",
-      "suffix": "auth0.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "cdn2.auth0.com",
-      "broad": "ChatGPT",
       "suffix": "auth0.com"
     },
     {
@@ -4643,15 +3707,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "checkout.stripe.com",
-      "broad": "ChatGPT",
-      "suffix": "stripe.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "clara.iwara.tv",
       "broad": "global",
       "suffix": "iwara.tv"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "claritystatic.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
     },
     {
       "narrow": "cdn",
@@ -4667,20 +3731,8 @@
     },
     {
       "narrow": "cdn",
-      "domain": "clientsdk.launchdarkly.com",
-      "broad": "ChatGPT",
-      "suffix": "launchdarkly.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "clientstream.launchdarkly.com",
       "broad": "global",
-      "suffix": "launchdarkly.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "clientstream.launchdarkly.com",
-      "broad": "ChatGPT",
       "suffix": "launchdarkly.com"
     },
     {
@@ -4697,9 +3749,45 @@
     },
     {
       "narrow": "cdn",
+      "domain": "cloud.influxdata.com",
+      "broad": "global",
+      "suffix": "influxdata.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cloud1.influxdata.com",
+      "broad": "global",
+      "suffix": "influxdata.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cloud2.influxdata.com",
+      "broad": "global",
+      "suffix": "influxdata.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "cmp-cdn.p.aws.economist.com",
       "broad": "global",
       "suffix": "economist.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cms-assets.xboxservices.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxservices.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cms-cdn.linear.app",
+      "broad": "global",
+      "suffix": "linear.app"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cms.replit.com",
+      "broad": "global",
+      "suffix": "replit.com"
     },
     {
       "narrow": "cdn",
@@ -4727,9 +3815,9 @@
     },
     {
       "narrow": "cdn",
-      "domain": "connect-js.stripe.com",
-      "broad": "ChatGPT",
-      "suffix": "stripe.com"
+      "domain": "connectcache20.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
     },
     {
       "narrow": "cdn",
@@ -4793,7 +3881,19 @@
     },
     {
       "narrow": "cdn",
+      "domain": "content001.bet365.com",
+      "broad": "global",
+      "suffix": "bet365.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "contents-thumbnail2.fc2.com",
+      "broad": "global",
+      "suffix": "fc2.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "contents.fc2.com",
       "broad": "global",
       "suffix": "fc2.com"
     },
@@ -4811,9 +3911,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "crash-reports.browser.yandex.net",
+      "broad": "global",
+      "suffix": "yandex.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "creator-image.javhd.com",
       "broad": "global",
       "suffix": "javhd.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "csp-reporting.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
     },
     {
       "narrow": "cdn",
@@ -4847,6 +3959,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "design-system.economist.com",
+      "broad": "global",
+      "suffix": "economist.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "design.codeberg.org",
       "broad": "global",
       "suffix": "codeberg.org"
@@ -4871,6 +3989,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "dlassets-ssl.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "downloads.coindesk.com",
       "broad": "global",
       "suffix": "coindesk.com"
@@ -4883,9 +4007,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "dweb.eu.org",
+      "broad": "global",
+      "suffix": "eu.org"
+    },
+    {
+      "narrow": "cdn",
       "domain": "dynamic-assets.coinbase.com",
       "broad": "global",
       "suffix": "coinbase.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "e.crashlytics.com",
+      "broad": "global",
+      "suffix": "crashlytics.com"
     },
     {
       "narrow": "cdn",
@@ -4907,6 +4043,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "ecn.dev.virtualearth.net",
+      "broad": "MicrosoftServices",
+      "suffix": "virtualearth.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "ecommplugins-scripts.trustpilot.com",
       "broad": "global",
       "suffix": "trustpilot.com"
@@ -4925,9 +4067,45 @@
     },
     {
       "narrow": "cdn",
+      "domain": "edge-cloud-resource-static.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "edge-consumer-static.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "edge-mobile-static.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "edge.nodeseek.com",
       "broad": "global",
       "suffix": "nodeseek.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "edgeassetservice.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "edgestatic.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "edgestorewebcdn.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
     },
     {
       "narrow": "cdn",
@@ -5015,14 +4193,32 @@
     },
     {
       "narrow": "cdn",
-      "domain": "events.launchdarkly.com",
+      "domain": "eu-browse.startpage.com",
       "broad": "global",
-      "suffix": "launchdarkly.com"
+      "suffix": "startpage.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "eu-proxy.startpage.com",
+      "broad": "global",
+      "suffix": "startpage.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "events-delivery.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "events-live.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
     },
     {
       "narrow": "cdn",
       "domain": "events.launchdarkly.com",
-      "broad": "ChatGPT",
+      "broad": "global",
       "suffix": "launchdarkly.com"
     },
     {
@@ -5042,6 +4238,12 @@
       "domain": "external-content.duckduckgo.com",
       "broad": "global",
       "suffix": "duckduckgo.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "f.hubspotstarter.net",
+      "broad": "global",
+      "suffix": "hubspotstarter.net"
     },
     {
       "narrow": "cdn",
@@ -5075,6 +4277,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "files.gitbook.io",
+      "broad": "global",
+      "suffix": "gitbook.io"
+    },
+    {
+      "narrow": "cdn",
       "domain": "files.iwara.tv",
       "broad": "global",
       "suffix": "iwara.tv"
@@ -5105,15 +4313,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "files.stripe.com",
-      "broad": "ChatGPT",
-      "suffix": "stripe.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "files.svc.ui.com",
       "broad": "global",
       "suffix": "ui.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "files.wordpress.com",
+      "broad": "global",
+      "suffix": "wordpress.com"
     },
     {
       "narrow": "cdn",
@@ -5177,6 +4385,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "frontend-cdn.perplexity.ai",
+      "broad": "ai",
+      "suffix": "perplexity.ai"
+    },
+    {
+      "narrow": "cdn",
       "domain": "fs.mingpao.com",
       "broad": "global",
       "suffix": "mingpao.com"
@@ -5216,6 +4430,12 @@
       "domain": "get-it-on.codeberg.org",
       "broad": "global",
       "suffix": "codeberg.org"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "glass.adidas.com",
+      "broad": "global",
+      "suffix": "adidas.com"
     },
     {
       "narrow": "cdn",
@@ -5270,6 +4490,12 @@
       "domain": "hls-svod.itunes.apple.com",
       "broad": "AppleCDN",
       "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "hls-svod.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
     },
     {
       "narrow": "cdn",
@@ -5351,6 +4577,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "i.posthog.com",
+      "broad": "global",
+      "suffix": "posthog.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "i.rtings.com",
       "broad": "global",
       "suffix": "rtings.com"
@@ -5402,6 +4634,12 @@
       "domain": "iframe.nbcnews.com",
       "broad": "global",
       "suffix": "nbcnews.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "ik.imagekit.io",
+      "broad": "global",
+      "suffix": "imagekit.io"
     },
     {
       "narrow": "cdn",
@@ -5474,6 +4712,12 @@
       "domain": "imageio.forbes.com",
       "broad": "global",
       "suffix": "forbes.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "images-eds-ssl.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
     },
     {
       "narrow": "cdn",
@@ -5711,12 +4955,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "img.youtube.com",
-      "broad": "YouTube",
-      "suffix": "youtube.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "img1.ak.crunchyroll.com",
       "broad": "global",
       "suffix": "crunchyroll.com"
@@ -5807,9 +5045,33 @@
     },
     {
       "narrow": "cdn",
+      "domain": "in.appcenter.ms",
+      "broad": "MicrosoftServices",
+      "suffix": "appcenter.ms"
+    },
+    {
+      "narrow": "cdn",
       "domain": "info.cloudflare.com",
       "broad": "global",
       "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "ingest.de.sentry.io",
+      "broad": "global",
+      "suffix": "sentry.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "ingest.sentry.io",
+      "broad": "global",
+      "suffix": "sentry.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "ingest.us.sentry.io",
+      "broad": "global",
+      "suffix": "sentry.io"
     },
     {
       "narrow": "cdn",
@@ -5876,12 +5138,6 @@
       "domain": "js.short.io",
       "broad": "global",
       "suffix": "short.io"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "js.stripe.com",
-      "broad": "ChatGPT",
-      "suffix": "stripe.com"
     },
     {
       "narrow": "cdn",
@@ -6020,6 +5276,12 @@
       "domain": "marber-cdn.economist.com",
       "broad": "global",
       "suffix": "economist.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "marketing.aws.dev",
+      "broad": "global",
+      "suffix": "aws.dev"
     },
     {
       "narrow": "cdn",
@@ -6167,9 +5429,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "media.tumblr.com",
+      "broad": "global",
+      "suffix": "tumblr.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "media1.tenor.com",
       "broad": "global",
       "suffix": "tenor.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "metric.gstatic.com",
+      "broad": "global",
+      "suffix": "gstatic.com"
     },
     {
       "narrow": "cdn",
@@ -6191,9 +5465,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "mobilecenter.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "modulous.huffpost.com",
       "broad": "global",
       "suffix": "huffpost.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "monitor.azure.com",
+      "broad": "MicrosoftServices",
+      "suffix": "azure.com"
     },
     {
       "narrow": "cdn",
@@ -6233,6 +5519,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "myanalytics.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "n.approveit.today",
       "broad": "global",
       "suffix": "approveit.today"
@@ -6245,15 +5537,33 @@
     },
     {
       "narrow": "cdn",
+      "domain": "nel.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "nel.heroku.com",
       "broad": "global",
       "suffix": "heroku.com"
     },
     {
       "narrow": "cdn",
+      "domain": "nel.measure.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "net-fe-static-assets.network-controller.svc.ui.com",
       "broad": "global",
       "suffix": "ui.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "news-assets.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
     },
     {
       "narrow": "cdn",
@@ -6275,6 +5585,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "ni-assets.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "node.windy.com",
       "broad": "global",
       "suffix": "windy.com"
@@ -6290,6 +5606,12 @@
       "domain": "nodebox-runtime.codesandbox.io",
       "broad": "global",
       "suffix": "codesandbox.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "ntp.msn.com",
+      "broad": "MicrosoftServices",
+      "suffix": "msn.com"
     },
     {
       "narrow": "cdn",
@@ -6314,6 +5636,12 @@
       "domain": "ohttp-relay1.fastly-edge.com",
       "broad": "global",
       "suffix": "fastly-edge.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "pba.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
     },
     {
       "narrow": "cdn",
@@ -6344,6 +5672,12 @@
       "domain": "perf.hsforms.com",
       "broad": "global",
       "suffix": "hsforms.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "permaweb.eu.org",
+      "broad": "global",
+      "suffix": "eu.org"
     },
     {
       "narrow": "cdn",
@@ -6401,6 +5735,18 @@
     },
     {
       "narrow": "cdn",
+      "domain": "pkg.github.com",
+      "broad": "global",
+      "suffix": "github.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "pkgs.dev.azure.com",
+      "broad": "MicrosoftServices",
+      "suffix": "azure.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "platform.instagram.com",
       "broad": "global",
       "suffix": "instagram.com"
@@ -6428,6 +5774,12 @@
       "domain": "pmecdn.protonweb.com",
       "broad": "global",
       "suffix": "protonweb.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "pplx-next-static-public.perplexity.ai",
+      "broad": "ai",
+      "suffix": "perplexity.ai"
     },
     {
       "narrow": "cdn",
@@ -6461,6 +5813,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "privacy-gateway.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "privacy.axios.com",
       "broad": "global",
       "suffix": "axios.com"
@@ -6476,6 +5834,30 @@
       "domain": "profile-images.xing.com",
       "broad": "global",
       "suffix": "xing.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "proxy.startpage.com",
+      "broad": "global",
+      "suffix": "startpage.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "proxy1.startpage.com",
+      "broad": "global",
+      "suffix": "startpage.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "proxy2.startpage.com",
+      "broad": "global",
+      "suffix": "startpage.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "proxy3.startpage.com",
+      "broad": "global",
+      "suffix": "startpage.com"
     },
     {
       "narrow": "cdn",
@@ -6509,6 +5891,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "public.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "public.linear.app",
       "broad": "global",
       "suffix": "linear.app"
@@ -6518,6 +5906,12 @@
       "domain": "purehalo.logto.io",
       "broad": "global",
       "suffix": "logto.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "push.services.mozilla.com",
+      "broad": "global",
+      "suffix": "mozilla.com"
     },
     {
       "narrow": "cdn",
@@ -6539,14 +5933,20 @@
     },
     {
       "narrow": "cdn",
-      "domain": "raw.github.com",
-      "broad": "global",
-      "suffix": "github.com"
+      "domain": "r.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "r2cdn.perplexity.ai",
+      "broad": "ai",
+      "suffix": "perplexity.ai"
     },
     {
       "narrow": "cdn",
       "domain": "raw.github.com",
-      "broad": "GitHub",
+      "broad": "global",
       "suffix": "github.com"
     },
     {
@@ -6587,15 +5987,39 @@
     },
     {
       "narrow": "cdn",
+      "domain": "res-3.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "res-etl-ssl.mypikpak.com",
       "broad": "global",
       "suffix": "mypikpak.com"
     },
     {
       "narrow": "cdn",
+      "domain": "res-geo.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "res.garmin.com",
       "broad": "global",
       "suffix": "garmin.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "res.office365.com",
+      "broad": "global",
+      "suffix": "office365.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "res.office365.com",
+      "broad": "MicrosoftServices",
+      "suffix": "office365.com"
     },
     {
       "narrow": "cdn",
@@ -6636,7 +6060,7 @@
     {
       "narrow": "cdn",
       "domain": "s-cdn.anthropic.com",
-      "broad": "Claude",
+      "broad": "ai",
       "suffix": "anthropic.com"
     },
     {
@@ -6881,9 +6305,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "sequoia.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "sessions-bugsnag.docker.com",
       "broad": "global",
       "suffix": "docker.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "settings.crashlytics.com",
+      "broad": "global",
+      "suffix": "crashlytics.com"
     },
     {
       "narrow": "cdn",
@@ -6896,6 +6332,12 @@
       "domain": "share-assets.fe.garmin.com",
       "broad": "global",
       "suffix": "garmin.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "shell.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
     },
     {
       "narrow": "cdn",
@@ -6989,6 +6431,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "stack.imgur.com",
+      "broad": "global",
+      "suffix": "imgur.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "static-1.bitchute.com",
       "broad": "global",
       "suffix": "bitchute.com"
@@ -7055,6 +6503,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "static-assets.photoshop.adobe.com",
+      "broad": "global",
+      "suffix": "photoshop.adobe.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "static-beta.curseforge.com",
       "broad": "global",
       "suffix": "curseforge.com"
@@ -7118,6 +6572,12 @@
       "domain": "static-lccn.leetcode.com",
       "broad": "global",
       "suffix": "leetcode.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "static-prod-web.miniclip.com",
+      "broad": "global",
+      "suffix": "miniclip.com"
     },
     {
       "narrow": "cdn",
@@ -7217,12 +6677,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "static.claudeusercontent.com",
-      "broad": "Claude",
-      "suffix": "claudeusercontent.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "static.clips4sale.com",
       "broad": "global",
       "suffix": "clips4sale.com"
@@ -7265,6 +6719,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "static.dash.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "static.deepl.com",
       "broad": "global",
       "suffix": "deepl.com"
@@ -7295,6 +6755,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "static.ess.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "static.euronews.com",
       "broad": "global",
       "suffix": "euronews.com"
@@ -7313,6 +6779,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "static.flickr.com",
+      "broad": "global",
+      "suffix": "flickr.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "static.foxnews.com",
       "broad": "global",
       "suffix": "foxnews.com"
@@ -7328,6 +6800,12 @@
       "domain": "static.garmin.com",
       "broad": "global",
       "suffix": "garmin.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "static.gartner.com",
+      "broad": "global",
+      "suffix": "gartner.com"
     },
     {
       "narrow": "cdn",
@@ -7409,12 +6887,6 @@
     },
     {
       "narrow": "cdn",
-      "domain": "static.launchdarkly.com",
-      "broad": "ChatGPT",
-      "suffix": "launchdarkly.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "static.linear.app",
       "broad": "global",
       "suffix": "linear.app"
@@ -7436,6 +6908,12 @@
       "domain": "static.mediafire.com",
       "broad": "global",
       "suffix": "mediafire.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "static.mega.co.nz",
+      "broad": "download",
+      "suffix": "mega.co.nz"
     },
     {
       "narrow": "cdn",
@@ -7625,6 +7103,18 @@
     },
     {
       "narrow": "cdn",
+      "domain": "static2.sharepointonline.com",
+      "broad": "MicrosoftServices",
+      "suffix": "sharepointonline.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "statici.icloud.com",
+      "broad": "AppleServices",
+      "suffix": "icloud.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "statics.streamable.com",
       "broad": "global",
       "suffix": "streamable.com"
@@ -7650,14 +7140,8 @@
     {
       "narrow": "cdn",
       "domain": "status.claude.com",
-      "broad": "Claude",
+      "broad": "ai",
       "suffix": "claude.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "status.openai.com",
-      "broad": "ChatGPT",
-      "suffix": "openai.com"
     },
     {
       "narrow": "cdn",
@@ -7703,9 +7187,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "strapi.logto.io",
+      "broad": "global",
+      "suffix": "logto.io"
+    },
+    {
+      "narrow": "cdn",
       "domain": "streaming.split.io",
       "broad": "global",
       "suffix": "split.io"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "sts.online.visualstudio.com",
+      "broad": "MicrosoftServices",
+      "suffix": "visualstudio.com"
     },
     {
       "narrow": "cdn",
@@ -7718,6 +7214,12 @@
       "domain": "stubdownloader.services.mozilla.com",
       "broad": "global",
       "suffix": "mozilla.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "support.content.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
     },
     {
       "narrow": "cdn",
@@ -7817,6 +7319,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "th.bing.com",
+      "broad": "MicrosoftServices",
+      "suffix": "bing.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "thumb.wikimedia.org",
       "broad": "global",
       "suffix": "wikimedia.org"
@@ -7841,6 +7349,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "tile.openstreetmap.org",
+      "broad": "global",
+      "suffix": "openstreetmap.org"
+    },
+    {
+      "narrow": "cdn",
       "domain": "tile.osmand.net",
       "broad": "global",
       "suffix": "osmand.net"
@@ -7850,6 +7364,18 @@
       "domain": "tile2.intervals.icu",
       "broad": "global",
       "suffix": "intervals.icu"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "tiles-api.maps.komoot.net",
+      "broad": "global",
+      "suffix": "komoot.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "tiles.mapbox.com",
+      "broad": "global",
+      "suffix": "mapbox.com"
     },
     {
       "narrow": "cdn",
@@ -7865,15 +7391,33 @@
     },
     {
       "narrow": "cdn",
+      "domain": "tiles.virtualearth.net",
+      "broad": "MicrosoftServices",
+      "suffix": "virtualearth.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "tiles.windy.com",
       "broad": "global",
       "suffix": "windy.com"
     },
     {
       "narrow": "cdn",
+      "domain": "time.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "time.cloudflare.com",
       "broad": "global",
       "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "time.windows.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windows.com"
     },
     {
       "narrow": "cdn",
@@ -7901,15 +7445,21 @@
     },
     {
       "narrow": "cdn",
+      "domain": "trekcdnprod.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "tuf-repo.github.com",
       "broad": "global",
       "suffix": "github.com"
     },
     {
       "narrow": "cdn",
-      "domain": "tuf-repo.github.com",
-      "broad": "GitHub",
-      "suffix": "github.com"
+      "domain": "tunnels.api.visualstudio.com",
+      "broad": "MicrosoftServices",
+      "suffix": "visualstudio.com"
     },
     {
       "narrow": "cdn",
@@ -7922,6 +7472,18 @@
       "domain": "typeface.nyt.com",
       "broad": "global",
       "suffix": "nyt.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "typescript.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "typescript.visualstudio.com",
+      "broad": "MicrosoftServices",
+      "suffix": "visualstudio.com"
     },
     {
       "narrow": "cdn",
@@ -7961,15 +7523,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "upload.claudeusercontent.com",
-      "broad": "Claude",
-      "suffix": "claudeusercontent.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "upload.wikimedia.org",
       "broad": "global",
       "suffix": "wikimedia.org"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "uploads-ssl.webflow.com",
+      "broad": "global",
+      "suffix": "webflow.com"
     },
     {
       "narrow": "cdn",
@@ -8051,6 +7613,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "video.missav.com",
+      "broad": "global",
+      "suffix": "missav.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "video3.mingpao.com",
       "broad": "global",
       "suffix": "mingpao.com"
@@ -8069,9 +7637,27 @@
     },
     {
       "narrow": "cdn",
+      "domain": "vodvideo.cbsnews.com",
+      "broad": "global",
+      "suffix": "cbsnews.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "vpncdn.protonweb.com",
       "broad": "global",
       "suffix": "protonweb.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "vscode-sync-insiders.trafficmanager.net",
+      "broad": "MicrosoftServices",
+      "suffix": "trafficmanager.net"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "vscode-sync.trafficmanager.net",
+      "broad": "MicrosoftServices",
+      "suffix": "trafficmanager.net"
     },
     {
       "narrow": "cdn",
@@ -8142,6 +7728,12 @@
     {
       "narrow": "cdn",
       "domain": "web-static.archive.org",
+      "broad": "download",
+      "suffix": "archive.org"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "web-static.archive.org",
       "broad": "global",
       "suffix": "archive.org"
     },
@@ -8171,15 +7763,15 @@
     },
     {
       "narrow": "cdn",
-      "domain": "widget.intercom.io",
-      "broad": "ChatGPT",
-      "suffix": "intercom.io"
-    },
-    {
-      "narrow": "cdn",
       "domain": "widget.trustpilot.com",
       "broad": "global",
       "suffix": "trustpilot.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "widget.uservoice.com",
+      "broad": "MicrosoftServices",
+      "suffix": "uservoice.com"
     },
     {
       "narrow": "cdn",
@@ -8198,6 +7790,12 @@
       "domain": "widgets.flickr.com",
       "broad": "global",
       "suffix": "flickr.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "widgets.marketplace.aws.dev",
+      "broad": "global",
+      "suffix": "aws.dev"
     },
     {
       "narrow": "cdn",
@@ -8232,7 +7830,7 @@
     {
       "narrow": "cdn",
       "domain": "www-cdn.anthropic.com",
-      "broad": "Claude",
+      "broad": "ai",
       "suffix": "anthropic.com"
     },
     {
@@ -8249,15 +7847,15 @@
     },
     {
       "narrow": "cdn",
+      "domain": "xpaywalletcdn.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "cdn",
       "domain": "zephr-templates.cnbc.com",
       "broad": "global",
       "suffix": "cnbc.com"
-    },
-    {
-      "narrow": "direct",
-      "domain": "lcdn-locator.apple.com",
-      "broad": "AppleServices",
-      "suffix": "apple.com"
     },
     {
       "narrow": "direct",
@@ -8267,15 +7865,33 @@
     },
     {
       "narrow": "direct",
+      "domain": "bt.neu6.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "direct",
       "domain": "captive.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
     },
     {
       "narrow": "direct",
+      "domain": "hudbt.hust.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "direct",
       "domain": "injections.adguard.org",
       "broad": "global",
       "suffix": "adguard.org"
+    },
+    {
+      "narrow": "direct",
+      "domain": "lcdn-locator.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
     },
     {
       "narrow": "direct",
@@ -8296,10 +7912,10 @@
       "suffix": "skk.moe"
     },
     {
-      "narrow": "ChinaDomain",
-      "domain": "dl.delivery.mp.microsoft.com",
-      "broad": "download",
-      "suffix": "delivery.mp.microsoft.com"
+      "narrow": "direct",
+      "domain": "securelogin.com.cn",
+      "broad": "ChinaDomain",
+      "suffix": "com.cn"
     },
     {
       "narrow": "ChinaDomain",
@@ -8308,10 +7924,190 @@
       "suffix": "download.nvidia.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "dl.delivery.mp.microsoft.com",
+      "broad": "download",
+      "suffix": "delivery.mp.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "dl.delivery.mp.microsoft.com",
+      "broad": "download",
+      "suffix": "delivery.mp.microsoft.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ali-safety-video.acfun.cn",
+      "broad": "ChinaDomain",
+      "suffix": "acfun.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "c.weixin.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixin.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "cloud.tencent.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencent.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "fp.ps.netease.com",
+      "broad": "ChinaDomain",
+      "suffix": "netease.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "longcloud.weixin.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixin.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mediastatic.tencent-cloud.com",
+      "broad": "ChinaDomain",
+      "suffix": "tencent-cloud.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "music.126.net",
+      "broad": "ChinaDomain",
+      "suffix": "126.net"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp1.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp2.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp3.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp4.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp5.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp6.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ntp7.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "registry.npmmirror.com",
+      "broad": "ChinaDomain",
+      "suffix": "npmmirror.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "res.netease.com",
+      "broad": "ChinaDomain",
+      "suffix": "netease.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "shortcloud.weixin.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixin.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "szilinklong.weixin.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixin.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "szilinkshort.weixin.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixin.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "tx-safety-video.acfun.cn",
+      "broad": "ChinaDomain",
+      "suffix": "acfun.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "video.qq.com",
+      "broad": "ChinaDomain",
+      "suffix": "qq.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "www.weixin.com",
+      "broad": "ChinaDomain",
+      "suffix": "weixin.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "addins.deepl.com",
+      "broad": "global",
+      "suffix": "deepl.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "api-updates.orbstack.dev",
+      "broad": "global",
+      "suffix": "orbstack.dev"
+    },
+    {
+      "narrow": "download",
+      "domain": "archive-4.kali.org",
+      "broad": "global",
+      "suffix": "kali.org"
+    },
+    {
       "narrow": "download",
       "domain": "archive.debian.org",
       "broad": "global",
       "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "archive.kali.org",
+      "broad": "global",
+      "suffix": "kali.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "archive.raspberrypi.com",
+      "broad": "global",
+      "suffix": "raspberrypi.com"
     },
     {
       "narrow": "download",
@@ -8327,9 +8123,39 @@
     },
     {
       "narrow": "download",
+      "domain": "assets1.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "assets2.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "aus5.mozilla.org",
+      "broad": "global",
+      "suffix": "mozilla.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "autoupdate.termius.com",
+      "broad": "global",
+      "suffix": "termius.com"
+    },
+    {
+      "narrow": "download",
       "domain": "autoupdatesvc.delivery.autodesk.com",
       "broad": "global",
       "suffix": "autodesk.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "az764295.vo.msecnd.net",
+      "broad": "MicrosoftServices",
+      "suffix": "msecnd.net"
     },
     {
       "narrow": "download",
@@ -8339,9 +8165,69 @@
     },
     {
       "narrow": "download",
+      "domain": "blob.core.windows.net",
+      "broad": "MicrosoftServices",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "blzddist1-a.akamaihd.net",
+      "broad": "global",
+      "suffix": "akamaihd.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "blzddist2-a.akamaihd.net",
+      "broad": "global",
+      "suffix": "akamaihd.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "blzddist3-a.akamaihd.net",
+      "broad": "global",
+      "suffix": "akamaihd.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "blzddistkr1-a.akamaihd.net",
+      "broad": "global",
+      "suffix": "akamaihd.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "bn.d.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "download",
       "domain": "cdimage.debian.org",
       "broad": "global",
       "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdimage.kali.org",
+      "broad": "global",
+      "suffix": "kali.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdimage.ubuntu.com",
+      "broad": "global",
+      "suffix": "ubuntu.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdn-images.orbstack.dev",
+      "broad": "global",
+      "suffix": "orbstack.dev"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdn-updates.orbstack.dev",
+      "broad": "global",
+      "suffix": "orbstack.dev"
     },
     {
       "narrow": "download",
@@ -8357,9 +8243,63 @@
     },
     {
       "narrow": "download",
+      "domain": "cdn.kagi.com",
+      "broad": "global",
+      "suffix": "kagi.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdn.kde.org",
+      "broad": "global",
+      "suffix": "kde.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdn.powershellgallery.com",
+      "broad": "MicrosoftServices",
+      "suffix": "powershellgallery.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "cdnorg.d.miui.com",
+      "broad": "ChinaDomain",
+      "suffix": "miui.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "chnroutes2.cdn.skk.moe",
+      "broad": "cdn",
+      "suffix": "cdn.skk.moe"
+    },
+    {
+      "narrow": "download",
+      "domain": "chnroutes2.cdn.skk.moe",
+      "broad": "global",
+      "suffix": "skk.moe"
+    },
+    {
+      "narrow": "download",
       "domain": "cloudflare.docker.com",
       "broad": "global",
       "suffix": "docker.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "cloudflare.f-droid.org",
+      "broad": "global",
+      "suffix": "f-droid.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "codeload.github.com",
+      "broad": "global",
+      "suffix": "github.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "componentupdater.brave.com",
+      "broad": "global",
+      "suffix": "brave.com"
     },
     {
       "narrow": "download",
@@ -8435,9 +8375,45 @@
     },
     {
       "narrow": "download",
+      "domain": "ctan.gutenberg.eu.org",
+      "broad": "global",
+      "suffix": "eu.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ctldl.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "ctldl.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "data.gameflare.com",
+      "broad": "global",
+      "suffix": "gameflare.com"
+    },
+    {
+      "narrow": "download",
       "domain": "deb.debian.org",
       "broad": "global",
       "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "deb.torproject.org",
+      "broad": "cdn",
+      "suffix": "torproject.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "debian-archive.trafficmanager.net",
+      "broad": "MicrosoftServices",
+      "suffix": "trafficmanager.net"
     },
     {
       "narrow": "download",
@@ -8447,9 +8423,57 @@
     },
     {
       "narrow": "download",
+      "domain": "desktop.figma.com",
+      "broad": "global",
+      "suffix": "figma.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "dist.blizzard.com",
+      "broad": "ChinaDomain",
+      "suffix": "blizzard.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "dist.blizzard.com",
+      "broad": "global",
+      "suffix": "blizzard.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl-portal.iina.io",
+      "broad": "global",
+      "suffix": "iina.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl.circleci.com",
+      "broad": "global",
+      "suffix": "circleci.com"
+    },
+    {
+      "narrow": "download",
       "domain": "dl.dlsite.com",
       "broad": "global",
       "suffix": "dlsite.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl.flathub.org",
+      "broad": "global",
+      "suffix": "flathub.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl.iina.io",
+      "broad": "global",
+      "suffix": "iina.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl.nssurge.com",
+      "broad": "global",
+      "suffix": "nssurge.com"
     },
     {
       "narrow": "download",
@@ -8459,9 +8483,57 @@
     },
     {
       "narrow": "download",
+      "domain": "dl.ui.com",
+      "broad": "global",
+      "suffix": "ui.com"
+    },
+    {
+      "narrow": "download",
       "domain": "dl.wireshark.org",
       "broad": "global",
       "suffix": "wireshark.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl2.osmand.net",
+      "broad": "global",
+      "suffix": "osmand.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl3.osmand.net",
+      "broad": "global",
+      "suffix": "osmand.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl4.osmand.net",
+      "broad": "global",
+      "suffix": "osmand.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl8.osmand.net",
+      "broad": "global",
+      "suffix": "osmand.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "dl9.osmand.net",
+      "broad": "global",
+      "suffix": "osmand.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "dlgarenanow-a.akamaihd.net",
+      "broad": "global",
+      "suffix": "akamaihd.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "download-installer.cdn.mozilla.net",
+      "broad": "cdn",
+      "suffix": "cdn.mozilla.net"
     },
     {
       "narrow": "download",
@@ -8471,15 +8543,183 @@
     },
     {
       "narrow": "download",
+      "domain": "download.cnet.com",
+      "broad": "global",
+      "suffix": "cnet.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.cpuid.com",
+      "broad": "global",
+      "suffix": "cpuid.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.dlsite.com",
+      "broad": "global",
+      "suffix": "dlsite.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.docker.com",
+      "broad": "global",
+      "suffix": "docker.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.fydeos.io",
+      "broad": "global",
+      "suffix": "fydeos.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.garmin.com",
+      "broad": "global",
+      "suffix": "garmin.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.iboysoft.com",
+      "broad": "global",
+      "suffix": "iboysoft.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.kde.org",
+      "broad": "global",
+      "suffix": "kde.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.mikrotik.com",
+      "broad": "global",
+      "suffix": "mikrotik.com"
+    },
+    {
+      "narrow": "download",
       "domain": "download.minecraft.net",
       "broad": "global",
       "suffix": "minecraft.net"
     },
     {
       "narrow": "download",
+      "domain": "download.mozilla.org",
+      "broad": "global",
+      "suffix": "mozilla.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.nodecdn.net",
+      "broad": "cdn",
+      "suffix": "nodecdn.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.osmand.net",
+      "broad": "global",
+      "suffix": "osmand.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.sketch.com",
+      "broad": "global",
+      "suffix": "sketch.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.typora.io",
+      "broad": "global",
+      "suffix": "typora.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "download.xbox.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xbox.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloadr2.apkmirror.com",
+      "broad": "global",
+      "suffix": "apkmirror.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.1password.com",
+      "broad": "global",
+      "suffix": "1password.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.broadcom.com",
+      "broad": "global",
+      "suffix": "broadcom.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.claude.ai",
+      "broad": "ai",
+      "suffix": "claude.ai"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.openwrt.org",
+      "broad": "global",
+      "suffix": "openwrt.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.raspberrypi.com",
+      "broad": "global",
+      "suffix": "raspberrypi.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.slack-edge.com",
+      "broad": "cdn",
+      "suffix": "slack-edge.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.sourceforge.net",
+      "broad": "global",
+      "suffix": "sourceforge.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads.wordpress.org",
+      "broad": "global",
+      "suffix": "wordpress.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "downloads2.broadcom.com",
+      "broad": "global",
+      "suffix": "broadcom.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "edgedl.me.gvt1.com",
+      "broad": "global",
+      "suffix": "gvt1.com"
+    },
+    {
+      "narrow": "download",
       "domain": "egdownload.fastly-edge.com",
       "broad": "global",
       "suffix": "fastly-edge.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "enterprise.proxmox.com",
+      "broad": "global",
+      "suffix": "proxmox.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "extensionupdater.brave.com",
+      "broad": "global",
+      "suffix": "brave.com"
     },
     {
       "narrow": "download",
@@ -8495,7 +8735,109 @@
     },
     {
       "narrow": "download",
+      "domain": "file.core.windows.net",
+      "broad": "MicrosoftServices",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "files2.freedownloadmanager.org",
+      "broad": "global",
+      "suffix": "freedownloadmanager.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "filters.cdn.skk.moe",
+      "broad": "cdn",
+      "suffix": "cdn.skk.moe"
+    },
+    {
+      "narrow": "download",
+      "domain": "filters.cdn.skk.moe",
+      "broad": "global",
+      "suffix": "skk.moe"
+    },
+    {
+      "narrow": "download",
+      "domain": "formulae.brew.sh",
+      "broad": "cdn",
+      "suffix": "brew.sh"
+    },
+    {
+      "narrow": "download",
       "domain": "ftp-master.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.at.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.au.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.be.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.bg.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.br.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.ca.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.ch.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.cl.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.cn.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.cz.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.daum.net",
+      "broad": "global",
+      "suffix": "daum.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.de.debian.org",
       "broad": "global",
       "suffix": "debian.org"
     },
@@ -8507,9 +8849,297 @@
     },
     {
       "narrow": "download",
+      "domain": "ftp.dk.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.es.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.fi.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.fr.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.hk.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.hr.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.is.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.it.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.jp.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.lt.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.nc.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.nl.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.nz.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.pl.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.pt.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.ru.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.se.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.si.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.sk.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.tw.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.uk.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftp.us.debian.org",
+      "broad": "global",
+      "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
       "domain": "ftp2.de.debian.org",
       "broad": "global",
       "suffix": "debian.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "ftpdownloads.broadcom.com",
+      "broad": "global",
+      "suffix": "broadcom.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "go-updater.brave.com",
+      "broad": "global",
+      "suffix": "brave.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "go.opentelemetry.io",
+      "broad": "cdn",
+      "suffix": "opentelemetry.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "google.golang.org",
+      "broad": "global",
+      "suffix": "golang.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "http.kali.org",
+      "broad": "global",
+      "suffix": "kali.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "i18n.prismlauncher.org",
+      "broad": "global",
+      "suffix": "prismlauncher.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "index.golang.org",
+      "broad": "global",
+      "suffix": "golang.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "invent.kde.org",
+      "broad": "global",
+      "suffix": "kde.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "launcher.mojang.com",
+      "broad": "global",
+      "suffix": "mojang.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "level3.blizzard.com",
+      "broad": "ChinaDomain",
+      "suffix": "blizzard.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "level3.blizzard.com",
+      "broad": "global",
+      "suffix": "blizzard.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "libraries.minecraft.net",
+      "broad": "global",
+      "suffix": "minecraft.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "mediafilez.forgecdn.net",
+      "broad": "cdn",
+      "suffix": "forgecdn.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "meta.prismlauncher.org",
+      "broad": "global",
+      "suffix": "prismlauncher.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "mirror.kakao.com",
+      "broad": "global",
+      "suffix": "kakao.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "mirror.one.com",
+      "broad": "global",
+      "suffix": "one.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "mirror.tejas101k.workers.dev",
+      "broad": "cdn",
+      "suffix": "workers.dev"
+    },
+    {
+      "narrow": "download",
+      "domain": "mirror.tejas101k.workers.dev",
+      "broad": "global",
+      "suffix": "workers.dev"
+    },
+    {
+      "narrow": "download",
+      "domain": "mirrors.aliyun.com",
+      "broad": "ChinaDomain",
+      "suffix": "aliyun.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "npm.jsr.io",
+      "broad": "global",
+      "suffix": "jsr.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "objects.githubusercontent.com",
+      "broad": "cdn",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "objects.githubusercontent.com",
+      "broad": "global",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "omtapp.garmin.com",
+      "broad": "global",
+      "suffix": "garmin.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "omtmapupdate.garmin.com",
+      "broad": "global",
+      "suffix": "garmin.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "openvsx.eclipsecontent.org",
+      "broad": "cdn",
+      "suffix": "eclipsecontent.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "origin-a.akamaihd.net",
+      "broad": "global",
+      "suffix": "akamaihd.net"
     },
     {
       "narrow": "download",
@@ -8609,9 +9239,171 @@
     },
     {
       "narrow": "download",
+      "domain": "packages.codeberg.org",
+      "broad": "global",
+      "suffix": "codeberg.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "packagespc.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "persistent.oaistatic.com",
+      "broad": "ai",
+      "suffix": "oaistatic.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "persistent.oaistatic.com",
+      "broad": "cdn",
+      "suffix": "oaistatic.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "pf-cdn-content-prod.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "piston-data.mojang.com",
+      "broad": "global",
+      "suffix": "mojang.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "piston-meta.mojang.com",
+      "broad": "global",
+      "suffix": "mojang.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "pkg-containers.githubusercontent.com",
+      "broad": "cdn",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "pkg-containers.githubusercontent.com",
+      "broad": "global",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "pkg.cloudflare.com",
+      "broad": "global",
+      "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "planet.openstreetmap.org",
+      "broad": "global",
+      "suffix": "openstreetmap.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "playwright-akamai.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "playwright.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "download",
       "domain": "ports.ubuntu.com",
       "broad": "global",
       "suffix": "ubuntu.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "product-downloads.atlassian.com",
+      "broad": "global",
+      "suffix": "atlassian.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "proxy.golang.org",
+      "broad": "global",
+      "suffix": "golang.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "redstone-launcher.mojang.com",
+      "broad": "global",
+      "suffix": "mojang.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "registry-1.docker.io",
+      "broad": "cdn",
+      "suffix": "docker.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "registry.gitlab.com",
+      "broad": "global",
+      "suffix": "gitlab.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "registry.npmjs.com",
+      "broad": "global",
+      "suffix": "npmjs.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "registry.npmjs.org",
+      "broad": "global",
+      "suffix": "npmjs.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "release-assets.githubusercontent.com",
+      "broad": "cdn",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "release-assets.githubusercontent.com",
+      "broad": "global",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "releases.arc.net",
+      "broad": "global",
+      "suffix": "arc.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "releases.claude.com",
+      "broad": "ai",
+      "suffix": "claude.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "replicate.npmjs.com",
+      "broad": "global",
+      "suffix": "npmjs.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "repo.nextdns.io",
+      "broad": "global",
+      "suffix": "nextdns.io"
+    },
+    {
+      "narrow": "download",
+      "domain": "ruleset.skk.moe",
+      "broad": "global",
+      "suffix": "skk.moe"
     },
     {
       "narrow": "download",
@@ -10385,888 +11177,6 @@
     },
     {
       "narrow": "download",
-      "domain": "addins.deepl.com",
-      "broad": "global",
-      "suffix": "deepl.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "api-updates.orbstack.dev",
-      "broad": "global",
-      "suffix": "orbstack.dev"
-    },
-    {
-      "narrow": "download",
-      "domain": "archive-4.kali.org",
-      "broad": "global",
-      "suffix": "kali.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "archive.kali.org",
-      "broad": "global",
-      "suffix": "kali.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "archive.raspberrypi.com",
-      "broad": "global",
-      "suffix": "raspberrypi.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "aus5.mozilla.org",
-      "broad": "global",
-      "suffix": "mozilla.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "autoupdate.termius.com",
-      "broad": "global",
-      "suffix": "termius.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "blzddist1-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "blzddist2-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "blzddist3-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "blzddistkr1-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "bn.d.miui.com",
-      "broad": "ChinaDomain",
-      "suffix": "miui.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "c.1password.com",
-      "broad": "global",
-      "suffix": "1password.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdimage.kali.org",
-      "broad": "global",
-      "suffix": "kali.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdimage.ubuntu.com",
-      "broad": "global",
-      "suffix": "ubuntu.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdn-images.orbstack.dev",
-      "broad": "global",
-      "suffix": "orbstack.dev"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdn-updates.orbstack.dev",
-      "broad": "global",
-      "suffix": "orbstack.dev"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdn.kagi.com",
-      "broad": "global",
-      "suffix": "kagi.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdn.kde.org",
-      "broad": "global",
-      "suffix": "kde.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "cdnorg.d.miui.com",
-      "broad": "ChinaDomain",
-      "suffix": "miui.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "chnroutes2.cdn.skk.moe",
-      "broad": "global",
-      "suffix": "skk.moe"
-    },
-    {
-      "narrow": "download",
-      "domain": "cloudflare.f-droid.org",
-      "broad": "global",
-      "suffix": "f-droid.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "codeload.github.com",
-      "broad": "global",
-      "suffix": "github.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "codeload.github.com",
-      "broad": "GitHub",
-      "suffix": "github.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "componentupdater.brave.com",
-      "broad": "global",
-      "suffix": "brave.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "ctan.gutenberg.eu.org",
-      "broad": "global",
-      "suffix": "eu.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "data.gameflare.com",
-      "broad": "global",
-      "suffix": "gameflare.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "desktop.figma.com",
-      "broad": "global",
-      "suffix": "figma.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "dist.blizzard.com",
-      "broad": "ChinaDomain",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "dist.blizzard.com",
-      "broad": "global",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl-portal.iina.io",
-      "broad": "global",
-      "suffix": "iina.io"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl.circleci.com",
-      "broad": "global",
-      "suffix": "circleci.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl.flathub.org",
-      "broad": "global",
-      "suffix": "flathub.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl.iina.io",
-      "broad": "global",
-      "suffix": "iina.io"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl.nssurge.com",
-      "broad": "global",
-      "suffix": "nssurge.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl.ui.com",
-      "broad": "global",
-      "suffix": "ui.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl2.osmand.net",
-      "broad": "global",
-      "suffix": "osmand.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl3.osmand.net",
-      "broad": "global",
-      "suffix": "osmand.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl4.osmand.net",
-      "broad": "global",
-      "suffix": "osmand.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl8.osmand.net",
-      "broad": "global",
-      "suffix": "osmand.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "dl9.osmand.net",
-      "broad": "global",
-      "suffix": "osmand.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "dlgarenanow-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.cnet.com",
-      "broad": "global",
-      "suffix": "cnet.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.cpuid.com",
-      "broad": "global",
-      "suffix": "cpuid.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.dlsite.com",
-      "broad": "global",
-      "suffix": "dlsite.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.docker.com",
-      "broad": "global",
-      "suffix": "docker.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.fydeos.io",
-      "broad": "global",
-      "suffix": "fydeos.io"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.garmin.com",
-      "broad": "global",
-      "suffix": "garmin.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.iboysoft.com",
-      "broad": "global",
-      "suffix": "iboysoft.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.kde.org",
-      "broad": "global",
-      "suffix": "kde.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.mikrotik.com",
-      "broad": "global",
-      "suffix": "mikrotik.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.mozilla.org",
-      "broad": "global",
-      "suffix": "mozilla.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.osmand.net",
-      "broad": "global",
-      "suffix": "osmand.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.sketch.com",
-      "broad": "global",
-      "suffix": "sketch.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "download.typora.io",
-      "broad": "global",
-      "suffix": "typora.io"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloadr2.apkmirror.com",
-      "broad": "global",
-      "suffix": "apkmirror.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.1password.com",
-      "broad": "global",
-      "suffix": "1password.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.broadcom.com",
-      "broad": "global",
-      "suffix": "broadcom.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.claude.ai",
-      "broad": "Claude",
-      "suffix": "claude.ai"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.openwrt.org",
-      "broad": "global",
-      "suffix": "openwrt.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.raspberrypi.com",
-      "broad": "global",
-      "suffix": "raspberrypi.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.sourceforge.net",
-      "broad": "global",
-      "suffix": "sourceforge.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads.wordpress.org",
-      "broad": "global",
-      "suffix": "wordpress.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "downloads2.broadcom.com",
-      "broad": "global",
-      "suffix": "broadcom.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "edgedl.me.gvt1.com",
-      "broad": "global",
-      "suffix": "gvt1.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "enterprise.proxmox.com",
-      "broad": "global",
-      "suffix": "proxmox.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "extensionupdater.brave.com",
-      "broad": "global",
-      "suffix": "brave.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "files2.freedownloadmanager.org",
-      "broad": "global",
-      "suffix": "freedownloadmanager.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "filters.cdn.skk.moe",
-      "broad": "global",
-      "suffix": "skk.moe"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.at.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.au.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.be.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.bg.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.br.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.ca.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.ch.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.cl.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.cn.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.cz.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.daum.net",
-      "broad": "global",
-      "suffix": "daum.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.de.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.dk.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.es.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.fi.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.fr.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.hk.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.hr.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.is.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.it.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.jp.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.lt.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.nc.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.nl.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.nz.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.pl.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.pt.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.ru.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.se.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.si.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.sk.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.tw.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.uk.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftp.us.debian.org",
-      "broad": "global",
-      "suffix": "debian.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "ftpdownloads.broadcom.com",
-      "broad": "global",
-      "suffix": "broadcom.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "go-updater.brave.com",
-      "broad": "global",
-      "suffix": "brave.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "google.golang.org",
-      "broad": "global",
-      "suffix": "golang.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "http.kali.org",
-      "broad": "global",
-      "suffix": "kali.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "i18n.prismlauncher.org",
-      "broad": "global",
-      "suffix": "prismlauncher.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "index.golang.org",
-      "broad": "global",
-      "suffix": "golang.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "invent.kde.org",
-      "broad": "global",
-      "suffix": "kde.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "launcher.mojang.com",
-      "broad": "global",
-      "suffix": "mojang.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "level3.blizzard.com",
-      "broad": "ChinaDomain",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "level3.blizzard.com",
-      "broad": "global",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "libraries.minecraft.net",
-      "broad": "global",
-      "suffix": "minecraft.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "meta.prismlauncher.org",
-      "broad": "global",
-      "suffix": "prismlauncher.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "mirror.kakao.com",
-      "broad": "global",
-      "suffix": "kakao.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "mirror.one.com",
-      "broad": "global",
-      "suffix": "one.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "mirror.tejas101k.workers.dev",
-      "broad": "global",
-      "suffix": "workers.dev"
-    },
-    {
-      "narrow": "download",
-      "domain": "mirrors.aliyun.com",
-      "broad": "ChinaDomain",
-      "suffix": "aliyun.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "npm.jsr.io",
-      "broad": "global",
-      "suffix": "jsr.io"
-    },
-    {
-      "narrow": "download",
-      "domain": "objects.githubusercontent.com",
-      "broad": "global",
-      "suffix": "githubusercontent.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "objects.githubusercontent.com",
-      "broad": "GitHub",
-      "suffix": "githubusercontent.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "omtapp.garmin.com",
-      "broad": "global",
-      "suffix": "garmin.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "omtmapupdate.garmin.com",
-      "broad": "global",
-      "suffix": "garmin.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "origin-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "packages.codeberg.org",
-      "broad": "global",
-      "suffix": "codeberg.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "persistent.oaistatic.com",
-      "broad": "ChatGPT",
-      "suffix": "oaistatic.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "piston-data.mojang.com",
-      "broad": "global",
-      "suffix": "mojang.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "piston-meta.mojang.com",
-      "broad": "global",
-      "suffix": "mojang.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "pkg-containers.githubusercontent.com",
-      "broad": "global",
-      "suffix": "githubusercontent.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "pkg-containers.githubusercontent.com",
-      "broad": "GitHub",
-      "suffix": "githubusercontent.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "pkg.cloudflare.com",
-      "broad": "global",
-      "suffix": "cloudflare.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "planet.openstreetmap.org",
-      "broad": "global",
-      "suffix": "openstreetmap.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "product-downloads.atlassian.com",
-      "broad": "global",
-      "suffix": "atlassian.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "proxy.golang.org",
-      "broad": "global",
-      "suffix": "golang.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "redstone-launcher.mojang.com",
-      "broad": "global",
-      "suffix": "mojang.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "registry.gitlab.com",
-      "broad": "gitlab",
-      "suffix": "gitlab.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "registry.gitlab.com",
-      "broad": "global",
-      "suffix": "gitlab.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "registry.npmjs.com",
-      "broad": "global",
-      "suffix": "npmjs.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "registry.npmjs.org",
-      "broad": "global",
-      "suffix": "npmjs.org"
-    },
-    {
-      "narrow": "download",
-      "domain": "release-assets.githubusercontent.com",
-      "broad": "global",
-      "suffix": "githubusercontent.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "release-assets.githubusercontent.com",
-      "broad": "GitHub",
-      "suffix": "githubusercontent.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "releases.arc.net",
-      "broad": "global",
-      "suffix": "arc.net"
-    },
-    {
-      "narrow": "download",
-      "domain": "releases.claude.com",
-      "broad": "Claude",
-      "suffix": "claude.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "replicate.npmjs.com",
-      "broad": "global",
-      "suffix": "npmjs.com"
-    },
-    {
-      "narrow": "download",
-      "domain": "repo.nextdns.io",
-      "broad": "global",
-      "suffix": "nextdns.io"
-    },
-    {
-      "narrow": "download",
-      "domain": "ruleset.skk.moe",
-      "broad": "global",
-      "suffix": "skk.moe"
-    },
-    {
-      "narrow": "download",
       "domain": "security.debian.org",
       "broad": "global",
       "suffix": "debian.org"
@@ -11292,6 +11202,12 @@
     {
       "narrow": "download",
       "domain": "speedtest-net-servers.cdn.skk.moe",
+      "broad": "cdn",
+      "suffix": "cdn.skk.moe"
+    },
+    {
+      "narrow": "download",
+      "domain": "speedtest-net-servers.cdn.skk.moe",
       "broad": "global",
       "suffix": "skk.moe"
     },
@@ -11300,6 +11216,18 @@
       "domain": "static.adguard.com",
       "broad": "global",
       "suffix": "adguard.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "static.adtidy.org",
+      "broad": "cdn",
+      "suffix": "adtidy.org"
+    },
+    {
+      "narrow": "download",
+      "domain": "static.torproject.org",
+      "broad": "cdn",
+      "suffix": "torproject.org"
     },
     {
       "narrow": "download",
@@ -11318,6 +11246,12 @@
       "domain": "textures.minecraft.net",
       "broad": "global",
       "suffix": "minecraft.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "update.code.visualstudio.com",
+      "broad": "MicrosoftServices",
+      "suffix": "visualstudio.com"
     },
     {
       "narrow": "download",
@@ -11356,82 +11290,16 @@
       "suffix": "garmin.com"
     },
     {
-      "narrow": "game-download",
-      "domain": "cdn.blizzard.com",
-      "broad": "ChinaDomain",
-      "suffix": "blizzard.com"
+      "narrow": "download",
+      "domain": "xvcf1.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
     },
     {
-      "narrow": "game-download",
-      "domain": "cdn.blizzard.com",
-      "broad": "global",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "egdownload.fastly-edge.com",
-      "broad": "global",
-      "suffix": "fastly-edge.com"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "blzddist1-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "blzddist2-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "blzddist3-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "blzddistkr1-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "dist.blizzard.com",
-      "broad": "ChinaDomain",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "dist.blizzard.com",
-      "broad": "global",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "dlgarenanow-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "level3.blizzard.com",
-      "broad": "ChinaDomain",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "level3.blizzard.com",
-      "broad": "global",
-      "suffix": "blizzard.com"
-    },
-    {
-      "narrow": "game-download",
-      "domain": "origin-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
+      "narrow": "download",
+      "domain": "xvcf2.xboxlive.com",
+      "broad": "MicrosoftServices",
+      "suffix": "xboxlive.com"
     },
     {
       "narrow": "global",
@@ -11486,18 +11354,6 @@
       "domain": "collaborate.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "ctldl.windowsupdate.com",
-      "broad": "MicrosoftServices",
-      "suffix": "windowsupdate.com"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "dl.delivery.mp.microsoft.com",
-      "broad": "download",
-      "suffix": "delivery.mp.microsoft.com"
     },
     {
       "narrow": "MicrosoftCDN",
@@ -11621,6 +11477,36 @@
     },
     {
       "narrow": "MicrosoftCDN",
+      "domain": "res-1.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res-2.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res-h3.public.cdn.office.net",
+      "broad": "cdn",
+      "suffix": "public.cdn.office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res-h3.public.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "res.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
       "domain": "rsm.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
@@ -11630,6 +11516,12 @@
       "domain": "software.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "statics.teams.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
     },
     {
       "narrow": "MicrosoftCDN",
@@ -11666,398 +11558,8 @@
       "domain": "windbg.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "res-1.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "res-2.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "res-h3.public.cdn.office.net",
-      "broad": "cdn",
-      "suffix": "public.cdn.office.net"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "res-h3.public.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "res.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
-    },
-    {
-      "narrow": "MicrosoftCDN",
-      "domain": "statics.teams.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speed.cloudflare.com",
-      "broad": "global",
-      "suffix": "cloudflare.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speed.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "cesu-hz.zjtelecom.com.cn",
-      "broad": "ChinaDomain",
-      "suffix": "com.cn"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "cesu-nb.zjtelecom.com.cn",
-      "broad": "ChinaDomain",
-      "suffix": "com.cn"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "ch1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "csfw.fj.chinamobile.com",
-      "broad": "ChinaDomain",
-      "suffix": "chinamobile.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "fla.brisanet.eu.org",
-      "broad": "global",
-      "suffix": "eu.org"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "hc1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "kh1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "ntp1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "open.cachefly.net",
-      "broad": "global",
-      "suffix": "cachefly.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest-net.xjtlu.edu.cn",
-      "broad": "ChinaDomain",
-      "suffix": "edu.cn"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest.bmcc.com.cn",
-      "broad": "ChinaDomain",
-      "suffix": "com.cn"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest.dukekunshan.edu.cn",
-      "broad": "ChinaDomain",
-      "suffix": "edu.cn"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest.hk.chinamobile.com",
-      "broad": "ChinaDomain",
-      "suffix": "chinamobile.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest.macpaw.com",
-      "broad": "global",
-      "suffix": "macpaw.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest.surfshark.com",
-      "broad": "global",
-      "suffix": "surfshark.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtest1.sc.chinamobile.com",
-      "broad": "ChinaDomain",
-      "suffix": "chinamobile.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "speedtestbb.hk.chinamobile.com",
-      "broad": "ChinaDomain",
-      "suffix": "chinamobile.com"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "tc1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "tn1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "tp1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "speedtest",
-      "domain": "ty1.chtm.hinet.net",
-      "broad": "global",
-      "suffix": "hinet.net"
-    },
-    {
-      "narrow": "YouTube",
-      "domain": "youtubei.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "YouTube",
-      "domain": "yt3.ggpht.com",
-      "broad": "cdn",
-      "suffix": "ggpht.com"
-    },
-    {
-      "narrow": "YouTube",
-      "domain": "yt3.ggpht.com",
-      "broad": "Google",
-      "suffix": "ggpht.com"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "openaicomproductionae4b.blob.core.windows.net",
-      "broad": "download",
-      "suffix": "blob.core.windows.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "openaicomproductionae4b.blob.core.windows.net",
-      "broad": "MicrosoftServices",
-      "suffix": "windows.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "production-openaicom-storage.azureedge.net",
-      "broad": "MicrosoftServices",
-      "suffix": "azureedge.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "openaiapi-site.azureedge.net",
-      "broad": "MicrosoftServices",
-      "suffix": "azureedge.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "openaicom.imgix.net",
-      "broad": "cdn",
-      "suffix": "imgix.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "openaiassets.blob.core.windows.net",
-      "broad": "download",
-      "suffix": "blob.core.windows.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "openaiassets.blob.core.windows.net",
-      "broad": "MicrosoftServices",
-      "suffix": "windows.net"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "o207216.ingest.sentry.io",
-      "broad": "cdn",
-      "suffix": "ingest.sentry.io"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "o207216.ingest.us.sentry.io",
-      "broad": "cdn",
-      "suffix": "ingest.us.sentry.io"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "o33249.ingest.sentry.io",
-      "broad": "cdn",
-      "suffix": "ingest.sentry.io"
-    },
-    {
-      "narrow": "ChatGPT",
-      "domain": "o33249.ingest.us.sentry.io",
-      "broad": "cdn",
-      "suffix": "ingest.us.sentry.io"
-    },
-    {
-      "narrow": "Claude",
-      "domain": "o1158394.ingest.us.sentry.io",
-      "broad": "cdn",
-      "suffix": "ingest.us.sentry.io"
-    },
-    {
-      "narrow": "Claude",
-      "domain": "anthropic.com.cn",
-      "broad": "ChinaDomain",
-      "suffix": "com.cn"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "proactivebackend-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "geller-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "generativelanguage.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "robinfrontend-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "gemini.gstatic.com",
-      "broad": "cdn",
-      "suffix": "gstatic.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "gemini.gstatic.com",
-      "broad": "Google",
-      "suffix": "gstatic.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "appsgenaiserver-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "cloudaicompanion.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "cloudcode-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "daily-cloudcode-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "notebooklm-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "notebooklm.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "labstailwind.pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "aisandbox-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "aicode.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "aida.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "antigravity-pa.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Gemini",
-      "domain": "antigravity.googleapis.com",
-      "broad": "Google",
-      "suffix": "googleapis.com"
-    },
-    {
-      "narrow": "Grok",
-      "domain": "grok.x.com",
-      "broad": "global",
-      "suffix": "x.com"
-    },
-    {
-      "narrow": "OneDrive",
-      "domain": "spoprod-a.akamaihd.net",
-      "broad": "global",
-      "suffix": "akamaihd.net"
     }
   ],
   "samplesLimitedTo": 2000,
-  "scope": "Exact-pattern duplicates and cross-policy domain-suffix overlaps."
+  "scope": "Exact-pattern duplicates and domain-suffix overlaps across sets."
 }

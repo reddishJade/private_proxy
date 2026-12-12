@@ -1,10 +1,53 @@
 [
   {
+    "id": "ai",
+    "group": "AI",
+    "description": "Sukka ai",
+    "sources": [
+      {
+        "path": "Mihomo/Provider/skk-ai.yaml",
+        "format": "yaml",
+        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml)"
+      },
+      {
+        "path": "Mihomo/Provider/skk-ai@ip.yaml",
+        "format": "yaml",
+        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml)"
+      }
+    ],
+    "widen": true,
+    "allowSingle": false,
+    "family": "Sukka",
+    "upstreamName": "ai",
+    "reports": [
+      {
+        "exactWidened": 20,
+        "exactSkipped": 0,
+        "unsupported": 0,
+        "markers": 1,
+        "accepted": 57,
+        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml)",
+        "path": "Mihomo/Provider/skk-ai.yaml",
+        "sha256": "06a1e66a65a7314cbb7388ba05b8f21e1c4790047c3cde304bcaef6e1d54c9ba"
+      },
+      {
+        "exactWidened": 0,
+        "exactSkipped": 0,
+        "unsupported": 0,
+        "markers": 0,
+        "accepted": 853,
+        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml)",
+        "path": "Mihomo/Provider/skk-ai@ip.yaml",
+        "sha256": "faf22ba650d0217f142462cf8805039975ee5b898486378c5c11fcb2afb60551"
+      }
+    ],
+    "count": 910,
+    "sha256": "697bb6a8457331dfa96e4b3a984fa0e80a7427362169cdc5896c6436f078d19d"
+  },
+  {
     "id": "AppleCDN",
     "group": "Apple",
-    "policy": "DIRECT",
-    "description": "Apple CDN 与系统更新。",
-    "optional": false,
+    "description": "Sukka apple_cdn",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-apple_cdn.yaml",
@@ -14,17 +57,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "apple_cdn",
-    "count": 159,
     "reports": [
       {
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 159,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cdn.yaml)",
@@ -32,14 +71,13 @@
         "sha256": "1720783a6fd90083f22ae5d905260606726ec160fda0c9ed7a181a2b0c04af81"
       }
     ],
-    "sha256": "6fa2dbbe3166b0ec99a4cda87be0d2316014e5431025437c1923f191c4e9c734"
+    "count": 159,
+    "sha256": "edee9d466e7e74f64d8d51e94a5dad42db5780d7e89504d6c5a78074537513a3"
   },
   {
     "id": "AppleCN",
     "group": "Apple",
-    "policy": "DIRECT",
-    "description": "中国区 Apple 服务。",
-    "optional": false,
+    "description": "Sukka apple_cn",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-apple_cn.yaml",
@@ -49,17 +87,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "apple_cn",
-    "count": 9,
     "reports": [
       {
         "exactWidened": 3,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 9,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cn.yaml)",
@@ -67,14 +101,13 @@
         "sha256": "4846f0ae6078f0f6db5e7f96b1b98a469dab82045ab5bff773f3fda06a00b959"
       }
     ],
-    "sha256": "4df6da2ed956ab0ac195f92ae81393c964af3f5d99cf4db03b60ca1e32a9b5ed"
+    "count": 9,
+    "sha256": "bcb3bc07211f3160fb6ee948506fc4f6b288128eb7537e896474a5737f52897f"
   },
   {
     "id": "AppleIntelligence",
-    "group": "Apple",
-    "policy": "PROXY",
-    "description": "Apple Intelligence 专项。",
-    "optional": true,
+    "group": "AI",
+    "description": "Sukka apple_intelligence",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-apple_intelligence.yaml",
@@ -84,17 +117,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "apple_intelligence",
-    "count": 5,
     "reports": [
       {
         "exactWidened": 5,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 5,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_intelligence.yaml)",
@@ -102,14 +131,13 @@
         "sha256": "ec8e5acdfc5c9d304b2782473fb798fcddf439ce109566e3b6d1c3031e16e363"
       }
     ],
-    "sha256": "a9ea26befb64de1bb22f04cf5a0c52d376cebfdbc2175477c8d856196a59c34c"
+    "count": 5,
+    "sha256": "ea0800a10a50e2b3eb2954fd3198cb7f522ddaa445e85aef7b3a84a62a14ec4e"
   },
   {
     "id": "AppleServices",
     "group": "Apple",
-    "policy": "OPTIONAL",
-    "description": "Apple 基础服务，包含域名和 IP。",
-    "optional": true,
+    "description": "Sukka apple_services",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-apple_services.yaml",
@@ -124,17 +152,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "apple_services",
-    "count": 26,
     "reports": [
       {
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 16,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml)",
@@ -145,8 +169,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 10,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml)",
@@ -154,14 +176,13 @@
         "sha256": "ac50b6071c5954d34f84c257103e8c7647870d871e155428cd695d699168081b"
       }
     ],
-    "sha256": "c103c9fa7545848e20cec00843c27b66cba4a115c7534b2169a1e467a6f0c341"
+    "count": 26,
+    "sha256": "8477e9943aad846bd18e32ad99035f40e5c8a75946b16e68e7b6564147e65f88"
   },
   {
     "id": "cdn",
     "group": "网络",
-    "policy": "OPTIONAL",
-    "description": "通用 CDN，按需选择。",
-    "optional": true,
+    "description": "Sukka cdn",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-cdn.yaml",
@@ -176,17 +197,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "cdn",
-    "count": 4709,
     "reports": [
       {
         "exactWidened": 3473,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 4706,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml)",
@@ -197,8 +214,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 3,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml)",
@@ -206,14 +221,13 @@
         "sha256": "3a6d43c3f5a67aed158e7249b937de82b394159078400ed6817970fd63c6e0b9"
       }
     ],
-    "sha256": "04e463eb857404d326ece3dd320f7ae9449cbc3a92281a0cb58f4daaaba2af20"
+    "count": 4709,
+    "sha256": "e082fa41849c4f6a9638ad5c335ab30eae9b618d492c87da0fc0d700387caec5"
   },
   {
     "id": "ChinaIP",
-    "group": "地区",
-    "policy": "DIRECT",
-    "description": "Sukka 中国 IPv4 + IPv6。",
-    "optional": false,
+    "group": "基础与地区",
+    "description": "Sukka china_ip",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-china_ip@ip.yaml",
@@ -228,17 +242,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "china_ip",
-    "count": 5153,
     "reports": [
       {
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 3863,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml)",
@@ -249,8 +259,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 1290,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml)",
@@ -258,14 +266,13 @@
         "sha256": "ae349af0fc8d56cf6e820c87a3a0bd665ffc6a97f0ab9c0f7281a80a20c0bc8e"
       }
     ],
-    "sha256": "5b0cd0853db595fabd34568d30d329a78dfc0296a223e62a6fb61e76b02a607b"
+    "count": 5153,
+    "sha256": "6494ff7db94ed9f284d5442f22dee0d5d11ce2882aee5769a7b6ed7b6fe21c4b"
   },
   {
     "id": "direct",
-    "group": "地区",
-    "policy": "DIRECT",
-    "description": "Sukka 额外直连规则。",
-    "optional": false,
+    "group": "基础与地区",
+    "description": "Sukka direct",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-direct.yaml",
@@ -275,17 +282,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "direct",
-    "count": 164,
     "reports": [
       {
         "exactWidened": 17,
         "exactSkipped": 0,
         "unsupported": 9,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 164,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-direct.yaml)",
@@ -293,14 +296,13 @@
         "sha256": "8d6c39bc053a6610b7b606f588bfd9e2107e4242faacf8d2883dfa147736bc4f"
       }
     ],
-    "sha256": "8450e4cc3f6ea6adb2a1f68dc715e7bb283c0325414957744e211ef14d01ae5b"
+    "count": 164,
+    "sha256": "9e5e35f1513fe258699dc8b83fdd72d928bc75e1ca1da2b33cfcbde09f3404e0"
   },
   {
     "id": "ChinaDomain",
-    "group": "地区",
-    "policy": "DIRECT",
-    "description": "Sukka 人工维护国内服务。",
-    "optional": false,
+    "group": "基础与地区",
+    "description": "Sukka domestic",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-domestic.yaml",
@@ -315,17 +317,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "domestic",
-    "count": 876,
     "reports": [
       {
         "exactWidened": 29,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 874,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml)",
@@ -336,8 +334,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 2,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml)",
@@ -345,14 +341,13 @@
         "sha256": "59f282481c4400de338b2324425682b5668313a9a52ccf6b5b3e4228f3c02daf"
       }
     ],
-    "sha256": "9bf5eddc3bbf153d50cebd9f15538e721b7ff0a56a07270da6c0ab42bfd280a2"
+    "count": 876,
+    "sha256": "38efaa5603f92a858f093e43a7a99dc44235279afddf90d3bce871eac3893be7"
   },
   {
     "id": "domestic_cdn",
-    "group": "地区",
-    "policy": "DIRECT",
-    "description": "Sukka 国内 CDN。",
-    "optional": false,
+    "group": "基础与地区",
+    "description": "Sukka domestic_cdn",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-domestic_cdn.yaml",
@@ -362,17 +357,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "domestic_cdn",
-    "count": 45,
     "reports": [
       {
         "exactWidened": 19,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 45,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml)",
@@ -380,14 +371,13 @@
         "sha256": "7d99140cddb4d6831d6dbdd4d616b7c663b2a554df27be0ed16bb65257c56175"
       }
     ],
-    "sha256": "59d9105bf7442b96605954e1b13a115c4bda8274be27a922f292c123f7d2ee57"
+    "count": 45,
+    "sha256": "da070cc04358121472b5ccd00a3d593609556cf9040fe46a75251229438ba5f2"
   },
   {
     "id": "download",
     "group": "网络",
-    "policy": "OPTIONAL",
-    "description": "通用下载，按需选择。",
-    "optional": true,
+    "description": "Sukka download",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-download.yaml",
@@ -402,17 +392,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "download",
-    "count": 1982,
     "reports": [
       {
         "exactWidened": 1435,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 1971,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml)",
@@ -423,8 +409,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 11,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml)",
@@ -432,84 +416,13 @@
         "sha256": "a1a3fd96c17046e2a442e2a4122ea65b3749af280437e71e01a1a5edc61af540"
       }
     ],
-    "sha256": "9b7edb29dd570dbca8ec321b64b84d9d93631da3e5eb875d82905f2c1001888a"
-  },
-  {
-    "id": "game-download",
-    "group": "游戏",
-    "policy": "OPTIONAL",
-    "description": "游戏下载及更新。",
-    "optional": true,
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-game-download.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-game-download.yaml)"
-      }
-    ],
-    "widen": true,
-    "allowSingle": false,
-    "allowEmptySource": true,
-    "family": "Sukka",
-    "upstreamName": "game-download",
-    "count": 52,
-    "reports": [
-      {
-        "exactWidened": 36,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 1,
-        "accepted": 52,
-        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-game-download.yaml)",
-        "path": "Mihomo/Provider/skk-game-download.yaml",
-        "sha256": "c71a4d09ea82961a96b0125ec738185c1273159dacd40ea9fdd0e2ac0d630695"
-      }
-    ],
-    "sha256": "fa7b19391e29578e072847ad04408749f9affe281b29b4f68561451d57747e14"
-  },
-  {
-    "id": "gitlab",
-    "group": "开发",
-    "policy": "PROXY",
-    "description": "GitLab 专项。",
-    "optional": true,
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-gitlab.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-gitlab.yaml)"
-      }
-    ],
-    "widen": true,
-    "allowSingle": false,
-    "allowEmptySource": true,
-    "family": "Sukka",
-    "upstreamName": "gitlab",
-    "count": 1,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 1,
-        "accepted": 1,
-        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-gitlab.yaml)",
-        "path": "Mihomo/Provider/skk-gitlab.yaml",
-        "sha256": "c898e47fe7e2044cf022dfd293e5bdd66d6bd96797a49a39150f2204dbb407fc"
-      }
-    ],
-    "sha256": "aeccb2be22945f25c178c9d9f189dc3552376c250dd96da8c277412ee82bd02b"
+    "count": 1982,
+    "sha256": "2142568b6e31cde2fa6b0bc8c73fd480b3474ac6f0938f3bdd9a5333b2091654"
   },
   {
     "id": "global",
-    "group": "地区",
-    "policy": "PROXY",
-    "description": "境外服务的独立代理策略。",
-    "optional": true,
+    "group": "基础与地区",
+    "description": "Sukka global",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-global.yaml",
@@ -519,17 +432,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "global",
-    "count": 1168,
     "reports": [
       {
         "exactWidened": 7,
         "exactSkipped": 0,
         "unsupported": 100,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 1168,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-global.yaml)",
@@ -537,49 +446,13 @@
         "sha256": "b2eb879d5ae5f6cb48fe9af8e2ff86037310e361e2cfa4c2ea048e0319679fc9"
       }
     ],
-    "sha256": "8967f0c7b165e3852d525fe46750d6388150adeff7e2a93d7baf3ef7298542fe"
-  },
-  {
-    "id": "icloud_private_relay",
-    "group": "Apple",
-    "policy": "OPTIONAL",
-    "description": "iCloud Private Relay，按需。",
-    "optional": true,
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-icloud_private_relay.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-icloud_private_relay.yaml)"
-      }
-    ],
-    "widen": true,
-    "allowSingle": false,
-    "allowEmptySource": true,
-    "family": "Sukka",
-    "upstreamName": "icloud_private_relay",
-    "count": 6,
-    "reports": [
-      {
-        "exactWidened": 6,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 1,
-        "accepted": 6,
-        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-icloud_private_relay.yaml)",
-        "path": "Mihomo/Provider/skk-icloud_private_relay.yaml",
-        "sha256": "685730e3b798257ba2ffce94b8a4aa6fd09ec543f8165598450f8ab56dead4e6"
-      }
-    ],
-    "sha256": "6ad90dd536f738af710f185c5451154c979e0058e34049723bcb3a1576bef261"
+    "count": 1168,
+    "sha256": "c17e1a30e00339467e212e053214f7cca7997bc16d3a1ca8279b04dcbec769cd"
   },
   {
     "id": "LAN",
-    "group": "基础",
-    "policy": "DIRECT",
-    "description": "Sukka 局域网域名和 IP。",
-    "optional": false,
+    "group": "基础与地区",
+    "description": "Sukka lan",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-lan.yaml",
@@ -594,17 +467,13 @@
     ],
     "widen": true,
     "allowSingle": true,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "lan",
-    "count": 60,
     "reports": [
       {
         "exactWidened": 11,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 49,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan.yaml)",
@@ -615,8 +484,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 11,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan@ip.yaml)",
@@ -624,14 +491,13 @@
         "sha256": "2df5a4394e0ad2202034157aafceca5dad2ecec7d5d2fb05de65c420c5c725ff"
       }
     ],
-    "sha256": "64f0de7e4879f6500dbb9f8a144f406b6c9a9e5ae3c6c3892d7b7d0c160c93ba"
+    "count": 60,
+    "sha256": "bd7557940210c51f6259621fdf48227fdf26069646149ae57bf0623dd0a72bbd"
   },
   {
     "id": "MicrosoftServices",
     "group": "Microsoft",
-    "policy": "OPTIONAL",
-    "description": "Microsoft 基础服务与共享 CDN。",
-    "optional": true,
+    "description": "Sukka microsoft",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-microsoft.yaml",
@@ -641,17 +507,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "microsoft",
-    "count": 80,
     "reports": [
       {
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 80,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft.yaml)",
@@ -659,14 +521,13 @@
         "sha256": "ddc0d6b3828298d35c32afc704cb60d6063d19d05063d961aa9111b0cdd56db1"
       }
     ],
-    "sha256": "5dc8924cbb8a0e77cc2a73f17054c52df6659987f131cc3b012ab73c13ea509a"
+    "count": 80,
+    "sha256": "44edc03ab726fd90d46130c8df7c9a33c0cbb0f34473d153ba512797593dcc0c"
   },
   {
     "id": "MicrosoftCDN",
     "group": "Microsoft",
-    "policy": "DIRECT",
-    "description": "Windows、Office、VS Code 等微软 CDN。",
-    "optional": false,
+    "description": "Sukka microsoft_cdn",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-microsoft_cdn.yaml",
@@ -676,17 +537,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "microsoft_cdn",
-    "count": 47,
     "reports": [
       {
         "exactWidened": 5,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 47,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft_cdn.yaml)",
@@ -694,49 +551,13 @@
         "sha256": "91b48b4da03eebe44adbf67720257ef900a73be49eda28725313d1a357b29a73"
       }
     ],
-    "sha256": "b1d279ae9f28d745e8834aefb99e7ad8a53caa36844261aa9742a5c9e91eaf99"
-  },
-  {
-    "id": "speedtest",
-    "group": "网络",
-    "policy": "OPTIONAL",
-    "description": "测速服务。",
-    "optional": true,
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-speedtest.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml)"
-      }
-    ],
-    "widen": true,
-    "allowSingle": false,
-    "allowEmptySource": true,
-    "family": "Sukka",
-    "upstreamName": "speedtest",
-    "count": 3559,
-    "reports": [
-      {
-        "exactWidened": 3446,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 1,
-        "accepted": 3559,
-        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-speedtest.yaml)",
-        "path": "Mihomo/Provider/skk-speedtest.yaml",
-        "sha256": "9bfb21e750b7236d9fd8c4d4c6bf0f1bf3ab7ce7775b9bf1a904120253399f37"
-      }
-    ],
-    "sha256": "d88856212fe0615af3996408fd7b44142c4f9c5ab1b0243228f064ab0710b5cc"
+    "count": 47,
+    "sha256": "d8ce7c2b2264555b717dd9736c91a6e6a7e37199a723ebc632b85567a873ffe7"
   },
   {
     "id": "Telegram",
     "group": "通信",
-    "policy": "PROXY",
-    "description": "Sukka Telegram 域名与 IP。",
-    "optional": false,
+    "description": "Sukka telegram",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-telegram.yaml",
@@ -751,17 +572,13 @@
     ],
     "widen": true,
     "allowSingle": false,
-    "allowEmptySource": true,
     "family": "Sukka",
     "upstreamName": "telegram",
-    "count": 28,
     "reports": [
       {
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 1,
         "accepted": 14,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram.yaml)",
@@ -772,8 +589,6 @@
         "exactWidened": 0,
         "exactSkipped": 0,
         "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
         "markers": 0,
         "accepted": 14,
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram@ip.yaml)",
@@ -781,338 +596,7 @@
         "sha256": "b98d2d6c71229ccaad66d030ac617ad73e48bf5e515b06b88bb4849ad14eaaf3"
       }
     ],
-    "sha256": "6f00da9f80613fd558cce38d54d243266f74a211b1817754fa2798248b1c9aba"
-  },
-  {
-    "id": "Teleproto",
-    "group": "通信",
-    "policy": "PROXY",
-    "description": "Telegram IP 专项，适合独立 IP 分流。",
-    "optional": true,
-    "sources": [
-      {
-        "path": "Mihomo/Provider/skk-teleproto@ip.yaml",
-        "format": "yaml",
-        "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-teleproto@ip.yaml)"
-      }
-    ],
-    "widen": true,
-    "allowSingle": false,
-    "allowEmptySource": true,
-    "family": "Sukka",
-    "upstreamName": "teleproto",
-    "count": 14,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 14,
-        "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-teleproto@ip.yaml)",
-        "path": "Mihomo/Provider/skk-teleproto@ip.yaml",
-        "sha256": "b98d2d6c71229ccaad66d030ac617ad73e48bf5e515b06b88bb4849ad14eaaf3"
-      }
-    ],
-    "sha256": "18f54222ca5856a0577184b9d4feeaf92c36d3972835511865fca725ca7e5058"
-  },
-  {
-    "id": "GitHub",
-    "group": "开发",
-    "policy": "PROXY",
-    "description": "代码托管、开发协作与容器仓库。",
-    "optional": false,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 6,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 6,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GitHub.arrs",
-        "path": null,
-        "sha256": "d4bca3dc8c6e4b9b52e42d87a2899e18c8cb803088ea3cae952288a86a7c58eb"
-      }
-    ],
-    "sha256": "d4bca3dc8c6e4b9b52e42d87a2899e18c8cb803088ea3cae952288a86a7c58eb",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "YouTube",
-    "group": "媒体",
-    "policy": "PROXY",
-    "description": "视频播放与独立流量出口。",
-    "optional": false,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 14,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 14,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/YouTube.arrs",
-        "path": null,
-        "sha256": "8bd3d05bb28ab00dc9f0a3ae5c65e6b6b165bffc9358dac73680e978ac3b65c9"
-      }
-    ],
-    "sha256": "8bd3d05bb28ab00dc9f0a3ae5c65e6b6b165bffc9358dac73680e978ac3b65c9",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "ChatGPT",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "OpenAI、ChatGPT 与 Codex。",
-    "optional": false,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 52,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 2,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 52,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChatGPT.arrs",
-        "path": null,
-        "sha256": "99d93bf981041c8b9d57b1222d6c9c43f6d5f196df71243feb78956dae108e54"
-      }
-    ],
-    "sha256": "99d93bf981041c8b9d57b1222d6c9c43f6d5f196df71243feb78956dae108e54",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "Claude",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "Anthropic、Claude 与 Claude Code。",
-    "optional": false,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 37,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 1,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 37,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Claude.arrs",
-        "path": null,
-        "sha256": "521d3d88f67c37a5f4189393860b65f69db805bc3723d22f67b84dadec1b6be1"
-      }
-    ],
-    "sha256": "521d3d88f67c37a5f4189393860b65f69db805bc3723d22f67b84dadec1b6be1",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "Gemini",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "Google AI、AI Studio 与 Antigravity。",
-    "optional": false,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 50,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 1,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 50,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Gemini.arrs",
-        "path": null,
-        "sha256": "5e705700dc68e5c55f4065c74020135f100a37b58cd5821110cc3817a0fa7093"
-      }
-    ],
-    "sha256": "5e705700dc68e5c55f4065c74020135f100a37b58cd5821110cc3817a0fa7093",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "Grok",
-    "group": "AI",
-    "policy": "OPTIONAL",
-    "description": "xAI 与 Grok，优先测试直连，根据连接质量选择出口。",
-    "optional": true,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 5,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 5,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Grok.arrs",
-        "path": null,
-        "sha256": "96c414694a5047adba045e60ebbb8e9e445aec8f87fcfbfa67bd4767e090a802"
-      }
-    ],
-    "sha256": "96c414694a5047adba045e60ebbb8e9e445aec8f87fcfbfa67bd4767e090a802",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "Muse",
-    "group": "AI",
-    "policy": "PROXY",
-    "description": "Meta AI 与 Muse。",
-    "optional": true,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 7,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 7,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Muse.arrs",
-        "path": null,
-        "sha256": "d8395f6a56ba031f5396751e77f604ae86e9c5cd075e71449062e02b36da4568"
-      }
-    ],
-    "sha256": "d8395f6a56ba031f5396751e77f604ae86e9c5cd075e71449062e02b36da4568",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "Google",
-    "group": "Google",
-    "policy": "OPTIONAL",
-    "description": "Google 服务的统一出口。",
-    "optional": true,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 25,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 0,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 25,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs",
-        "path": null,
-        "sha256": "116fcb9fbfdabdf6207000e75ca6c44d5d9debbb7260218f56c83ca85957c13b"
-      }
-    ],
-    "sha256": "116fcb9fbfdabdf6207000e75ca6c44d5d9debbb7260218f56c83ca85957c13b",
-    "countNote": "构建时统计；订阅由上游持续维护。"
-  },
-  {
-    "id": "OneDrive",
-    "group": "Microsoft",
-    "policy": "OPTIONAL",
-    "description": "文件同步与传输，根据连接质量选择出口。",
-    "optional": true,
-    "external": true,
-    "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
-    "sources": [
-      {
-        "url": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
-        "format": "arrs"
-      }
-    ],
-    "family": "原 Hub",
-    "count": 15,
-    "reports": [
-      {
-        "exactWidened": 0,
-        "exactSkipped": 0,
-        "unsupported": 2,
-        "excluded": 0,
-        "telemetry": 0,
-        "markers": 0,
-        "accepted": 15,
-        "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/OneDrive.arrs",
-        "path": null,
-        "sha256": "c4fe04c8b904af3ac081f4b060af0b7aa909dafd891b6f79d01f923b3062ee1a"
-      }
-    ],
-    "sha256": "c4fe04c8b904af3ac081f4b060af0b7aa909dafd891b6f79d01f923b3062ee1a",
-    "countNote": "构建时统计；订阅由上游持续维护。"
+    "count": 28,
+    "sha256": "eb9880c5d3e4a2dbc3de7874aa5f97edf13b7a201e2d753c2bfe1323fe6aa431"
   }
 ]
