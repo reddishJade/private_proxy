@@ -23,14 +23,6 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai@cn.mrs
     path: ./rules/ai@cn.mrs
-  ai@ip:
-    <<: *mi
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-ai@ip.mrs
-    path: ./rules/ai@ip.mrs
-  anthropic:
-    <<: *md
-    url: https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/anthropic.mrs
-    path: ./rules/anthropic.mrs
   apple:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs
@@ -59,10 +51,6 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/connectivity-check.mrs
     path: ./rules/connectivity-check.mrs
-  deepmind:
-    <<: *md
-    url: https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/google-deepmind.mrs
-    path: ./rules/deepmind.mrs
   direct:
     <<: *mc
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/direct.yaml
@@ -123,10 +111,6 @@ rule-providers:
     <<: *mi
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-neteasemusic@ip.mrs
     path: ./rules/neteasemusic@ip.mrs
-  openai:
-    <<: *md
-    url: https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/openai.mrs
-    path: ./rules/openai.mrs
   private:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/private.mrs
@@ -188,9 +172,6 @@ rules:
   - RULE-SET,game@cn,DIRECT
 
   # AI
-  - RULE-SET,openai,AI
-  - RULE-SET,anthropic,AI
-  - RULE-SET,deepmind,AI
   - RULE-SET,ai,AI
 
   # Apple services
@@ -216,7 +197,6 @@ rules:
   # IP
   - RULE-SET,private@ip,DIRECT,no-resolve
   - RULE-SET,reject@ip,REJECT,no-resolve
-  - RULE-SET,ai@ip,AI,no-resolve
   - RULE-SET,telegram@ip,CDN,no-resolve
   - RULE-SET,game@ip,Proxy,no-resolve
   - RULE-SET,neteasemusic@ip,DIRECT,no-resolve
