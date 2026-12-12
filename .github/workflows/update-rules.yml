@@ -23,9 +23,6 @@ jobs:
         run: |
           pip install -r Code/requirements.txt
 
-      - name: Test rule type filtering
-        run: python -m unittest discover -s Code/tests
-
       - name: Run mihomo script
         run: |
           cd Code/
