@@ -85,7 +85,7 @@ rules:
 
 | 名称 | 用途 |
 | --- | --- |
-| `ai` / `ai@cn` | AI 服务；`@cn` 为国内直连或国内服务拆分 |
+| `ai` / `ai@cn` | `ai` 为本仓库维护的五家在线 AI 服务；`@cn` 保留原有国内直连规则 |
 | `apple` / `apple@cn` | Apple 服务 |
 | `cdn` / `cdn@ip` | CDN 域名与 IP-CIDR |
 | `direct` | 明确直连的域名规则（classical YAML，含域名关键词） |
@@ -134,6 +134,10 @@ rules:
 └── .github/workflows/
     └── update-rules.yml         # 自动同步与构建流程
 ```
+
+## 自维护 AI 规则
+
+[`Code/local/ai.yaml`](Code/local/ai.yaml) 是 `ai` 域名规则的唯一来源，覆盖 ChatGPT/Codex、Claude/Claude Code、Gemini/Antigravity、Muse 和 Grok（含 Build 的专属后端）。不自动合并第三方 AI 大合集、Apple Intelligence 或通用 GitHub/Google 登录与 CDN 域名。共享网络依赖由其他策略处理；第三方遥测不进入 AI 专组。默认 Mihomo 模板不再引用额外的 OpenAI/Anthropic/DeepMind 规则或宽泛的 SKK AI IP 规则；现有 Reject 优先及 UDP 拦截设置保持不变。部分端点依据社区规则，尚需客户端实测；此规则不承诺覆盖所有企业登录及语音 IP。
 
 ## 本地生成
 
