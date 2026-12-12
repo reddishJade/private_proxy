@@ -1,0 +1,38 @@
+# 使用 skk- 与 .yaml 之间的分类名，域名和 @ip 文件共用分类。
+exclude:
+  - sogouinput
+  - neteasemusic
+  - clash_fake_ip_filter
+  - reject
+  - stream
+  - streaming
+  - gitlab
+  - cloudmounter
+  - teleproto
+  - game-download
+  - speedtest
+  - icloud_private_relay
+excludePrefixes: [reject-, reject_, stream-, stream_, streaming-, streaming_]
+merge:
+  china_ip_ipv6: china_ip
+
+# 保持已发布的订阅文件名不变。
+names:
+  lan: LAN
+  domestic: ChinaDomain
+  china_ip: ChinaIP
+  apple_cn: AppleCN
+  apple_cdn: AppleCDN
+  apple_services: AppleServices
+  apple_intelligence: AppleIntelligence
+  microsoft: MicrosoftServices
+  microsoft_cdn: MicrosoftCDN
+  telegram: Telegram
+
+groups:
+  基础与地区: [lan, domestic, china_ip, direct, domestic_cdn, global]
+  AI: [ai, apple_intelligence]
+  Apple: [apple_cn, apple_cdn, apple_services]
+  Microsoft: [microsoft, microsoft_cdn]
+  通信: [telegram]
+  网络: [cdn, download]

@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - 'Anywhere/**'
+      - 'Code/anywhere_converter.py'
+      - 'Code/requirements.txt'
       - '.github/workflows/anywhere.yml'
 permissions:
   contents: read
@@ -20,13 +22,13 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: '22'
-      - name: Validate and build
+          python-version: '3.10'
+      - name: Build Anywhere rules
         run: |
-          node Anywhere/build.mjs --test
-          node Anywhere/build.mjs "$RUNNER_TEMP/anywhere-output"
+          python -m pip install -r Code/requirements.txt
+          python Code/anywhere_converter.py "$RUNNER_TEMP/anywhere-output"
       - name: Publish stable raw subscriptions
         shell: bash
         run: |
