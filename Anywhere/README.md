@@ -1,37 +1,41 @@
 # Anywhere
 
-这里只使用 [Sukka 规则](https://github.com/SukkaW/Surge)。[打开订阅目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md) 查看各分类的条数、订阅链接和导入地址。
+[项目首页](../README.md) · [订阅目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md)
 
-## 订阅
+Anywhere 使用独立的 [Sukka](https://github.com/SukkaW/Surge) 规则订阅，不是本仓库 Mihomo 默认策略的移植。特别是 `ai` 为 Sukka 聚合分类，并非本仓库自维护的五家 AI 服务白名单。
 
-在 Anywhere 的 Routing 中添加订阅链接，或把导入地址粘贴到 Safari 地址栏打开。
+## 如何使用
 
-规则文件不预设分流策略。首次导入时，Anywhere 使用 `Default`。你可以在 Anywhere 中为每个规则集指定策略。刷新订阅会保留本地设置。
+打开[订阅目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md)，复制需要的订阅链接至 Anywhere 的 Routing，或将导入地址粘贴到 Safari 打开。
 
-## 规则范围
+规则文件不预设出口。首次导入时使用 Default；在客户端为各规则集选择策略，刷新订阅会保留本地设置。规则顺序也需要在客户端自行确定。
 
-| 分类 | 规则集 |
+| 分类 | 可用规则 |
 | --- | --- |
-| 基础与地区 | `LAN`、`ChinaDomain`、`ChinaIP`、`direct`、`domestic_cdn`、`global` |
-| AI | `ai`（聚合）、`AppleIntelligence` |
-| Apple | `AppleCN`、`AppleCDN`、`AppleServices` |
-| Microsoft | `MicrosoftServices`、`MicrosoftCDN` |
-| 通信 | `Telegram` |
-| 网络 | `cdn`、`download` |
+| 基础与地区 | LAN、ChinaDomain、ChinaIP、direct、domestic_cdn、global |
+| AI | ai、AppleIntelligence |
+| Apple | AppleCN、AppleCDN、AppleServices |
+| Microsoft | MicrosoftServices、MicrosoftCDN |
+| 通信 | Telegram |
+| 网络 | cdn、download |
 
-构建脚本只读取 `Mihomo/Provider/skk-*.yaml`。[分类配置](catalog.yaml) 列出了排除的规则和分类前缀。同类域名和 IP 合并为一个规则集。`ChinaIP` 同时包含 IPv4 和 IPv6。
+## 来源及限制
 
-Anywhere 的域名后缀规则也匹配子域名。转换精确域名时，匹配范围会扩大。详见 [Anywhere 路由文档](https://github.com/NodePassProject/Anywhere/blob/main/Documentations/Routing.md)。
+构建器仅读取 `Mihomo/Provider/skk-*.yaml`，根据 [catalog.yaml](catalog.yaml) 筛选分类，合并同类域名与 IP，ChinaIP 包含 IPv4 和 IPv6。
+
+Anywhere 的域名后缀匹配会覆盖子域。精确域名转换时可能扩大匹配范围，部分原始规则类型不能等效转换。详见 [Anywhere 路由文档](https://github.com/NodePassProject/Anywhere/blob/main/Documentations/Routing.md) 及发布分支的转换报告。没有完成与 Mihomo 相同的真实客户端业务验收。
 
 ## 构建
 
-使用 Python 3.10 或更高版本，在仓库根目录运行以下命令。默认输出目录为 `Anywhere/dist`。
+Python 3.10+，在仓库根目录执行：
 
 ```sh
 python -m pip install -r Code/requirements.txt
 python Code/anywhere_converter.py
 ```
 
-GitHub Actions 每 12 小时更新 `anywhere-published` 分支。规则数据沿用 [Sukka 的许可条款](https://github.com/SukkaW/Surge#条款和协议)。
+默认输出 `Anywhere/dist`。独立的 [GitHub Actions](../.github/workflows/anywhere.yml) 每 12 小时（UTC 01:30、13:30）、手动触发及相关配置变化时构建，发布至 `anywhere-published` 分支。
 
-[规则文件](https://github.com/reddishJade/private_proxy/tree/anywhere-published/Rules) · [来源与转换报告](https://github.com/reddishJade/private_proxy/blob/anywhere-published/catalog.json) · [重复规则与域名后缀重叠报告](https://github.com/reddishJade/private_proxy/blob/anywhere-published/audit.json)
+[规则文件](https://github.com/reddishJade/private_proxy/tree/anywhere-published/Rules) · [来源与转换报告](https://github.com/reddishJade/private_proxy/blob/anywhere-published/catalog.json) · [重复及后缀重叠报告](https://github.com/reddishJade/private_proxy/blob/anywhere-published/audit.json)
+
+规则数据遵循 [Sukka 的许可条款](https://github.com/SukkaW/Surge#条款和协议)。
