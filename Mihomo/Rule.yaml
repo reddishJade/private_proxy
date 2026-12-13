@@ -19,10 +19,6 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai.mrs
     path: ./rules/ai.mrs
-  ai@cn:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai@cn.mrs
-    path: ./rules/ai@cn.mrs
   apple:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs
@@ -164,7 +160,6 @@ rules:
   - RULE-SET,direct,DIRECT
 
   # Domestic services
-  - RULE-SET,ai@cn,DIRECT
   - RULE-SET,neteasemusic,DIRECT
   - RULE-SET,apple@cn,DIRECT
   - RULE-SET,google@cn,DIRECT
