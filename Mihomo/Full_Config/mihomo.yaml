@@ -161,26 +161,15 @@ classical: &mc
   behavior: classical
   interval: 43200
 
-yaml_domain: &yd
-  type: http
-  format: yaml
-  behavior: domain
-  interval: 43200
-yaml_ip: &yi
-  type: http
-  format: yaml
-  behavior: ipcidr
-  interval: 43200
-
 rule-providers:
   ai:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai.mrs
     path: ./rules/ai.mrs
   apple:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.yaml
-    path: ./rules/apple.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs
+    path: ./rules/apple.mrs
   applications:
     <<: *mc
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/applications.yaml
@@ -210,9 +199,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/domestic@ip.mrs
     path: ./rules/domestic@ip.mrs
   download:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download.yaml
-    path: ./rules/download.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download.mrs
+    path: ./rules/download.mrs
   download@ip:
     <<: *mi
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download@ip.mrs
@@ -222,25 +211,25 @@ rule-providers:
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/fakeip-filter.mrs
     path: ./rules/fakeip-filter.mrs
   github:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/github.yaml
-    path: ./rules/github.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/github.mrs
+    path: ./rules/github.mrs
   google:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.yaml
-    path: ./rules/google.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.mrs
+    path: ./rules/google.mrs
   google@cn:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google@cn.yaml
-    path: ./rules/google@cn.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google@cn.mrs
+    path: ./rules/google@cn.mrs
   microsoft:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft.yaml
-    path: ./rules/microsoft.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft.mrs
+    path: ./rules/microsoft.mrs
   microsoft@cn:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft@cn.yaml
-    path: ./rules/microsoft@cn.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft@cn.mrs
+    path: ./rules/microsoft@cn.mrs
   private:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/private.mrs
@@ -266,13 +255,13 @@ rule-providers:
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/reject@ip.mrs
     path: ./rules/reject@ip.mrs
   telegram@ip:
-    <<: *yi
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/telegram@ip.yaml
-    path: ./rules/telegram@ip.yaml
+    <<: *mi
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/telegram@ip.mrs
+    path: ./rules/telegram@ip.mrs
   youtube:
-    <<: *yd
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/youtube.yaml
-    path: ./rules/youtube.yaml
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/youtube.mrs
+    path: ./rules/youtube.mrs
 
 rules:
   # Protocol
