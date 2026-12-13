@@ -1,0 +1,34 @@
+# Core Microsoft product domains; no GitHub or generic cloud hosting.
+payload:
+  - +.1drv.com
+  - +.aka.ms
+  - +.bing.com
+  - +.bing.net
+  - +.bingapis.com
+  - +.hotmail.com
+  - +.live.com
+  - +.live.net
+  - +.microsoft.com
+  - +.microsoft365.com
+  - +.microsoftonline.com
+  - +.msauth.net
+  - +.msauthimages.net
+  - +.msedge.net
+  - +.msftauth.net
+  - +.msftauthimages.net
+  - +.msidentity.com
+  - +.msn.com
+  - +.office.com
+  - +.office.net
+  - +.office365.com
+  - +.onedrive.com
+  - +.onenote.com
+  - +.onenote.net
+  - +.outlook.com
+  - +.sharepoint.com
+  - +.sharepointonline.com
+  - +.skype.com
+  - +.visualstudio.com
+  - +.visualstudio.net
+  - +.vsassets.io
+  - +.windows.com

@@ -1,5 +1,4 @@
-# 更新时间: 2026-12-13 11:23:04（北京时间）
-# 规则数量: 1974
+# Generated download rules with local addition
 payload:
   - +.1fichier.com
   - +.1fichier.info
@@ -1147,6 +1146,7 @@ payload:
   - gimp.ca
   - gimp.ip-connect.info
   - gimp.ip-connect.vn.ua
+  - github-releases.githubusercontent.com
   - github.armbian.com
   - glua.ua.pt
   - gnu.askapache.com

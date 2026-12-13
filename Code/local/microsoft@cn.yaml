@@ -1,0 +1,23 @@
+# Windows/Defender/Office/Edge updates and China-local services. https://learn.microsoft.com/en-us/windows/privacy/windows-11-endpoints-non-enterprise-editions
+payload:
+  - +.azure.cn
+  - +.chinacloudapi.cn
+  - +.chinacloudapp.cn
+  - +.chinacloudsites.cn
+  - +.delivery.mp.microsoft.com
+  - +.do.dsp.mp.microsoft.com
+  - +.microsoft.com.cn
+  - +.msedgeupdate.net
+  - +.msn.cn
+  - +.office365.cn
+  - +.officecdn.microsoft.com
+  - +.onmschina.cn
+  - +.partner.microsoftonline.cn
+  - +.sharepoint.cn
+  - +.update.microsoft.com
+  - +.windowsupdate.com
+  - adl.windows.com
+  - definitionupdates.microsoft.com
+  - msedge.api.cdp.microsoft.com
+  - officecdn.microsoft.com.edgesuite.net
+  - tsfe.trafficshaping.dsp.mp.microsoft.com

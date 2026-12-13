@@ -30,7 +30,7 @@
 - Fake-IP DNS
 - 规则模式（`mode: rule`）
 - 自动下载 MRS 域名/IP 规则集及 classical YAML 规则集
-- 四个通用策略组：`Proxy`、`AI`、`CDN`、`Final`，按需选择节点
+- 六个策略组：`Proxy`、`AI`、`YouTube`、`GitHub`、`CDN`、`Final`。在 `YouTube` 中手动选择澳门节点（不保证免广告）
 
 如果客户端没有 TUN、DNS 监听或管理员权限，请根据客户端能力关闭或调整对应配置。
 
@@ -86,20 +86,22 @@ rules:
 | 名称 | 用途 |
 | --- | --- |
 | `ai` | 本仓库维护的五家在线 AI 服务；国内 AI 由通用分流规则处理 |
-| `apple` / `apple@cn` | Apple 服务 |
+| `apple` | 自维护核心 Apple 服务，默认直连 |
 | `cdn` / `cdn@ip` | CDN 域名与 IP-CIDR |
 | `direct` | 明确直连的域名规则（classical YAML，含域名关键词） |
 | `applications` | 下载器、代理工具等应用的进程直连规则（classical YAML，仅用于连接分流） |
 | `domestic` / `domestic@ip` | 国内域名与 IP-CIDR |
 | `download` / `download@ip` | 下载相关服务与地址 |
-| `games` / `games@cn` / `games@ip` | 游戏服务 |
-| `google` | Google 服务 |
-| `microsoft` / `microsoft@cn` | Microsoft 服务 |
+| `games` / `games@cn` | 可选上游游戏分类，不用于默认模板 |
+| `google` / `google@cn` | 精简 Google 服务 / 国内与 FCM、PKI 直连例外 |
+| `microsoft` / `microsoft@cn` | 精简 Microsoft 服务 / 系统更新及国内例外 |
+| `youtube` | YouTube 专属域名，独立出口 |
+| `github` | GitHub 核心业务，下载优先进入 CDN |
 | `private` / `private@ip` | 私有域名与私有地址 |
 | `proxy` | 通常需要代理的域名 |
 | `reject` / `reject@ip` | 广告、跟踪、恶意地址等拦截规则 |
 | `streaming` / `streaming@ip` | 流媒体服务 |
-| `telegram@ip` | Telegram IP-CIDR |
+| `telegram@ip` | Telegram 官方 CIDR，默认 CDN |
 
 命名约定：
 
@@ -138,6 +140,17 @@ rules:
 ## 自维护 AI 规则
 
 [`Code/local/ai.yaml`](Code/local/ai.yaml) 是 `ai` 域名规则的唯一来源，覆盖 ChatGPT/Codex、Claude/Claude Code、Gemini/Antigravity、Muse 和 Grok（含 Build 的专属后端）。不自动合并第三方 AI 大合集、Apple Intelligence 或通用 GitHub/Google 登录与 CDN 域名。共享网络依赖由其他策略处理；第三方遥测不进入 AI 专组。默认 Mihomo 模板不再引用额外的 OpenAI/Anthropic/DeepMind 规则或宽泛的 SKK AI IP 规则；现有 Reject 优先及 UDP 拦截设置保持不变。部分端点依据社区规则，尚需客户端实测；此规则不承诺覆盖所有企业登录及语音 IP。
+
+## 按用途分流
+
+`Code/local/` 中的 AI、YouTube、GitHub、Apple、Google、Microsoft 规则是自主维护的服务级规则；不再自动合并这些分类的厂商品牌大合集。默认路由：Reject / Direct → AI / YouTube → Apple 与明确国内服务 → Download → GitHub → CDN → Google / Microsoft → Applications → Proxy / Domestic → IP → Final。
+
+- Apple 核心服务默认直连；地区限定服务未自动添加例外。Apple Intelligence 不属于 AI 组。
+- Google 默认代理，FCM 和明确中国地区服务直连；Chrome 等下载走 CDN。Microsoft 更新与明确国内服务直连，其余核心服务走 Proxy；公共云租户不按厂商整段收录。
+- GitHub Releases、codeload、对象下载和 GHCR 优先按 Download 走 CDN；网页、API 与 Git 走 GitHub。同域 HTTPS 路径无法区分，git clone 不保证与网页分流。
+- Telegram IP 自动同步 [官方 CIDR](https://core.telegram.org/resources/cidr.txt)；域名仍走通用规则。
+- 网易云音乐、游戏不再参与默认配置；保留可选 SKK / Dler 及 games / games@cn 域名规则，删除无持续更新来源的 games@ip。
+- 新的精简规则、Telegram IP 和更新后的 Download 在默认模板使用 YAML Provider；原工作流继续构建 MRS、SRS。YouTube / GitHub 使用对应出口查询 DNS；地区可达性和共享依赖仍需实际客户端验证。
 
 ## 本地生成
 

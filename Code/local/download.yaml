@@ -2,3 +2,5 @@ payload:
   - debian.griffo.io
   # GitHub Release asset uploads.
   - uploads.github.com
+  # GitHub release downloads.
+  - github-releases.githubusercontent.com

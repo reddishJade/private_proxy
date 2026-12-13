@@ -8,45 +8,31 @@
       format: yaml
       behavior: domain
 
-- path: output/apple@cn.yaml
-  format: yaml
-  behavior: domain
-  upstream:
-    DustinWin_apple_cn:
-      type: http
-      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/apple-cn.list"
-      format: text
-      behavior: domain
-    skk_apple_cn:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt"
-      format: txt
-      behavior: classical
-
 - path: output/apple.yaml
   format: yaml
   behavior: domain
   upstream:
-    bett_apple:
-      type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/apple.yaml"
+    local_apple:
+      type: file
+      path: "local/apple.yaml"
       format: yaml
       behavior: domain
-    # skk_apple_services:
-    #   type: http
-    #   url: "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt"
-    #   format: txt
-    #   behavior: classical
-    # skk_apple_cdn:
-    #   type: http
-    #   url: "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt"
-    #   format: txt
-    #   behavior: domain
-    # ACL4SSR_apple:
-    #   type: http
-    #   url: "https://gh-proxy.com/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list"
-    #   format: txt
-    #   behavior: classical
+
+- path: output/applications.yaml
+  format: yaml
+  behavior: classical
+  include_rule_types: [PROCESS-NAME, PROCESS-PATH, PROCESS-NAME-REGEX, PROCESS-PATH-REGEX]
+  upstream:
+    skk_direct:
+      type: http
+      url: "https://ruleset.skk.moe/Clash/non_ip/direct.txt"
+      format: txt
+      behavior: classical
+    DustinWin_applications:
+      type: http
+      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/applications.list"
+      format: text
+      behavior: classical
 
 - path: output/cdn.yaml
   format: yaml
@@ -93,22 +79,6 @@
     #   url: "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Special.yaml"
     #   format: yaml
     #   behavior: classical
-
-- path: output/applications.yaml
-  format: yaml
-  behavior: classical
-  include_rule_types: [PROCESS-NAME, PROCESS-PATH, PROCESS-NAME-REGEX, PROCESS-PATH-REGEX]
-  upstream:
-    skk_direct:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/non_ip/direct.txt"
-      format: txt
-      behavior: classical
-    DustinWin_applications:
-      type: http
-      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/applications.list"
-      format: text
-      behavior: classical
 
 - path: output/domestic.yaml
   format: yaml
@@ -193,6 +163,16 @@
       format: yaml
       behavior: domain
 
+- path: output/games.yaml
+  format: yaml
+  behavior: domain
+  upstream:
+    DustinWin_games:
+      type: http
+      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games.list"
+      format: text
+      behavior: domain
+
 - path: output/games@cn.yaml
   format: yaml
   behavior: domain
@@ -208,23 +188,33 @@
       format: yaml
       behavior: domain
 
-- path: output/games.yaml
+- path: output/github.yaml
   format: yaml
   behavior: domain
   upstream:
-    DustinWin_games:
-      type: http
-      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games.list"
-      format: text
+    local_github:
+      type: file
+      path: "local/github.yaml"
+      format: yaml
       behavior: domain
 
 - path: output/google.yaml
   format: yaml
   behavior: domain
   upstream:
-    bett_google:
-      type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/google.yaml"
+    local_google:
+      type: file
+      path: "local/google.yaml"
+      format: yaml
+      behavior: domain
+
+- path: output/google@cn.yaml
+  format: yaml
+  behavior: domain
+  upstream:
+    local_google_cn:
+      type: file
+      path: "local/google@cn.yaml"
       format: yaml
       behavior: domain
 
@@ -232,35 +222,20 @@
   format: yaml
   behavior: domain
   upstream:
-    bett_microsoft:
-      type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/microsoft.yaml"
+    local_microsoft:
+      type: file
+      path: "local/microsoft.yaml"
       format: yaml
       behavior: domain
-    # skk_microsoft:
-    #   type: http
-    #   url: "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt"
-    #   format: txt
-    #   behavior: classical
-    # ACL4SSR_microsoft:
-    #   type: http
-    #   url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list"
-    #   format: txt
-    #   behavior: classical
 
 - path: output/microsoft@cn.yaml
   format: yaml
   behavior: domain
   upstream:
-    skk_microsoft_cdn:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt"
-      format: txt
-      behavior: classical
-    DustinWin_microsoft_cn:
-      type: http
-      url: "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/microsoft-cn.list"
-      format: text
+    local_microsoft_cn:
+      type: file
+      path: "local/microsoft@cn.yaml"
+      format: yaml
       behavior: domain
 
 - path: output/private.yaml
@@ -381,7 +356,6 @@
       format: txt
       behavior: classical
 
-
 - path: output/reject@ip.yaml
   format: yaml
   behavior: ipcidr
@@ -426,8 +400,18 @@
   format: yaml
   behavior: ipcidr
   upstream:
-    skk_telegram_ip:
+    telegram_official:
       type: http
-      url: "https://ruleset.skk.moe/Clash/ip/telegram.txt"
-      format: txt
+      url: "https://core.telegram.org/resources/cidr.txt"
+      format: text
       behavior: ipcidr
+
+- path: output/youtube.yaml
+  format: yaml
+  behavior: domain
+  upstream:
+    local_youtube:
+      type: file
+      path: "local/youtube.yaml"
+      format: yaml
+      behavior: domain

@@ -1,0 +1,28 @@
+# Core Google services, after AI/YouTube/Download; no public cloud tenant suffixes.
+payload:
+  - +.1e100.net
+  - +.c.gle
+  - +.g.co
+  - +.ggpht.com
+  - +.gmail.com
+  - +.goo.gl
+  - +.goog
+  - +.google
+  - +.google.ca
+  - +.google.co.jp
+  - +.google.co.uk
+  - +.google.com
+  - +.google.com.au
+  - +.google.com.hk
+  - +.google.com.tw
+  - +.google.de
+  - +.google.fr
+  - +.googleapis.com
+  - +.googlemail.com
+  - +.googleusercontent.com
+  - +.googlevideo.com
+  - +.gstatic.com
+  - +.gvt1.com
+  - +.gvt2.com
+  - +.gvt3.com
+  - +.recaptcha.net

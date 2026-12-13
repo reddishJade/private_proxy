@@ -14,23 +14,26 @@ classical: &mc
   behavior: classical
   interval: 43200
 
+yaml_domain: &yd
+  type: http
+  format: yaml
+  behavior: domain
+  interval: 43200
+yaml_ip: &yi
+  type: http
+  format: yaml
+  behavior: ipcidr
+  interval: 43200
+
 rule-providers:
   ai:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai.mrs
     path: ./rules/ai.mrs
   apple:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs
-    path: ./rules/apple.mrs
-  apple-services:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-apple_services.mrs
-    path: ./rules/apple-services.mrs
-  apple@cn:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple@cn.mrs
-    path: ./rules/apple@cn.mrs
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.yaml
+    path: ./rules/apple.yaml
   applications:
     <<: *mc
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/applications.yaml
@@ -60,9 +63,9 @@ rule-providers:
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/domestic@ip.mrs
     path: ./rules/domestic@ip.mrs
   download:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download.mrs
-    path: ./rules/download.mrs
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download.yaml
+    path: ./rules/download.yaml
   download@ip:
     <<: *mi
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/download@ip.mrs
@@ -71,42 +74,26 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/fakeip-filter.mrs
     path: ./rules/fakeip-filter.mrs
-  game:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games.mrs
-    path: ./rules/game.mrs
-  game@cn:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games@cn.mrs
-    path: ./rules/game@cn.mrs
-  game@ip:
-    <<: *mi
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/games@ip.mrs
-    path: ./rules/game@ip.mrs
+  github:
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/github.yaml
+    path: ./rules/github.yaml
   google:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.mrs
-    path: ./rules/google.mrs
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.yaml
+    path: ./rules/google.yaml
   google@cn:
-    <<: *md
-    url: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/google-cn.mrs
-    path: ./rules/google@cn.mrs
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google@cn.yaml
+    path: ./rules/google@cn.yaml
   microsoft:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft.mrs
-    path: ./rules/microsoft.mrs
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft.yaml
+    path: ./rules/microsoft.yaml
   microsoft@cn:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft@cn.mrs
-    path: ./rules/microsoft@cn.mrs
-  neteasemusic:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-neteasemusic.mrs
-    path: ./rules/neteasemusic.mrs
-  neteasemusic@ip:
-    <<: *mi
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-neteasemusic@ip.mrs
-    path: ./rules/neteasemusic@ip.mrs
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/microsoft@cn.yaml
+    path: ./rules/microsoft@cn.yaml
   private:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/private.mrs
@@ -119,22 +106,26 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/proxy.mrs
     path: ./rules/proxy.mrs
-  reject:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/reject.mrs
-    path: ./rules/reject.mrs
   reject-drop:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/skk-reject-drop.mrs
     path: ./rules/reject-drop.mrs
+  reject:
+    <<: *md
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/reject.mrs
+    path: ./rules/reject.mrs
   reject@ip:
     <<: *mi
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/reject@ip.mrs
     path: ./rules/reject@ip.mrs
   telegram@ip:
-    <<: *mi
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/telegram@ip.mrs
-    path: ./rules/telegram@ip.mrs
+    <<: *yi
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/telegram@ip.yaml
+    path: ./rules/telegram@ip.yaml
+  youtube:
+    <<: *yd
+    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/youtube.yaml
+    path: ./rules/youtube.yaml
 
 rules:
   # Protocol
@@ -159,26 +150,21 @@ rules:
   # Direct
   - RULE-SET,direct,DIRECT
 
-  # Domestic services
-  - RULE-SET,neteasemusic,DIRECT
-  - RULE-SET,apple@cn,DIRECT
+  # Special services
+  - RULE-SET,ai,AI
+  - RULE-SET,youtube,YouTube
+
+  # Explicit direct service exceptions
+  - RULE-SET,apple,DIRECT
   - RULE-SET,google@cn,DIRECT
   - RULE-SET,microsoft@cn,DIRECT
-  - RULE-SET,game@cn,DIRECT
 
-  # AI
-  - RULE-SET,ai,AI
-
-  # Apple services
-  - RULE-SET,apple-services,DIRECT
-
-  # Download & CDN
+  # Download before GitHub; dedicated GitHub before generic CDN
   - RULE-SET,download,CDN
+  - RULE-SET,github,GitHub
   - RULE-SET,cdn,CDN
 
   # Global services
-  - RULE-SET,game,Proxy
-  - RULE-SET,apple,Proxy
   - RULE-SET,google,Proxy
   - RULE-SET,microsoft,Proxy
 
@@ -193,8 +179,6 @@ rules:
   - RULE-SET,private@ip,DIRECT,no-resolve
   - RULE-SET,reject@ip,REJECT,no-resolve
   - RULE-SET,telegram@ip,CDN,no-resolve
-  - RULE-SET,game@ip,Proxy,no-resolve
-  - RULE-SET,neteasemusic@ip,DIRECT,no-resolve
   - RULE-SET,download@ip,CDN,no-resolve
   - RULE-SET,cdn@ip,CDN,no-resolve
   - RULE-SET,domestic@ip,DIRECT

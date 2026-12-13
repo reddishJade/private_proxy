@@ -1,0 +1,21 @@
+# Core Apple services; DIRECT by default. https://support.apple.com/en-us/101555
+payload:
+  - +.aaplimg.com
+  - +.apple-cloudkit.com
+  - +.apple-dns.net
+  - +.apple-mapkit.com
+  - +.apple.cn
+  - +.apple.co
+  - +.apple.com
+  - +.apple.com.cn
+  - +.apple.news
+  - +.appsto.re
+  - +.appstore.com
+  - +.cdn-apple.com
+  - +.icloud-content.com
+  - +.icloud.com
+  - +.icloud.com.cn
+  - +.itunes.com
+  - +.me.com
+  - +.mzstatic.com
+  - +.push-apple.com.akadns.net
