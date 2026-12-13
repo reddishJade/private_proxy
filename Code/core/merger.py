@@ -32,8 +32,8 @@ class RulesMerger:
         if not any(isinstance(r, str) and self.processor.clean_rule(r) for r in rules):
             raise ValueError(f"Empty rule source: {spec.path or spec.url}")
         result = self.processor.process_rules(rules, spec.behavior, target_behavior)
-        # SKK 和 Dler 将同一份 classical 源拆为域名和 IP，其中一侧可以为空。
-        if not result and not source.get("split_classical"):
+        # Split exports may have only one usable behavior. Required inputs stay strict.
+        if not result and not source.get("allow_empty_projection"):
             raise ValueError(f"No usable {target_behavior} rules: {spec.path or spec.url}")
         return result
 
@@ -53,7 +53,7 @@ class RulesMerger:
             rules = [r for r in rules if r.split(",", 1)[0].strip().upper() in allowed]
         excluded = set(config.get("exclude_rules", []))
         rules = self.processor.deduplicate_and_sort([r for r in rules if r not in excluded])
-        if not rules and not all(item.get("split_classical") for item in config["upstream"].values()):
+        if not rules and not all(item.get("allow_empty_projection") for item in config["upstream"].values()):
             raise ValueError(f"No matching rules for {path}")
         if config.get("format", "yaml").lower() in {"txt", "text", "list"}:
             body = "".join(r.rstrip() + "\n" for r in rules)

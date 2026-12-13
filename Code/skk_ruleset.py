@@ -102,7 +102,8 @@ def discover_clash_entries(index_html: str, index_url: str = DEFAULT_INDEX_URL) 
             continue
 
         name = _safe_name(Path(filename).stem)
-        if name.startswith("my_"):
+        # ASN-only rules cannot be exported as IP-CIDR.
+        if name.startswith("my_") or (category == 'ip' and name == 'telegram_asn'):
             continue
         file_format = "yaml" if suffix in {".yaml", ".yml"} else "txt"
         entries[(parts[0], category, name)] = CatalogEntry(
@@ -112,6 +113,17 @@ def discover_clash_entries(index_html: str, index_url: str = DEFAULT_INDEX_URL) 
             format=file_format,
         )
 
+    # These obsolete URLs return only a deprecation notice. Require the replacement.
+    merged_into = {
+        ('non_ip', 'apple_cdn'): ('domainset', 'apple_cdn'),
+        ('domainset', 'reject_sukka'): ('domainset', 'reject'),
+        ('non_ip', 'global_plus'): ('non_ip', 'global'),
+    }
+    for old, replacement in merged_into.items():
+        if ('Clash', *old) in entries:
+            if ('Clash', *replacement) not in entries:
+                raise ValueError(f'Missing replacement for {old}: {replacement}')
+            del entries[('Clash', *old)]
     return sorted(entries.values(), key=lambda item: (item.category, item.name))
 
 
@@ -127,7 +139,10 @@ def _source_config(entry: CatalogEntry, behavior: str) -> Dict[str, object]:
         "url": entry.url,
         "format": entry.format,
         "behavior": behavior,
-        "split_classical": behavior == "classical",
+        # Regional stream IP lists sometimes contain only the publisher marker.
+        "allow_empty_projection": behavior == "classical" or (
+            entry.category == "ip" and entry.name.startswith("stream_")
+        ),
     }
 
 

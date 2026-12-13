@@ -36,6 +36,14 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(yaml.safe_load((root / 'publish/out.yaml').read_bytes())['payload'],
                              ['example.com', 'example.org'])
 
+    def test_only_skip_deprecated_sukka_sources_with_replacements(self):
+        from skk_ruleset import discover_clash_entries
+        old = '<a href="/Clash/non_ip/apple_cdn.txt">old</a>'
+        new = '<a href="/Clash/domainset/apple_cdn.txt">new</a>'
+        with self.assertRaisesRegex(ValueError, 'Missing replacement'):
+            discover_clash_entries(old)
+        self.assertEqual(discover_clash_entries(old + new), discover_clash_entries(new))
+
     def test_blocking_boundaries(self):
         config = yaml.safe_load(mrs.TEMPLATES[1].read_bytes())
         rules = config['rules']
