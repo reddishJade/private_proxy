@@ -121,12 +121,13 @@ def _fetch_index(url: str) -> str:
     return response.text
 
 
-def _source_config(entry: CatalogEntry, behavior: str) -> Dict[str, str]:
+def _source_config(entry: CatalogEntry, behavior: str) -> Dict[str, object]:
     return {
         "type": "http",
         "url": entry.url,
         "format": entry.format,
         "behavior": behavior,
+        "split_classical": behavior == "classical",
     }
 
 
@@ -162,7 +163,7 @@ def build_merger_config(
             if not sources:
                 continue
 
-            upstream: Dict[str, Dict[str, str]] = {}
+            upstream: Dict[str, Dict[str, object]] = {}
             for index, (entry, source_behavior) in enumerate(sources):
                 source_key = f"{entry.category}_{entry.name}_{index}"
                 upstream[source_key] = _source_config(entry, source_behavior)

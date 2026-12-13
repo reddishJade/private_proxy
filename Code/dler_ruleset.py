@@ -117,6 +117,7 @@ def build_merger_config(
             "url": entry.url,
             "format": "yaml",
             "behavior": "classical",
+            "split_classical": True,
         }
 
         for target_behavior in ("domain", "ipcidr"):

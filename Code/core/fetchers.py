@@ -42,7 +42,7 @@ class RuleFetcher:
             return self._fetch_http_rules(source.url, source.format)
         elif source.type == "file":
             return self._read_local_rules(source.path, source.format)
-        return []
+        raise ValueError(f"Unsupported source type: {source.type}")
 
     def _fetch_http_rules(self, url: str, file_format: str) -> List[str]:
         """
@@ -134,20 +134,11 @@ class RuleFetcher:
         Returns:
             List[str]: 解析后的规则列表
         """
-        try:
-            data = yaml.safe_load(content)
-            if isinstance(data, dict) and "payload" in data:
-                return data["payload"] if isinstance(data["payload"], list) else []
-            elif isinstance(data, list):
-                return data
-            else:
-                self.logger.warning("YAML格式不正确，回退到文本处理: %s", url)
-                return content.splitlines()
-        except yaml.YAMLError as e:
-            self.logger.warning(
-                "YAML解析失败，回退到文本处理: %s, 错误: %s", url, str(e)
-            )
-            return content.splitlines()
+        data = yaml.safe_load(content)
+        rules = data.get("payload") if isinstance(data, dict) else data
+        if not isinstance(rules, list) or not rules:
+            raise ValueError(f"Missing or empty YAML rule list: {url}")
+        return rules
 
     def _read_local_rules(self, path: str, file_format: str) -> List[str]:
         """
@@ -170,8 +161,7 @@ class RuleFetcher:
                     return content.splitlines()
 
         except (IOError, OSError, yaml.YAMLError, UnicodeDecodeError) as e:
-            self.logger.error("读取本地规则失败 %s: %s", path, str(e))
-            return []
+            raise RuntimeError(f"读取本地规则失败: {path}") from e
 
     def _is_local_yaml_format(self, file_format: str, path: str) -> bool:
         """
