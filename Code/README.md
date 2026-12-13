@@ -12,11 +12,11 @@
 | 默认策略顺序 | [Mihomo/Rule.yaml](../Mihomo/Rule.yaml) 和 [完整模板](../Mihomo/Full_Config/mihomo.yaml) |
 | DNS、Sniffer、TUN 与策略组 | [完整模板](../Mihomo/Full_Config/mihomo.yaml) |
 
-不要直接维护 `Mihomo/Provider` 和 `SingBox` 下的生成文件，它们会被自动构建覆盖。修改本地规则时记录业务用途和来源；不要因为某域名属于某家公司便将其纳入专项规则。
+在 `local/` 或 `config.yaml` 修改规则，构建程序会更新 `Mihomo/Provider` 和 `SingBox` 下的文件。新增域名时记录用途与来源。
 
 ## 本地构建
 
-需要 Python 3.10+、Git，以及可运行仓库内 Linux 工具二进制的 Linux / WSL 环境。以下命令从仓库根目录运行，建议在独立工作区构建。
+环境：Python 3.10+、Git、Linux 或 WSL（运行仓库内的二进制工具）。从仓库根目录执行：
 
 ```sh
 python3 -m venv .venv
@@ -43,7 +43,7 @@ python Code/singbox_converter.py Mihomo/Provider/proxy.yaml SingBox/Source/proxy
 .github/bin/sing-box rule-set compile --output SingBox/RuleSet/proxy.srs SingBox/Source/proxy.json
 ```
 
-全量 sing-box 构建由 [update-rules.yml](../.github/workflows/update-rules.yml) 执行，遍历主配置目标，但不转换 `applications`。独立 SKK、Dler 导出不包含在此转换范围内。
+[update-rules.yml](../.github/workflows/update-rules.yml) 批量转换 `config.yaml` 中除 `applications` 外的主规则。
 
 ## 配置格式
 
@@ -73,15 +73,14 @@ config.yaml + local/ + HTTP 上游
   → singbox_converter.py + sing-box → JSON / SRS
 ```
 
-主规则必选输入缺失、读取或解析失败、意外为空时终止构建，不以其他来源非空为理由继续发布。SKK、Dler 的独立拆分允许合法的空半边，并处理明确有替代来源的废弃列表。classical 转 domain 或 ipcidr 无法保留所有语义，不能用转换前的条目数推定覆盖能力。
+主规则逐个检查必选输入，缺失、读取或解析失败、意外为空时终止构建。SKK、Dler 的独立导出允许域名或 IP 拆分为空，并检查废弃列表的替代来源。classical 转换时只保留目标类型支持的规则。
 
-MRS 按 behavior 编译：domain/ipcidr 使用二进制；classical 保留 YAML。转换器校验两个模板的路由及 Provider 映射、类型、格式、URL、缓存路径和产物存在性，不再自动改写模板。
+MRS 按 behavior 编译：domain/ipcidr 使用 MRS，classical 保留 YAML。转换器只读校验两份模板的路由、Provider 映射、类型、格式、URL、缓存路径和生成文件。
 
-[GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。构建、单元测试与内核配置检查通过后，使用普通 Git 提交发布变化的生成物，不强制推送。
+[GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。构建、单元测试与内核配置检查通过后，将变化的生成物提交至 main。
 
 Anywhere 有独立的[构建与发布流程](../.github/workflows/anywhere.yml)，读取仓库 SKK YAML 快照，生成至 `anywhere-published` 分支。
 
 ## 回归验收
 
-新增或修改规则时检查域名后缀、首匹配、DNS 策略顺序，以及目标是否落到预期组。构建通过只证明文件与配置满足相应检查，不证明账号业务、媒体或实时连接可用。
-
+修改路由时检查域名后缀、首匹配、DNS 策略顺序和实际出口。在隔离实例使用真实节点测试受影响的业务，再更新日常配置。
