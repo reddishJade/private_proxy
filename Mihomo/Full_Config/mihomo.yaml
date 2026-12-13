@@ -46,7 +46,6 @@ dns:
     - RULE-SET,fakeip-filter,real-ip
     - RULE-SET,direct,real-ip
 
-    - RULE-SET,ai@cn,real-ip
     - RULE-SET,neteasemusic,real-ip
     - RULE-SET,apple@cn,real-ip
     - RULE-SET,google@cn,real-ip
@@ -81,7 +80,7 @@ dns:
     "rule-set:reject": [rcode://success]
     "rule-set:direct": *domestic_dns
 
-    "rule-set:ai@cn,neteasemusic,apple@cn,google@cn,microsoft@cn,game@cn": *domestic_dns
+    "rule-set:neteasemusic,apple@cn,google@cn,microsoft@cn,game@cn": *domestic_dns
     "rule-set:ai": *foreign_dns
     "rule-set:apple-services": *domestic_dns
     "rule-set:download,cdn,game,apple,google,microsoft": *foreign_dns
@@ -161,10 +160,6 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai.mrs
     path: ./rules/ai.mrs
-  ai@cn:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/ai@cn.mrs
-    path: ./rules/ai@cn.mrs
   apple:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/apple.mrs
@@ -306,7 +301,6 @@ rules:
   - RULE-SET,direct,DIRECT
 
   # Domestic services
-  - RULE-SET,ai@cn,DIRECT
   - RULE-SET,neteasemusic,DIRECT
   - RULE-SET,apple@cn,DIRECT
   - RULE-SET,google@cn,DIRECT
