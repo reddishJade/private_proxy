@@ -150,7 +150,7 @@ rules:
 - GitHub Releases、codeload、对象下载和 GHCR 优先按 Download 走 CDN；网页、API 与 Git 走 GitHub。同域 HTTPS 路径无法区分，git clone 不保证与网页分流。
 - Telegram IP 自动同步 [官方 CIDR](https://core.telegram.org/resources/cidr.txt)；域名仍走通用规则。
 - 网易云音乐、游戏不再参与默认配置；保留可选 SKK / Dler 及 games / games@cn 域名规则，删除无持续更新来源的 games@ip。
-- 新的精简规则、Telegram IP 和更新后的 Download 在默认模板使用 YAML Provider；原工作流继续构建 MRS、SRS。YouTube / GitHub 使用对应出口查询 DNS；地区可达性和共享依赖仍需实际客户端验证。
+- 默认模板统一使用 MRS 域名/IP Provider，仅 classical 使用 YAML；首次迁移在工作流成功生成所有 MRS 后自动切换，避免发布不存在的二进制链接。YouTube / GitHub 使用对应出口查询 DNS；地区可达性和共享依赖仍需实际客户端验证。
 
 ## 本地生成
 
@@ -198,10 +198,10 @@ MRS 和 SRS 属于客户端使用的二进制格式。本地生成时请使用�
 
 `.github/workflows/update-rules.yml`：
 
-- 每 12 小时运行一次（UTC 00:00 与 12:00，即北京时间 08:00 与 20:00）。
+- 每 12 小时运行一次（UTC 00:00 与 12:00，即北京时间 08:00 与 20:00）；本地规则、合并配置或 MRS 构建流程变更时也自动构建。
 - 同步多个公开上游规则源。
 - 合并并校验 Mihomo YAML 规则。
-- 使用 Mihomo 转换生成对应的 MRS 文件。
+- 根据 Provider 的 behavior 使用 Mihomo 生成 domain/ipcidr MRS；classical 保留 YAML，并清理其遗留 MRS。
 - 只有规则发生变化时才提交更新。
 
 主要上游包括：
