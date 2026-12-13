@@ -142,7 +142,8 @@ rules:
   # Direct
   - RULE-SET,direct,DIRECT
 
-  # Special services
+  # Keep installer traffic off the AI exit without moving shared storage rules.
+  - DOMAIN,downloads.claude.ai,CDN
   - RULE-SET,ai,AI
   - RULE-SET,youtube,YouTube
 

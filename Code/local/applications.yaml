@@ -1,0 +1,3 @@
+# LAN transfers only. The merger also emits the Windows .exe variant.
+payload:
+  - PROCESS-NAME,LocalSend

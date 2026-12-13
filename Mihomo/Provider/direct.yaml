@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-13 14:15:54（北京时间）
-# 规则数量: 183
+# 更新时间: 2026-12-13 14:54:01（北京时间）
+# 规则数量: 174
 payload:
   - DOMAIN,127.skk.moe
   - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -20,15 +20,6 @@ payload:
   - DOMAIN,router.asus.com
   - DOMAIN,setmeup.arubanetworks.com
   - DOMAIN,unifi
-  - DOMAIN-KEYWORD,cnki.net
-  - DOMAIN-KEYWORD,deepdyve
-  - DOMAIN-KEYWORD,els-cdn
-  - DOMAIN-KEYWORD,elsevier
-  - DOMAIN-KEYWORD,pkulaw
-  - DOMAIN-KEYWORD,readcube
-  - DOMAIN-KEYWORD,sciencedirect
-  - DOMAIN-KEYWORD,wanfangdata
-  - DOMAIN-KEYWORD,westlawchina
   - DOMAIN-SUFFIX,10.in-addr.arpa
   - DOMAIN-SUFFIX,16.172.in-addr.arpa
   - DOMAIN-SUFFIX,168.192.in-addr.arpa

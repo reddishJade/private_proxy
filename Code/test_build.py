@@ -56,6 +56,27 @@ class BuildTests(unittest.TestCase):
                 for i in range(len(labels)):
                     self.assertNotIn('+.' + '.'.join(labels[i:]), blocked)
 
+    def test_business_routes(self):
+        config = yaml.safe_load(mrs.TEMPLATES[1].read_bytes())
+        rules = config['rules']
+        self.assertLess(rules.index('DOMAIN,downloads.claude.ai,CDN'), rules.index('RULE-SET,ai,AI'))
+        self.assertLess(rules.index('RULE-SET,download,CDN'), rules.index('RULE-SET,github,GitHub'))
+        policy = config['dns']['nameserver-policy']
+        self.assertTrue(all(url.endswith('#AI') for url in policy['rule-set:ai']))
+        self.assertLess(list(policy).index('downloads.claude.ai'), list(policy).index('rule-set:ai'))
+
+        def payload(name):
+            return set(yaml.safe_load((mrs.PROVIDERS / f'{name}.yaml').read_bytes())['payload'])
+
+        downloads = payload('download')
+        self.assertTrue({'release-assets.githubusercontent.com', 'codeload.github.com',
+                         'objects.githubusercontent.com', 'downloads.claude.ai'} <= downloads)
+        self.assertFalse({'uploads.github.com', '+.uploads.github.com', '+.github.com'} & downloads)
+        self.assertIn('businessaicode.googleapis.com', payload('ai'))
+        self.assertTrue({'+.apzones.com', '+.apple-livephotoskit.com'} <= payload('apple'))
+        self.assertTrue(all(r.startswith(('DOMAIN,', 'DOMAIN-SUFFIX,')) for r in payload('direct')))
+        self.assertEqual(payload('applications'), {'PROCESS-NAME,LocalSend', 'PROCESS-NAME,LocalSend.exe'})
+
     def test_templates_are_read_only_and_check_behavior(self):
         behaviors = mrs.provider_behaviors()
         before = [path.read_bytes() for path in mrs.TEMPLATES]

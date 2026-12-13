@@ -61,6 +61,11 @@ payload:
   - antigravity.static.usercontent.goog
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  # Antigravity enterprise orchestration and sign-in.
+  - businessaicode.googleapis.com
+  - businessaicode.us.rep.googleapis.com
+  - businessaicode.eu.rep.googleapis.com
+  - businessaicode.mtls.googleapis.com
   - +.cloudcode-pa.googleapis.com
   - daily-cloudcode-pa.googleapis.com
   - daily-cloudcode-pa.sandbox.googleapis.com

@@ -21,17 +21,12 @@
 - path: output/applications.yaml
   format: yaml
   behavior: classical
-  include_rule_types: [PROCESS-NAME, PROCESS-PATH, PROCESS-NAME-REGEX, PROCESS-PATH-REGEX]
+  include_rule_types: [PROCESS-NAME]
   upstream:
-    skk_direct:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/non_ip/direct.txt"
-      format: txt
-      behavior: classical
-    DustinWin_applications:
-      type: http
-      url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/applications.list"
-      format: text
+    local_applications:
+      type: file
+      path: local/applications.yaml
+      format: yaml
       behavior: classical
 
 - path: output/cdn.yaml
@@ -67,7 +62,7 @@
 - path: output/direct.yaml
   format: yaml
   behavior: classical
-  include_rule_types: [DOMAIN, DOMAIN-SUFFIX, DOMAIN-KEYWORD, DOMAIN-WILDCARD, DOMAIN-REGEX]
+  include_rule_types: [DOMAIN, DOMAIN-SUFFIX]
   upstream:
     skk_direct:
       type: http
@@ -126,6 +121,7 @@
 - path: output/download.yaml
   format: yaml
   behavior: domain
+  exclude_rules: [uploads.github.com, '+.uploads.github.com']
   upstream:
     skk_download_domainset:
       type: http

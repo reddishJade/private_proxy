@@ -88,8 +88,8 @@ rules:
 | `ai` | 本仓库维护的五家在线 AI 服务；国内 AI 由通用分流规则处理 |
 | `apple` | 自维护核心 Apple 服务，默认直连 |
 | `cdn` / `cdn@ip` | CDN 域名与 IP-CIDR |
-| `direct` | 明确直连的域名规则（classical YAML，含域名关键词） |
-| `applications` | 下载器、代理工具等应用的进程直连规则（classical YAML，仅用于连接分流） |
+| `direct` | 精确域名和域名后缀，不接受上游关键词 |
+| `applications` | 仅保留 LocalSend 和 Windows 同名进程，在通用域名与 IP 拒绝后匹配 |
 | `domestic` / `domestic@ip` | 国内域名与 IP-CIDR |
 | `download` / `download@ip` | 下载相关服务与地址 |
 | `games` / `games@cn` | 可选上游游戏分类，不用于默认模板 |
@@ -143,11 +143,13 @@ rules:
 
 ## 按用途分流
 
-`Code/local/` 中的 AI、YouTube、GitHub、Apple、Google、Microsoft 规则是自主维护的服务级规则；不再自动合并这些分类的厂商品牌大合集。默认路由：Reject / Direct → AI / YouTube → Apple 与明确国内服务 → Download → GitHub → CDN → Google / Microsoft → Applications → Proxy / Domestic → IP → Final。
+域名分流依次检查拒绝与直连规则、专属服务、下载、GitHub、CDN、Google 和 Microsoft，最后检查通用代理与国内规则。`downloads.claude.ai` 单独走 CDN，Claude 登录和 API 保持 AI 出口。AI、YouTube 和 GitHub 分别用对应组查询 DNS。保留 `nameserver-policy` 顺序，避免宽规则先命中。
+
+已知目标地址在任何放行前检查 `reject@ip`，不触发 DNS。完整模板对这些地址跳过嗅探。只有未分类目标才在 IP 阶段解析并再次检查拒绝，之后才允许私网和 LocalSend 直连。已按域名交给远端代理解析的连接不受本地最终地址检查。单独使用规则片段时，需自行同步完整模板的嗅探配置。
 
 - Apple 核心服务默认直连；地区限定服务未自动添加例外。Apple Intelligence 不属于 AI 组。
 - Google 默认代理，FCM 和明确中国地区服务直连；Chrome 等下载走 CDN。Microsoft 更新与明确国内服务直连，其余核心服务走 Proxy；公共云租户不按厂商整段收录。
-- GitHub Releases、codeload、对象下载和 GHCR 优先按 Download 走 CDN；网页、API 与 Git 走 GitHub。同域 HTTPS 路径无法区分，git clone 不保证与网页分流。
+- GitHub Release 资源下载、codeload、对象下载和 GHCR 走 CDN。网页、API、`uploads.github.com` 和 Git 走 GitHub。同域 HTTPS 路径无法区分，git clone 可能与网页共用出口。
 - Telegram IP 自动同步 [官方 CIDR](https://core.telegram.org/resources/cidr.txt)；域名仍走通用规则。
 - 网易云音乐、游戏不再参与默认配置；保留可选 SKK / Dler 及 games / games@cn 域名规则，删除无持续更新来源的 games@ip。
 - 默认模板使用 MRS 域名和 IP 规则，classical 保留 YAML。构建只读校验两份模板的路由顺序、行为类型、格式、链接和缓存路径。模板不一致会中止发布。

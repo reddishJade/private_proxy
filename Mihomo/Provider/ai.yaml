@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-13 14:15:53（北京时间）
-# 规则数量: 82
+# 更新时间: 2026-12-13 14:54:01（北京时间）
+# 规则数量: 86
 payload:
   - +.ai.studio
   - +.aistudio.google.com
@@ -64,6 +64,10 @@ payload:
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
+  - businessaicode.eu.rep.googleapis.com
+  - businessaicode.googleapis.com
+  - businessaicode.mtls.googleapis.com
+  - businessaicode.us.rep.googleapis.com
   - cdn.openaimerge.com
   - cloudaicompanion.googleapis.com
   - daily-cloudcode-pa.googleapis.com

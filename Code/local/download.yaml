@@ -1,6 +1,8 @@
 payload:
   - debian.griffo.io
-  # GitHub Release asset uploads.
-  - uploads.github.com
-  # GitHub release downloads.
+  - downloads.claude.ai
+  # Pin the download hosts separately from authenticated uploads.
+  - release-assets.githubusercontent.com
+  - objects.githubusercontent.com
+  - codeload.github.com
   - github-releases.githubusercontent.com
