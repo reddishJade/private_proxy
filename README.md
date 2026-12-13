@@ -85,7 +85,7 @@ rules:
 
 | 名称 | 用途 |
 | --- | --- |
-| `ai` / `ai@cn` | `ai` 为本仓库维护的五家在线 AI 服务；`@cn` 保留原有国内直连规则 |
+| `ai` | 本仓库维护的五家在线 AI 服务；国内 AI 由通用分流规则处理 |
 | `apple` / `apple@cn` | Apple 服务 |
 | `cdn` / `cdn@ip` | CDN 域名与 IP-CIDR |
 | `direct` | 明确直连的域名规则（classical YAML，含域名关键词） |
