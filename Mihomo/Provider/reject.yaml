@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-13 14:16:03（北京时间）
-# 规则数量: 160189
+# 更新时间: 2026-12-13 14:52:08（北京时间）
+# 规则数量: 160185
 payload:
   - +.0.avmarket.rs
   - +.0.myikas.com
@@ -159645,9 +159645,6 @@ payload:
   - sa.holopin.io
   - saad.ms.zhangyue.net
   - saas.hpplay.cn
-  - safebrowsing.googleapis-cn.com
-  - safebrowsing.googleapis.com
-  - safebrowsing.urlsec.qq.com
   - samsung-com.112.2o7.net
   - samsung-klimatyzacja.pl
   - samsung3.solution.weborama.fr
@@ -159930,7 +159927,6 @@ payload:
   - tob-cms.bj.bcebos.com
   - tobapplog.ctobsnssdk.com
   - toblog.ctobsnssdk.com
-  - token.safebrowsing.apple
   - tongji.0571ai.cn
   - tongji.linezing.com
   - toolbar.msn.com

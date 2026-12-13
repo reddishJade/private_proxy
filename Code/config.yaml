@@ -289,6 +289,12 @@
 - path: output/reject.yaml
   format: yaml
   behavior: domain
+  # Exclude security checks from tracking lists without allowing their parent domains.
+  exclude_rules:
+    - safebrowsing.googleapis.com
+    - safebrowsing.googleapis-cn.com
+    - token.safebrowsing.apple
+    - safebrowsing.urlsec.qq.com
   upstream:
     skk_reject_domainset:
       type: http

@@ -51,7 +51,8 @@ class RulesMerger:
                 raise ValueError("include_rule_types requires classical behavior")
             allowed = {kind.upper() for kind in include}
             rules = [r for r in rules if r.split(",", 1)[0].strip().upper() in allowed]
-        rules = self.processor.deduplicate_and_sort(rules)
+        excluded = set(config.get("exclude_rules", []))
+        rules = self.processor.deduplicate_and_sort([r for r in rules if r not in excluded])
         if not rules and not all(item.get("split_classical") for item in config["upstream"].values()):
             raise ValueError(f"No matching rules for {path}")
         if config.get("format", "yaml").lower() in {"txt", "text", "list"}:

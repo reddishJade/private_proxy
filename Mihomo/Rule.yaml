@@ -128,6 +128,9 @@ rules:
   - IP-CIDR6,::1/128,REJECT,no-resolve
   - IP-CIDR6,::/128,REJECT,no-resolve
 
+  # Check available addresses before any allow rule, without triggering DNS.
+  - RULE-SET,reject@ip,REJECT,no-resolve
+
   # Network
   - AND,((RULE-SET,connectivity-check),(DST-PORT,80)),DIRECT
   - RULE-SET,private,DIRECT
@@ -157,16 +160,14 @@ rules:
   - RULE-SET,google,Proxy
   - RULE-SET,microsoft,Proxy
 
-  # Applications
-  - RULE-SET,applications,DIRECT
-
   # General domains
   - RULE-SET,proxy,Proxy
   - RULE-SET,domestic,DIRECT
 
-  # IP
+  # Resolve only unclassified destinations, then check before allowing them.
+  - RULE-SET,reject@ip,REJECT
   - RULE-SET,private@ip,DIRECT,no-resolve
-  - RULE-SET,reject@ip,REJECT,no-resolve
+  - RULE-SET,applications,DIRECT
   - RULE-SET,telegram@ip,CDN,no-resolve
   - RULE-SET,download@ip,CDN,no-resolve
   - RULE-SET,cdn@ip,CDN,no-resolve

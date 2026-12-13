@@ -36,6 +36,26 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(yaml.safe_load((root / 'publish/out.yaml').read_bytes())['payload'],
                              ['example.com', 'example.org'])
 
+    def test_blocking_boundaries(self):
+        config = yaml.safe_load(mrs.TEMPLATES[1].read_bytes())
+        rules = config['rules']
+        early = rules.index('RULE-SET,reject@ip,REJECT,no-resolve')
+        late = rules.index('RULE-SET,reject@ip,REJECT')
+        self.assertTrue(all('REJECT' in rule for rule in rules[:early]))
+        self.assertLess(rules.index('RULE-SET,domestic,DIRECT'), late)
+        self.assertLess(late, rules.index('RULE-SET,private@ip,DIRECT,no-resolve'))
+        self.assertLess(late, rules.index('RULE-SET,applications,DIRECT'))
+        self.assertIn('rule-set:reject@ip', config['sniffer']['skip-dst-address'])
+        hosts = ['safebrowsing.googleapis.com', 'safebrowsing.googleapis-cn.com',
+                 'token.safebrowsing.apple', 'safebrowsing.urlsec.qq.com']
+        for name in ('reject', 'skk-reject-drop'):
+            blocked = set(yaml.safe_load((mrs.PROVIDERS / f'{name}.yaml').read_bytes())['payload'])
+            for host in hosts:
+                self.assertNotIn(host, blocked)
+                labels = host.split('.')
+                for i in range(len(labels)):
+                    self.assertNotIn('+.' + '.'.join(labels[i:]), blocked)
+
     def test_templates_are_read_only_and_check_behavior(self):
         behaviors = mrs.provider_behaviors()
         before = [path.read_bytes() for path in mrs.TEMPLATES]
