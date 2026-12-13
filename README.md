@@ -143,6 +143,7 @@ rules:
 
 ## 按用途分流
 
+
 域名分流依次检查拒绝与直连规则、专属服务、下载、GitHub、CDN、Google 和 Microsoft，最后检查通用代理与国内规则。`downloads.claude.ai` 单独走 CDN，Claude 登录和 API 保持 AI 出口。AI、YouTube 和 GitHub 分别用对应组查询 DNS。保留 `nameserver-policy` 顺序，避免宽规则先命中。
 
 已知目标地址在任何放行前检查 `reject@ip`，不触发 DNS。完整模板对这些地址跳过嗅探。只有未分类目标才在 IP 阶段解析并再次检查拒绝，之后才允许私网和 LocalSend 直连。已按域名交给远端代理解析的连接不受本地最终地址检查。单独使用规则片段时，需自行同步完整模板的嗅探配置。
