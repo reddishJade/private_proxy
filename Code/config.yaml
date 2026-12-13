@@ -1,13 +1,3 @@
-- path: output/ai@cn.yaml
-  format: yaml
-  behavior: domain
-  upstream:
-    bett_category_ai_cn:
-      type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/category-ai-cn.yaml"
-      format: yaml
-      behavior: domain
-
 - path: output/ai.yaml
   format: yaml
   behavior: domain
