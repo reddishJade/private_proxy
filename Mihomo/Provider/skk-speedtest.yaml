@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-13 14:16:38（北京时间）
-# 规则数量: 3561
+# 更新时间: 2026-12-13 23:45:30（北京时间）
+# 规则数量: 3562
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -1473,6 +1473,7 @@ payload:
   - speedtest.3s-labo.com
   - speedtest.3wave.net
   - speedtest.45networks.ca
+  - speedtest.4all.it
   - speedtest.4isp.it
   - speedtest.4qh.de
   - speedtest.58243.as
