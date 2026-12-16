@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-15 17:00:01（北京时间）
-# 规则数量: 3562
+# 更新时间: 2026-12-16 13:17:37（北京时间）
+# 规则数量: 3563
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -1733,6 +1733,7 @@ payload:
   - speedtest.dreamnetgigafiber.com
   - speedtest.drei.at
   - speedtest.drie-host.nl
+  - speedtest.dropmail.icu
   - speedtest.drw2.launtel.net.au
   - speedtest.dscw.fr
   - speedtest.dsgroupmedia.com
