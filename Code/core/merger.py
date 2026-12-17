@@ -30,6 +30,8 @@ class RulesMerger:
         )
         rules = self.fetcher.fetch_rules(spec)
         if not any(isinstance(r, str) and self.processor.clean_rule(r) for r in rules):
+            if source.get("allow_empty_projection"):
+                return []
             raise ValueError(f"Empty rule source: {spec.path or spec.url}")
         result = self.processor.process_rules(rules, spec.behavior, target_behavior)
         # Split exports may have only one usable behavior. Required inputs stay strict.
