@@ -1,7 +1,7 @@
 # NAME: LAN
 # DESCRIPTION: Sukka lan
 # RULES: 60
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan.yaml); accepted=49; widened=11; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan.yaml); accepted=49; widened=11; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-lan@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; marker=0
 name = LAN
 

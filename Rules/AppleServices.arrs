@@ -1,7 +1,7 @@
 # NAME: AppleServices
 # DESCRIPTION: Sukka apple_services
 # RULES: 26
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml); accepted=16; widened=0; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml); accepted=16; widened=0; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml); accepted=10; widened=0; exact skipped=0; unsupported=0; marker=0
 name = AppleServices
 

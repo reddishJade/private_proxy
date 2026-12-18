@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # DESCRIPTION: Sukka domestic
 # RULES: 876
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=874; widened=29; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=874; widened=29; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaDomain
 

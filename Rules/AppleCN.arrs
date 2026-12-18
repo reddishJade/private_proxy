@@ -1,7 +1,7 @@
 # NAME: AppleCN
 # DESCRIPTION: Sukka apple_cn
 # RULES: 9
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cn.yaml); accepted=9; widened=3; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cn.yaml); accepted=9; widened=3; exact skipped=0; unsupported=0; marker=0
 name = AppleCN
 
 2, api.smoot.apple.cn

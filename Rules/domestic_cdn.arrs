@@ -1,7 +1,7 @@
 # NAME: domestic_cdn
 # DESCRIPTION: Sukka domestic_cdn
 # RULES: 45
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=45; widened=19; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=45; widened=19; exact skipped=0; unsupported=0; marker=0
 name = domestic_cdn
 
 2, 360buyimg.com

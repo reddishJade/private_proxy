@@ -1,7 +1,7 @@
 # NAME: AppleCDN
 # DESCRIPTION: Sukka apple_cdn
 # RULES: 159
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cdn.yaml); accepted=159; widened=0; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_cdn.yaml); accepted=159; widened=0; exact skipped=0; unsupported=0; marker=0
 name = AppleCDN
 
 2, a1.mzstatic.com

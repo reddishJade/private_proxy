@@ -1,7 +1,7 @@
 # NAME: MicrosoftServices
 # DESCRIPTION: Sukka microsoft
 # RULES: 80
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft.yaml); accepted=80; widened=0; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-microsoft.yaml); accepted=80; widened=0; exact skipped=0; unsupported=0; marker=0
 name = MicrosoftServices
 
 2, aadrm.com

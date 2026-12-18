@@ -1,7 +1,7 @@
 # NAME: direct
 # DESCRIPTION: Sukka direct
 # RULES: 164
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-direct.yaml); accepted=164; widened=17; exact skipped=0; unsupported=9; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-direct.yaml); accepted=164; widened=17; exact skipped=0; unsupported=9; marker=0
 name = direct
 
 2, 10.in-addr.arpa

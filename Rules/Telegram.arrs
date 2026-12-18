@@ -1,8 +1,8 @@
 # NAME: Telegram
 # DESCRIPTION: Sukka telegram
-# RULES: 28
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; marker=1
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram@ip.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; marker=0
+# RULES: 27
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-telegram@ip.yaml); accepted=13; widened=0; exact skipped=0; unsupported=0; marker=0
 name = Telegram
 
 0, 149.154.160.0/20
@@ -15,8 +15,7 @@ name = Telegram
 0, 91.108.8.0/21
 0, 95.161.64.0/20
 1, 2001:67c:4e8::/48
-1, 2001:b28:f23c::/48
-1, 2001:b28:f23d::/48
+1, 2001:b28:f23c::/47
 1, 2001:b28:f23f::/48
 1, 2a0a:f280::/32
 2, cdn-telegram.org

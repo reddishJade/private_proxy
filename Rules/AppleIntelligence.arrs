@@ -1,7 +1,7 @@
 # NAME: AppleIntelligence
 # DESCRIPTION: Sukka apple_intelligence
 # RULES: 5
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_intelligence.yaml); accepted=5; widened=5; exact skipped=0; unsupported=0; marker=1
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_intelligence.yaml); accepted=5; widened=5; exact skipped=0; unsupported=0; marker=0
 name = AppleIntelligence
 
 2, apple-relay.apple.com

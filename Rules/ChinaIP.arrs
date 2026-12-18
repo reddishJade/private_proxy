@@ -1,8 +1,8 @@
 # NAME: ChinaIP
 # DESCRIPTION: Sukka china_ip
-# RULES: 5148
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3855; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml); accepted=1293; widened=0; exact skipped=0; unsupported=0; marker=0
+# RULES: 5146
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3854; widened=0; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml); accepted=1292; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaIP
 
 0, 1.1.8.0/24
@@ -101,9 +101,8 @@ name = ChinaIP
 0, 101.36.128.0/17
 0, 101.36.64.0/20
 0, 101.37.0.0/16
-0, 101.39.0.0/16
+0, 101.39.224.0/20
 0, 101.4.0.0/14
-0, 101.40.0.0/16
 0, 101.42.0.0/15
 0, 101.49.148.0/23
 0, 101.49.206.0/23
@@ -138,6 +137,7 @@ name = ChinaIP
 0, 101.96.144.0/20
 0, 101.96.192.0/18
 0, 102.141.200.0/24
+0, 102.220.89.0/24
 0, 102.220.90.0/24
 0, 103.1.168.0/22
 0, 103.1.20.0/22
@@ -2784,7 +2784,6 @@ name = ChinaIP
 0, 211.154.0.0/19
 0, 211.154.128.0/17
 0, 211.154.64.0/19
-0, 211.155.128.0/19
 0, 211.155.16.0/20
 0, 211.155.160.0/20
 0, 211.155.176.0/22
@@ -4318,7 +4317,6 @@ name = ChinaIP
 1, 2408:4016:1000::/36
 1, 2408:4016:100::/40
 1, 2408:4016:10::/44
-1, 2408:4016:1::/48
 1, 2408:4016:2000::/35
 1, 2408:4016:200::/39
 1, 2408:4016:20::/43
