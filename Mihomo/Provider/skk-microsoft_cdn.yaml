@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-17 11:38:39（北京时间）
-# 规则数量: 48
+# 更新时间: 2026-12-18 08:53:22（北京时间）
+# 规则数量: 47
 payload:
   - +.azuremigrate.download.prss.microsoft.com
   - +.azuremigratetest.download.prss.microsoft.com
@@ -43,7 +43,6 @@ payload:
   - +.vscode.download.prss.microsoft.com
   - +.vz.download.prss.microsoft.com
   - +.windbg.download.prss.microsoft.com
-  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - res-1.cdn.office.net
   - res-2.cdn.office.net
   - res-h3.public.cdn.office.net

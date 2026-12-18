@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-17 11:39:05（北京时间）
-# 规则数量: 3564
+# 更新时间: 2026-12-18 08:53:50（北京时间）
+# 规则数量: 3567
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -662,6 +662,7 @@ payload:
   - ookla.pye.as6453.net
   - ookla.radishnetworks.net
   - ookla.rbn.gr
+  - ookla.scaleblade.com
   - ookla.services.proxad.net
   - ookla.sh.com.tr
   - ookla.siditelecom-isp.com.br
@@ -1142,6 +1143,7 @@ payload:
   - speedmum.n-tel.in
   - speednet-atn.brsserver.com.br
   - speednet.brsserver.com.br
+  - speednetbc.brsserver.com.br
   - speednld.phoenixnap.com
   - speedperf.axione.fr
   - speedpilas.liberatel.es
@@ -2341,6 +2343,7 @@ payload:
   - speedtest.sea1.nitelusa.net
   - speedtest.seaside.ns.ca
   - speedtest.securenetfiber.com
+  - speedtest.securing365.com
   - speedtest.sentco.net
   - speedtest.sercomm.com
   - speedtest.server.battern.eu
