@@ -1,10 +1,13 @@
 {
-  "duplicateCount": 161,
-  "conflictCount": 1730,
+  "duplicateCount": 162,
+  "conflictCount": 1757,
   "byPair": {
-    "suffix: ai / global": 2,
+    "suffix: ai / download": 4,
+    "suffix: ai / global": 8,
+    "suffix: ai / cdn": 3,
     "duplicate: ai / global": 1,
-    "duplicate: ai / cdn": 1,
+    "duplicate: ai / cdn": 2,
+    "suffix: ai / MicrosoftServices": 4,
     "suffix: AppleCDN / AppleServices": 110,
     "duplicate: AppleCDN / AppleCN": 2,
     "suffix: AppleCN / AppleServices": 6,
@@ -12,13 +15,13 @@
     "suffix: AppleIntelligence / AppleServices": 2,
     "suffix: AppleIntelligence / global": 3,
     "duplicate: cdn / global": 60,
-    "suffix: cdn / ai": 10,
+    "suffix: cdn / ai": 15,
     "suffix: cdn / global": 896,
     "suffix: cdn / MicrosoftServices": 53,
     "duplicate: MicrosoftServices / cdn": 8,
     "suffix: cdn / ChinaDomain": 4,
     "duplicate: cdn / download": 5,
-    "suffix: download / global": 466,
+    "suffix: download / global": 469,
     "duplicate: Telegram / cdn": 1,
     "suffix: cdn / Telegram": 10,
     "duplicate: ChinaDomain / cdn": 1,
@@ -41,10 +44,10 @@
     "duplicate: download / global": 9,
     "suffix: download / MicrosoftServices": 16,
     "suffix: download / ChinaDomain": 34,
-    "suffix: download / cdn": 19,
+    "suffix: download / cdn": 20,
     "duplicate: MicrosoftCDN / download": 2,
     "suffix: MicrosoftCDN / MicrosoftServices": 9,
-    "suffix: download / ai": 3,
+    "suffix: download / ai": 4,
     "duplicate: MicrosoftServices / global": 4,
     "suffix: global / ChinaDomain": 2,
     "suffix: MicrosoftCDN / cdn": 1
@@ -59,6 +62,13 @@
     },
     {
       "row": "2, oaistatic.com",
+      "ids": [
+        "ai",
+        "cdn"
+      ]
+    },
+    {
+      "row": "2, oaiusercontent.com",
       "ids": [
         "ai",
         "cdn"
@@ -1181,6 +1191,36 @@
   "conflicts": [
     {
       "narrow": "ai",
+      "domain": "agent-stores.s3.amazonaws.com",
+      "broad": "download",
+      "suffix": "s3.amazonaws.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "agent-stores.s3.amazonaws.com",
+      "broad": "global",
+      "suffix": "amazonaws.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "agent-stores.s3.us-east-1.amazonaws.com",
+      "broad": "download",
+      "suffix": "s3.us-east-1.amazonaws.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "agent-stores.s3.us-east-1.amazonaws.com",
+      "broad": "global",
+      "suffix": "amazonaws.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "antigravity.static.usercontent.goog",
+      "broad": "cdn",
+      "suffix": "usercontent.goog"
+    },
+    {
+      "narrow": "ai",
       "domain": "api.github.com",
       "broad": "global",
       "suffix": "github.com"
@@ -1190,6 +1230,78 @@
       "domain": "gateway.ai.cloudflare.com",
       "broad": "global",
       "suffix": "cloudflare.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "gemini.gstatic.com",
+      "broad": "cdn",
+      "suffix": "gstatic.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "gemini.gstatic.com",
+      "broad": "global",
+      "suffix": "gstatic.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "grok.x.com",
+      "broad": "global",
+      "suffix": "x.com"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaiapi-site.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaiassets.blob.core.windows.net",
+      "broad": "download",
+      "suffix": "blob.core.windows.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaiassets.blob.core.windows.net",
+      "broad": "global",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaiassets.blob.core.windows.net",
+      "broad": "MicrosoftServices",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaicom.imgix.net",
+      "broad": "cdn",
+      "suffix": "imgix.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaicomproductionae4b.blob.core.windows.net",
+      "broad": "download",
+      "suffix": "blob.core.windows.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaicomproductionae4b.blob.core.windows.net",
+      "broad": "global",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "openaicomproductionae4b.blob.core.windows.net",
+      "broad": "MicrosoftServices",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "ai",
+      "domain": "production-openaicom-storage.azureedge.net",
+      "broad": "MicrosoftServices",
+      "suffix": "azureedge.net"
     },
     {
       "narrow": "AppleCDN",
@@ -2255,6 +2367,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "assets.claudeusercontent.com",
+      "broad": "ai",
+      "suffix": "claudeusercontent.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "assets.codepen.io",
       "broad": "global",
       "suffix": "codepen.io"
@@ -3260,6 +3378,12 @@
       "domain": "cdn.ndtv.com",
       "broad": "global",
       "suffix": "ndtv.com"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "cdn.openai.com",
+      "broad": "ai",
+      "suffix": "openai.com"
     },
     {
       "narrow": "cdn",
@@ -6677,6 +6801,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "static.claudeusercontent.com",
+      "broad": "ai",
+      "suffix": "claudeusercontent.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "static.clips4sale.com",
       "broad": "global",
       "suffix": "clips4sale.com"
@@ -7145,6 +7275,12 @@
     },
     {
       "narrow": "cdn",
+      "domain": "status.openai.com",
+      "broad": "ai",
+      "suffix": "openai.com"
+    },
+    {
+      "narrow": "cdn",
       "domain": "status.ui.com",
       "broad": "global",
       "suffix": "ui.com"
@@ -7520,6 +7656,12 @@
       "domain": "updates2.signal.org",
       "broad": "global",
       "suffix": "signal.org"
+    },
+    {
+      "narrow": "cdn",
+      "domain": "upload.claudeusercontent.com",
+      "broad": "ai",
+      "suffix": "claudeusercontent.com"
     },
     {
       "narrow": "cdn",
@@ -8078,6 +8220,18 @@
       "domain": "addins.deepl.com",
       "broad": "global",
       "suffix": "deepl.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "antigravity-cli-auto-updater-974169037036.us-central1.run.app",
+      "broad": "global",
+      "suffix": "run.app"
+    },
+    {
+      "narrow": "download",
+      "domain": "antigravity-hub-auto-updater-974169037036.us-central1.run.app",
+      "broad": "global",
+      "suffix": "run.app"
     },
     {
       "narrow": "download",
@@ -8663,6 +8817,12 @@
     },
     {
       "narrow": "download",
+      "domain": "downloads.cursor.com",
+      "broad": "ai",
+      "suffix": "cursor.com"
+    },
+    {
+      "narrow": "download",
       "domain": "downloads.openwrt.org",
       "broad": "global",
       "suffix": "openwrt.org"
@@ -8990,6 +9150,18 @@
       "domain": "ftpdownloads.broadcom.com",
       "broad": "global",
       "suffix": "broadcom.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "github-releases.githubusercontent.com",
+      "broad": "cdn",
+      "suffix": "githubusercontent.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "github-releases.githubusercontent.com",
+      "broad": "global",
+      "suffix": "githubusercontent.com"
     },
     {
       "narrow": "download",

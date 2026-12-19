@@ -1,8 +1,9 @@
 # NAME: ai
-# DESCRIPTION: Sukka ai
-# RULES: 910
+# DESCRIPTION: Sukka + local ai
+# RULES: 968
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml); accepted=57; widened=20; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml); accepted=853; widened=0; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/ai.yaml; accepted=87; widened=41; exact skipped=0; unsupported=0; marker=0
 name = ai
 
 0, 102.37.57.54/32
@@ -858,31 +859,65 @@ name = ai
 0, 9.205.91.41/32
 0, 9.205.94.183/32
 0, 9.205.94.184/31
+2, accounts.spacexsi.com
+2, agent-stores.s3.amazonaws.com
+2, agent-stores.s3.us-east-1.amazonaws.com
 2, ai.com
 2, ai.google.dev
+2, ai.studio
+2, aicode.clients.google.com
+2, aicode.clients6.google.com
 2, aicode.googleapis.com
 2, aida.googleapis.com
 2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
+2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
+2, alkalimakersuite-pa.clients.google.com
+2, alkalimakersuite-pa.clients6.google.com
 2, anthropic.com
+2, anthropic.team
+2, antigravity-pa.googleapis.com
 2, antigravity-unleash.goog
 2, antigravity.google
+2, antigravity.google.com
+2, antigravity.googleapis.com
+2, antigravity.static.usercontent.goog
 2, api.github.com
 2, api.jetbrains.ai
+2, appsgenaiserver-pa.clients.google.com
+2, appsgenaiserver-pa.clients6.google.com
+2, appsgenaiserver-pa.googleapis.com
 2, bard.google.com
 2, bridge.claudeusercontent.com
+2, businessaicode.eu.rep.googleapis.com
+2, businessaicode.googleapis.com
+2, businessaicode.mtls.googleapis.com
+2, businessaicode.us.rep.googleapis.com
+2, cdn.openaimerge.com
 2, chat.com
 2, chatgpt.com
+2, chatgpt.livekit.cloud
 2, chatgpt.site
 2, clau.de
 2, claude.ai
+2, claude.app
 2, claude.com
+2, claude.dev
+2, claude.new
 2, claude.site
+2, claudemcpclient.com
+2, claudemcpcontent.com
+2, claudepages.dev
+2, claudestudio.com
+2, claudeusercontent.com
 2, clipdrop.co
 2, cloud.zed.dev
+2, cloudaicompanion.googleapis.com
 2, cloudcode-pa.googleapis.com
+2, cursor.com
 2, cursor.sh
+2, cursorvm.com
 2, daily-cloudcode-pa.googleapis.com
 2, daily-cloudcode-pa.sandbox.googleapis.com
 2, deepmind.com
@@ -893,25 +928,49 @@ name = ai
 2, geller-pa.googleapis.com
 2, gemini.google
 2, gemini.google.com
+2, gemini.gstatic.com
+2, geminiweb-pa.clients.google.com
+2, geminiweb-pa.clients6.google.com
 2, generativeai.google
 2, generativelanguage.googleapis.com
 2, grok.com
+2, grok.x.com
+2, grokbot.com
+2, grokusercontent.com
 2, groq.com
+2, host.livekit.cloud
 2, jasper.ai
 2, jules.google.com
 2, makersuite.google.com
 2, meta.ai
+2, metaaiusercontent.com
+2, metaaivm.com
+2, muse.ai
 2, notebooklm.google
 2, notebooklm.google.com
 2, oaistatic.com
+2, oaistatsig.com
+2, oaiusercontent.com
+2, openai.com
+2, openai.com.cdn.cloudflare.net
+2, openaiapi-site.azureedge.net
+2, openaiassets.blob.core.windows.net
+2, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+2, openaicom.imgix.net
+2, openaicomproductionae4b.blob.core.windows.net
 2, openart.ai
 2, opencode.ai
 2, openrouter.ai
 2, perplexity.ai
 2, poe.com
 2, proactivebackend-pa.googleapis.com
+2, production-openaicom-storage.azureedge.net
 2, robinfrontend-pa.googleapis.com
+2, servd-anthropic-website.b-cdn.net
 2, server.codeium.com
 2, server.self-serve.windsurf.com
 2, sora.com
+2, turn.livekit.cloud
+2, webchannel-alkalimakersuite-pa.clients.google.com
+2, webchannel-alkalimakersuite-pa.clients6.google.com
 2, x.ai

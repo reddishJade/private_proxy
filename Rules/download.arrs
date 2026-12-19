@@ -1,8 +1,9 @@
 # NAME: download
-# DESCRIPTION: Sukka download
-# RULES: 1982
+# DESCRIPTION: Sukka + local download
+# RULES: 1987
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml); accepted=1971; widened=1435; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/download.yaml; accepted=10; widened=10; exact skipped=0; unsupported=0; marker=0
 name = download
 
 0, 162.208.16.0/24
@@ -29,6 +30,8 @@ name = download
 2, amupdatedl5.microsoft.com
 2, androidfilehost.com
 2, anorien.csc.warwick.ac.uk
+2, antigravity-cli-auto-updater-974169037036.us-central1.run.app
+2, antigravity-hub-auto-updater-974169037036.us-central1.run.app
 2, apache-mirror.rbc.ru
 2, apache.40b.nl
 2, apache.cbox.biz
@@ -268,6 +271,7 @@ name = download
 2, debian.dynamica.it
 2, debian.ethz.ch
 2, debian.grena.ge
+2, debian.griffo.io
 2, debian.grn.cat
 2, debian.inf.tu-dresden.de
 2, debian.intergenia.de
@@ -709,6 +713,7 @@ name = download
 2, gimp.ca
 2, gimp.ip-connect.info
 2, gimp.ip-connect.vn.ua
+2, github-releases.githubusercontent.com
 2, github.armbian.com
 2, glua.ua.pt
 2, gnu.askapache.com
@@ -773,6 +778,7 @@ name = download
 2, lzip.nongnu.org
 2, mac-release-static.stash.ws
 2, mapgen-fi-1.comaps.app
+2, marketplace.cursorapi.com
 2, maven.fabricmc.net
 2, maven.google.com
 2, maven.is-quite.gay

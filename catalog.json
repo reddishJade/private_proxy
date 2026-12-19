@@ -2,7 +2,7 @@
   {
     "id": "ai",
     "group": "AI",
-    "description": "Sukka ai",
+    "description": "Sukka + local ai",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-ai.yaml",
@@ -13,11 +13,16 @@
         "path": "Mihomo/Provider/skk-ai@ip.yaml",
         "format": "yaml",
         "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml)"
+      },
+      {
+        "path": "Code/local/ai.yaml",
+        "format": "yaml",
+        "origin": "https://github.com/reddishJade/private_proxy/blob/main/Code/local/ai.yaml"
       }
     ],
     "widen": true,
     "allowSingle": false,
-    "family": "Sukka",
+    "family": "Sukka + local",
     "upstreamName": "ai",
     "reports": [
       {
@@ -39,10 +44,20 @@
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml)",
         "path": "Mihomo/Provider/skk-ai@ip.yaml",
         "sha256": "48d96ae02ff4dd98f0b137c2349daa9a844fa741af0618c581af3bf9c6d85eb3"
+      },
+      {
+        "exactWidened": 41,
+        "exactSkipped": 0,
+        "unsupported": 0,
+        "markers": 0,
+        "accepted": 87,
+        "source": "https://github.com/reddishJade/private_proxy/blob/main/Code/local/ai.yaml",
+        "path": "Code/local/ai.yaml",
+        "sha256": "a935f72ae8d7d5e7983410981f69d3f3ff2b45941436b61f4545d6761083a43a"
       }
     ],
-    "count": 910,
-    "sha256": "e9668d63730b2f4ef030690e2b30a4b059bee10e6ee898df4dfd31efbba6e2e0"
+    "count": 968,
+    "sha256": "ce015c4f2fdbf3fa4151306161393897b5ec8924bde45e0900f9bc723b9fef8e"
   },
   {
     "id": "AppleCDN",
@@ -377,7 +392,7 @@
   {
     "id": "download",
     "group": "网络",
-    "description": "Sukka download",
+    "description": "Sukka + local download",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-download.yaml",
@@ -388,11 +403,16 @@
         "path": "Mihomo/Provider/skk-download@ip.yaml",
         "format": "yaml",
         "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml)"
+      },
+      {
+        "path": "Code/local/download.yaml",
+        "format": "yaml",
+        "origin": "https://github.com/reddishJade/private_proxy/blob/main/Code/local/download.yaml"
       }
     ],
     "widen": true,
     "allowSingle": false,
-    "family": "Sukka",
+    "family": "Sukka + local",
     "upstreamName": "download",
     "reports": [
       {
@@ -414,25 +434,40 @@
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml)",
         "path": "Mihomo/Provider/skk-download@ip.yaml",
         "sha256": "69e4e5ff7db68bac8d0306007c0e0f444651956ddd86ec62c6caf2058739400c"
+      },
+      {
+        "exactWidened": 10,
+        "exactSkipped": 0,
+        "unsupported": 0,
+        "markers": 0,
+        "accepted": 10,
+        "source": "https://github.com/reddishJade/private_proxy/blob/main/Code/local/download.yaml",
+        "path": "Code/local/download.yaml",
+        "sha256": "d954c064d57539ae5f305fe74a5a467bd9b0534b7b93b4f1e97e3896e2a980db"
       }
     ],
-    "count": 1982,
-    "sha256": "801d250862c01444c349c830b609494cd5ce55f90cdb90b5c528db308c2c7e76"
+    "count": 1987,
+    "sha256": "34a48b8b4ec5f86d4421d0c2603d419e6492ab89ada0cb4d6608b3269f11e733"
   },
   {
     "id": "global",
     "group": "基础与地区",
-    "description": "Sukka global",
+    "description": "Sukka + local global",
     "sources": [
       {
         "path": "Mihomo/Provider/skk-global.yaml",
         "format": "yaml",
         "origin": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-global.yaml)"
+      },
+      {
+        "path": "Code/local/proxy.yaml",
+        "format": "yaml",
+        "origin": "https://github.com/reddishJade/private_proxy/blob/main/Code/local/proxy.yaml"
       }
     ],
     "widen": true,
     "allowSingle": false,
-    "family": "Sukka",
+    "family": "Sukka + local",
     "upstreamName": "global",
     "reports": [
       {
@@ -444,10 +479,20 @@
         "source": "https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-global.yaml)",
         "path": "Mihomo/Provider/skk-global.yaml",
         "sha256": "c73d9ee82cfdf49fe457888bc0a2fdc6f42f39036327498db5b09e420310502a"
+      },
+      {
+        "exactWidened": 2,
+        "exactSkipped": 0,
+        "unsupported": 0,
+        "markers": 0,
+        "accepted": 2,
+        "source": "https://github.com/reddishJade/private_proxy/blob/main/Code/local/proxy.yaml",
+        "path": "Code/local/proxy.yaml",
+        "sha256": "a27b42ee862397a2743c336867bfd1fec8bcb733e4b4907279c1315739a31361"
       }
     ],
-    "count": 1168,
-    "sha256": "bde47e010bedb24f91b1d30bee06318606ffaf419335de208ec36875b0ed4dd1"
+    "count": 1170,
+    "sha256": "7234608cfe4018d283e292e9aa8dd238ad33d15221aa82b6de079244de504150"
   },
   {
     "id": "LAN",
