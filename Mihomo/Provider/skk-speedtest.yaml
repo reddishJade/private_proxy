@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-19 00:58:52（北京时间）
-# 规则数量: 3567
+# 更新时间: 2026-12-19 10:49:45（北京时间）
+# 规则数量: 3570
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -1442,6 +1442,7 @@ payload:
   - speedtest-tr.atakanozban.com
   - speedtest-tr.atakanozban.com.tr
   - speedtest-tr.the.hosting
+  - speedtest-tucson.ideatek.com
   - speedtest-tus-az.ngxnetworks.net
   - speedtest-txg.infinirc.net
   - speedtest-uk.the.hosting
@@ -2152,6 +2153,7 @@ payload:
   - speedtest.nehost.site
   - speedtest.neitel.net
   - speedtest.nemr.net
+  - speedtest.nerdpol.online
   - speedtest.nesildc.com
   - speedtest.nessus.at
   - speedtest.net.usf.edu
@@ -2589,6 +2591,7 @@ payload:
   - speedtest.wifi.net.tr
   - speedtest.wifi4all.it
   - speedtest.wifiguay.es
+  - speedtest.wifiman.at
   - speedtest.wifinavas.es
   - speedtest.wifitelekom.com
   - speedtest.wilcasji.com
