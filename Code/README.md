@@ -77,7 +77,7 @@ config.yaml + local/ + HTTP 上游
 
 MRS 按 behavior 编译：domain/ipcidr 使用 MRS，classical 保留 YAML。转换器只读校验两份模板的路由、Provider 映射、类型、格式、URL、缓存路径和生成文件。
 
-[GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。构建、单元测试与内核配置检查通过后，将变化的生成物提交至 main。
+[GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。相关 PR 也执行同样的构建、单元测试与内核配置检查，但不发布生成物。仅 main 的非 PR 构建通过后，将变化的生成物提交至 main。Python 依赖版本固定在 requirements.txt。
 
 Anywhere 有独立的[构建与发布流程](../.github/workflows/anywhere.yml)，读取仓库 SKK YAML 快照，生成至 `anywhere-published` 分支。
 

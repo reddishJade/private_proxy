@@ -36,6 +36,30 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(yaml.safe_load((root / 'publish/out.yaml').read_bytes())['payload'],
                              ['example.com', 'example.org'])
 
+    def test_comment_only_sukka_projection_is_opt_in(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / 'config.yaml'
+            config.write_text('- path: unused.yaml')
+            merger = RulesMerger(str(config))
+            source = dict(type='http', url='https://example.invalid/cloudmounter.txt',
+                          format='txt', behavior='classical')
+            with patch('core.fetchers.requests.get') as get:
+                response = get.return_value
+                response.headers = {'content-type': 'text/plain'}
+                response.text = '# Size: 0\n# Publisher marker\n'
+                for behavior in ('domain', 'ipcidr'):
+                    with self.subTest(behavior=behavior):
+                        self.assertEqual(merger._process_source(
+                            {**source, 'allow_empty_projection': True}, behavior), [])
+                        with self.assertRaisesRegex(ValueError, 'Empty rule source'):
+                            merger._process_source(source, behavior)
+                response.text = ''
+                with self.assertRaisesRegex(RuntimeError, '解析结果为空'):
+                    merger._process_source({**source, 'allow_empty_projection': True}, 'domain')
+                response.text = 'Updated time: invalid'
+                with self.assertRaisesRegex(ValueError, 'Empty rule source'):
+                    merger._process_source({**source, 'allow_empty_projection': True}, 'domain')
+
     def test_only_skip_deprecated_sukka_sources_with_replacements(self):
         from skk_ruleset import discover_clash_entries
         old = '<a href="/Clash/non_ip/apple_cdn.txt">old</a>'

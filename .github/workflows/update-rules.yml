@@ -12,19 +12,29 @@ on:
       - Mihomo/Rule.yaml
       - .github/bin/**
       - .github/workflows/update-rules.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - Code/**
+      - Mihomo/Full_Config/mihomo.yaml
+      - Mihomo/Rule.yaml
+      - .github/bin/**
+      - .github/workflows/update-rules.yml
 
 permissions:
   contents: write
 concurrency:
-  group: update-rules-main
+  group: update-rules-${{ github.event.pull_request.number || 'main' }}
   cancel-in-progress: true
 
 jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: ${{ github.event_name != 'pull_request' }}
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.10"
           cache: pip
@@ -63,7 +73,7 @@ jobs:
           PY
 
       - name: Publish changed artifacts
-        if: github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git add -A -- Mihomo/Provider SingBox/Source SingBox/RuleSet
           if git diff --cached --quiet -I '^# 更新时间:'; then exit 0; fi
