@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-19 10:48:51（北京时间）
-# 规则数量: 1973
+# 更新时间: 2026-12-19 14:35:42（北京时间）
+# 规则数量: 1976
 payload:
   - +.1fichier.com
   - +.1fichier.info
@@ -546,6 +546,8 @@ payload:
   - amupdatedl4.microsoft.com
   - amupdatedl5.microsoft.com
   - anorien.csc.warwick.ac.uk
+  - antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - antigravity-hub-auto-updater-974169037036.us-central1.run.app
   - apache-mirror.rbc.ru
   - apache.40b.nl
   - apache.cbox.biz
@@ -1201,6 +1203,7 @@ payload:
   - lzip.nongnu.org
   - mac-release-static.stash.ws
   - mapgen-fi-1.comaps.app
+  - marketplace.cursorapi.com
   - maven.fabricmc.net
   - maven.google.com
   - maven.is-quite.gay
