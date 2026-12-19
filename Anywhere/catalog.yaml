@@ -16,6 +16,12 @@ excludePrefixes: [reject-, reject_, stream-, stream_, streaming-, streaming_]
 merge:
   china_ip_ipv6: china_ip
 
+# Keep the stable Sukka subscription IDs; supplement selected categories with local rules.
+supplement:
+  ai: [Code/local/ai.yaml]
+  download: [Code/local/download.yaml]
+  global: [Code/local/proxy.yaml]
+
 # 保持已发布的订阅文件名不变。
 names:
   lan: LAN

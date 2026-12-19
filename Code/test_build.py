@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -91,11 +92,13 @@ class BuildTests(unittest.TestCase):
     def test_business_routes(self):
         config = yaml.safe_load(mrs.TEMPLATES[1].read_bytes())
         rules = config['rules']
-        self.assertLess(rules.index('DOMAIN,downloads.claude.ai,CDN'), rules.index('RULE-SET,ai,AI'))
+        for host in ('downloads.claude.ai', 'downloads.cursor.com'):
+            self.assertLess(rules.index(f'DOMAIN,{host},CDN'), rules.index('RULE-SET,ai,AI'))
         self.assertLess(rules.index('RULE-SET,download,CDN'), rules.index('RULE-SET,github,GitHub'))
         policy = config['dns']['nameserver-policy']
         self.assertTrue(all(url.endswith('#AI') for url in policy['rule-set:ai']))
-        self.assertLess(list(policy).index('downloads.claude.ai'), list(policy).index('rule-set:ai'))
+        for host in ('downloads.claude.ai', 'downloads.cursor.com'):
+            self.assertLess(list(policy).index(host), list(policy).index('rule-set:ai'))
 
         def payload(name):
             return set(yaml.safe_load((mrs.PROVIDERS / f'{name}.yaml').read_bytes())['payload'])
@@ -104,10 +107,119 @@ class BuildTests(unittest.TestCase):
         self.assertTrue({'release-assets.githubusercontent.com', 'codeload.github.com',
                          'objects.githubusercontent.com', 'downloads.claude.ai'} <= downloads)
         self.assertFalse({'uploads.github.com', '+.uploads.github.com', '+.github.com'} & downloads)
-        self.assertIn('businessaicode.googleapis.com', payload('ai'))
+        self.assertTrue({'businessaicode.googleapis.com', '+.cursor.com'} <= payload('ai'))
+        self.assertTrue({'downloads.cursor.com', 'marketplace.cursorapi.com',
+                         'antigravity-hub-auto-updater-974169037036.us-central1.run.app',
+                         'antigravity-cli-auto-updater-974169037036.us-central1.run.app'} <= downloads)
+        self.assertTrue({'setup.workos.com', 'forwarder.workos.com'} <= payload('proxy'))
         self.assertTrue({'+.apzones.com', '+.apple-livephotoskit.com'} <= payload('apple'))
         self.assertTrue(all(r.startswith(('DOMAIN,', 'DOMAIN-SUFFIX,')) for r in payload('direct')))
         self.assertEqual(payload('applications'), {'PROCESS-NAME,LocalSend', 'PROCESS-NAME,LocalSend.exe'})
+
+    def test_service_domain_first_matches(self):
+        # HTTPS host routing only; port/IP-dependent rules are deliberately not simulated.
+        config = yaml.safe_load(mrs.TEMPLATES[1].read_bytes())
+        cache = {}
+
+        def domains(name):
+            if name not in cache:
+                exact, suffix = set(), set()
+                provider = 'skk-reject-drop' if name == 'reject-drop' else name
+                entries = yaml.safe_load((mrs.PROVIDERS / f'{provider}.yaml').read_bytes())['payload']
+                for rule in entries:
+                    if rule.startswith('DOMAIN,'):
+                        exact.add(rule.split(',')[1])
+                    elif rule.startswith('DOMAIN-SUFFIX,'):
+                        suffix.add(rule.split(',')[1])
+                    elif rule.startswith('+.'):
+                        suffix.add(rule[2:])
+                    else:
+                        exact.add(rule)
+                cache[name] = exact, suffix
+            return cache[name]
+
+        def route(host):
+            labels = host.split('.')
+            candidates = {'.'.join(labels[i:]) for i in range(len(labels))}
+            for rule in config['rules']:
+                parts = rule.split(',')
+                if parts[0] == 'DOMAIN' and parts[1] == host:
+                    return parts[2]
+                if (parts[0] == 'RULE-SET'
+                        and config['rule-providers'][parts[1]]['behavior'] != 'ipcidr'):
+                    exact, suffix = domains(parts[1])
+                    if host in exact or candidates & suffix:
+                        return parts[2]
+            return 'Final'
+
+        for hostname, expected in {
+            'api.openai.com': 'AI',
+            'files.oaiusercontent.com': 'AI',
+            'cursor.com': 'AI',
+            'api.cursor.com': 'AI',
+            'downloads.claude.ai': 'CDN',
+            'downloads.cursor.com': 'CDN',
+            'marketplace.cursorapi.com': 'CDN',
+            'antigravity-hub-auto-updater-974169037036.us-central1.run.app': 'CDN',
+            'antigravity-cli-auto-updater-974169037036.us-central1.run.app': 'CDN',
+            'setup.workos.com': 'Proxy',
+            'forwarder.workos.com': 'Proxy',
+            'uploads.github.com': 'GitHub',
+        }.items():
+            with self.subTest(hostname=hostname):
+                self.assertEqual(route(hostname), expected)
+
+    def test_anywhere_local_supplements(self):
+        from anywhere_converter import ROOT, build, parse
+        config = yaml.safe_load((ROOT / 'Anywhere/catalog.yaml').read_bytes())
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp)
+            build(target)
+            catalog = {item['id']: item for item in json.loads((target / 'catalog.json').read_text())}
+            for name, paths in config['supplement'].items():
+                ids = [key for key, item in catalog.items() if item.get('parent', key) == name]
+                published = {row for key in ids
+                             for row in (target / f'Rules/{key}.arrs').read_text().splitlines()}
+                item = catalog[name]
+                self.assertEqual(item['family'], 'Sukka + local')
+                for path in paths:
+                    expected, _ = parse((ROOT / path).read_bytes())
+                    self.assertTrue(expected <= published, expected - published)
+                    self.assertIn(path, {source['path'] for source in item['sources']})
+            ai = set((target / 'Rules/ai.arrs').read_text().splitlines())
+            self.assertTrue({'2, openai.com', '2, oaiusercontent.com',
+                             '2, businessaicode.googleapis.com',
+                             '2, cursor.com'} <= ai)
+            for path in (ROOT / 'Mihomo/Provider').glob('skk-ai*.yaml'):
+                if path.stem not in ('skk-ai', 'skk-ai@ip'):
+                    continue
+                upstream, _ = parse(path.read_bytes())
+                self.assertTrue(upstream <= ai, 'Sukka AI source entries lost')
+
+            # Anywhere: same explicit-action tier, deepest suffix wins;
+            # identical suffixes use Routing list order.
+            order = ['download', 'ai', 'cdn', 'global']
+            domains = {name: {line[3:] for key, item in catalog.items()
+                              if item.get('parent', key) == name
+                              for line in (target / f'Rules/{key}.arrs').read_text().splitlines()
+                              if line.startswith('2, ')} for name in order}
+            for hostname, expected in {
+                'api.openai.com': 'ai',
+                'files.oaiusercontent.com': 'ai',
+                'businessaicode.googleapis.com': 'ai',
+                'api.cursor.com': 'ai',
+                'downloads.cursor.com': 'download',
+                'downloads.claude.ai': 'download',
+                'marketplace.cursorapi.com': 'download',
+                'antigravity-cli-auto-updater-974169037036.us-central1.run.app': 'download',
+                'setup.workos.com': 'global',
+                'forwarder.workos.com': 'global',
+            }.items():
+                labels = hostname.split('.')
+                matches = [(i, rank, name) for i in range(len(labels))
+                           for rank, name in enumerate(order)
+                           if '.'.join(labels[i:]) in domains[name]]
+                self.assertEqual(min(matches)[2], expected, hostname)
 
     def test_templates_are_read_only_and_check_behavior(self):
         behaviors = mrs.provider_behaviors()

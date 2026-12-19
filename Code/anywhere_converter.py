@@ -1,4 +1,4 @@
-"""Build Anywhere subscriptions from the repository's Sukka providers."""
+"""Build Anywhere subscriptions from Sukka providers and selected local supplements."""
 
 import argparse
 import hashlib
@@ -24,6 +24,10 @@ def discover(directory, config):
         if stem in config['exclude'] or stem.startswith(tuple(config['excludePrefixes'])):
             continue
         sources[config['merge'].get(stem, stem)].append(path)
+    for stem, paths in config.get('supplement', {}).items():
+        if stem not in sources:
+            raise ValueError(f'Missing Sukka category for local supplement: {stem}')
+        sources[stem].extend(ROOT / path for path in paths)
     return sources
 
 
@@ -112,9 +116,10 @@ def render(item, rules):
 
 
 def markdown(rows, groups):
-    lines = ['# Anywhere · Sukka 规则目录', '',
+    lines = ['# Anywhere · 规则目录', '',
              '在 Anywhere 的 Routing 中添加订阅，或在 Safari 中打开导入地址。', '',
-             '规则文件不预设分流策略。订阅更新保留本地设置。若规则集有多个分片，请导入全部分片。', '']
+             '规则文件不预设分流策略。订阅更新保留本地设置。若规则集有多个分片，请导入全部分片。', '',
+             '请显式设置 download、ai、cdn、global 的策略；同一优先级内更具体的后缀优先，相同后缀建议按 download → ai → cdn → global 排序。', '']
     for group in [*groups, '其他']:
         items = [row for row in rows if row['group'] == group]
         if not items:
@@ -145,9 +150,14 @@ def build(target):
         for path in paths:
             data = path.read_bytes()
             accepted, stats = parse(data, allow_single=stem == 'lan')
-            rules.update(accepted)
-            origin = f'https://ruleset.skk.moe/ (Code/skk_ruleset.py → {path.name})'
             relative = path.relative_to(ROOT).as_posix()
+            if relative.startswith('Code/local/'):
+                if not accepted or stats['unsupported']:
+                    raise ValueError(f'Invalid local Anywhere supplement: {relative}')
+                origin = f'https://github.com/{REPO}/blob/main/{relative}'
+            else:
+                origin = f'https://ruleset.skk.moe/ (Code/skk_ruleset.py → {path.name})'
+            rules.update(accepted)
             inputs.append(dict(path=relative, format='yaml', origin=origin))
             reports.append(dict(**stats, accepted=len(accepted), source=origin, path=relative,
                                 sha256=hashlib.sha256(data).hexdigest()))
@@ -155,8 +165,9 @@ def build(target):
             unavailable.append(dict(id=name, reason='兼容路由条目：0'))
             continue
         sets[name] = sorted(rules)
-        item = dict(id=name, group=groups.get(stem, '其他'), description='Sukka ' + stem,
-                    sources=inputs, widen=True, allowSingle=stem == 'lan', family='Sukka',
+        family = 'Sukka + local' if stem in config.get('supplement', {}) else 'Sukka'
+        item = dict(id=name, group=groups.get(stem, '其他'), description=f'{family} {stem}',
+                    sources=inputs, widen=True, allowSingle=stem == 'lan', family=family,
                     upstreamName=stem, reports=reports)
         for part, chunk in parts(item, sets[name]):
             body = render(part, chunk)

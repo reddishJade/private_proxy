@@ -144,6 +144,7 @@ rules:
 
   # Keep installer traffic off the AI exit without moving shared storage rules.
   - DOMAIN,downloads.claude.ai,CDN
+  - DOMAIN,downloads.cursor.com,CDN
   - RULE-SET,ai,AI
   - RULE-SET,youtube,YouTube
 

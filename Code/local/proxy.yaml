@@ -1,0 +1,5 @@
+# Shared authentication endpoints; ordinary Proxy, not the AI exit.
+# https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
+payload:
+  - setup.workos.com
+  - forwarder.workos.com
