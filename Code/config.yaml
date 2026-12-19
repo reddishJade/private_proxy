@@ -263,6 +263,11 @@
   format: yaml
   behavior: domain
   upstream:
+    local_proxy:
+      type: file
+      path: "local/proxy.yaml"
+      format: yaml
+      behavior: domain
     skk_global:
       type: http
       url: "https://ruleset.skk.moe/Clash/non_ip/global.txt"

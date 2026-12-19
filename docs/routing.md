@@ -21,7 +21,7 @@ AI、YouTube、GitHub 等专项服务使用本地名单。国内 IP、通用代�
 | `download` / `cdn` | domain | CDN | Sukka + 本地补充 |
 | `download@ip` / `cdn@ip` | ipcidr | CDN | Sukka |
 | `telegram@ip` | ipcidr | CDN | Telegram 官方 CIDR |
-| `proxy` / `domestic` | domain | Proxy / DIRECT | Sukka、Dler、DustinWin |
+| `proxy` / `domestic` | domain | Proxy / DIRECT | Sukka、Dler、DustinWin；Proxy 含本地共享认证补充 |
 | `domestic@ip` | ipcidr | DIRECT | Sukka、Dler、bett |
 | `private` / `private@ip` | domain / ipcidr | DIRECT | Sukka、DustinWin、bett |
 | `direct` | classical | DIRECT | Sukka，仅精确域名和后缀 |
@@ -48,7 +48,7 @@ Mihomo 按顺序匹配，命中后停止。以下是默认模板的简化顺序�
   ↓
 连接检查、私有域名、广告拦截、明确直连
   ↓
-Claude 下载例外 → AI → YouTube
+Claude/Grok Build 下载例外 → AI → YouTube
   ↓
 Apple → Google/Microsoft 国内例外
   ↓
@@ -71,7 +71,7 @@ Final
 
 ## 专项业务
 
-[AI](../Code/local/ai.yaml) 覆盖 ChatGPT/Codex、Claude/Claude Code、Gemini/Antigravity、Muse 和 Grok/Build。登录和 API 使用 AI，`downloads.claude.ai` 走 CDN，共享 Google 登录和公共云由通用规则处理。
+[AI](../Code/local/ai.yaml) 覆盖 ChatGPT/Codex、Claude/Claude Code、Gemini/Antigravity、Muse 和 Grok/Build。登录和 API 使用 AI；Claude 与 Grok Build 的专用下载主机和 Antigravity 自动更新端点走 CDN。共享 Google 登录、WorkOS 认证和公共云由通用规则处理。
 
 [YouTube](../Code/local/youtube.yaml) 包括网站、专属 API、`googlevideo.com` 和图片域名，优先于 Google 与 CDN。
 

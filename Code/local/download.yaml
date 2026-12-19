@@ -1,6 +1,13 @@
 payload:
   - debian.griffo.io
   - downloads.claude.ai
+  # Grok Build app/extension downloads (not inference or session sync).
+  - downloads.cursor.com
+  - marketplace.cursorapi.com
+  # Antigravity app and CLI update endpoints.
+  # https://antigravity.google/docs/business/networking/
+  - antigravity-hub-auto-updater-974169037036.us-central1.run.app
+  - antigravity-cli-auto-updater-974169037036.us-central1.run.app
   # Pin the download hosts separately from authenticated uploads.
   - release-assets.githubusercontent.com
   - objects.githubusercontent.com

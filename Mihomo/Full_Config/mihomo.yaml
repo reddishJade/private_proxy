@@ -73,6 +73,7 @@ dns:
     "rule-set:reject": [rcode://success]
     "rule-set:direct": *domestic_dns
     "downloads.claude.ai": *foreign_dns
+    "downloads.cursor.com": *foreign_dns
     "rule-set:ai": ["https://dns.google/dns-query#AI", "https://dns11.quad9.net/dns-query#AI"]
     "rule-set:youtube": ["https://dns.google/dns-query#YouTube"]
     "rule-set:apple,google@cn,microsoft@cn": *domestic_dns
@@ -298,6 +299,7 @@ rules:
 
   # Keep installer traffic off the AI exit without moving shared storage rules.
   - DOMAIN,downloads.claude.ai,CDN
+  - DOMAIN,downloads.cursor.com,CDN
   - RULE-SET,ai,AI
   - RULE-SET,youtube,YouTube
 

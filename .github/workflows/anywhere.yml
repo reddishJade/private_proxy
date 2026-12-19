@@ -8,6 +8,9 @@ on:
     paths:
       - 'Anywhere/**'
       - 'Code/anywhere_converter.py'
+      - 'Code/local/ai.yaml'
+      - 'Code/local/download.yaml'
+      - 'Code/local/proxy.yaml'
       - 'Code/requirements.txt'
       - '.github/workflows/anywhere.yml'
 permissions:

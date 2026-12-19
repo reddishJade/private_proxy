@@ -33,7 +33,7 @@ AI、YouTube 和 GitHub 使用独立的策略组，下载及 CDN 使用低成本
 | --- | --- |
 | sing-box | [Source JSON](SingBox/Source) · [SRS](SingBox/RuleSet)，自行配置 DNS、出站和路由。 |
 | Shadowrocket | [配置](Shadowrocket/config.conf)，使用 Sukka 规则。 |
-| Anywhere | [使用说明](Anywhere/README.md) · [订阅目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md)，使用 Sukka 规则。 |
+| Anywhere | [使用说明](Anywhere/README.md) · [订阅目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md)，Sukka + 本地专项补充。 |
 
 ## 规则与维护
 
