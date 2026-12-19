@@ -119,7 +119,7 @@ def markdown(rows, groups):
     lines = ['# Anywhere · 规则目录', '',
              '在 Anywhere 的 Routing 中添加订阅，或在 Safari 中打开导入地址。', '',
              '规则文件不预设分流策略。订阅更新保留本地设置。若规则集有多个分片，请导入全部分片。', '',
-             '建议将 download 放在 ai 之前、ai 放在 cdn 和 global 之前，以区分安装下载与 AI 业务。', '']
+             '请显式设置 download、ai、cdn、global 的策略；同一优先级内更具体的后缀优先，相同后缀建议按 download → ai → cdn → global 排序。', '']
     for group in [*groups, '其他']:
         items = [row for row in rows if row['group'] == group]
         if not items:

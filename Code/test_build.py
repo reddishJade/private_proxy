@@ -196,6 +196,31 @@ class BuildTests(unittest.TestCase):
                 upstream, _ = parse(path.read_bytes())
                 self.assertTrue(upstream <= ai, 'Sukka AI source entries lost')
 
+            # Anywhere: same explicit-action tier, deepest suffix wins;
+            # identical suffixes use Routing list order.
+            order = ['download', 'ai', 'cdn', 'global']
+            domains = {name: {line[3:] for key, item in catalog.items()
+                              if item.get('parent', key) == name
+                              for line in (target / f'Rules/{key}.arrs').read_text().splitlines()
+                              if line.startswith('2, ')} for name in order}
+            for hostname, expected in {
+                'api.openai.com': 'ai',
+                'files.oaiusercontent.com': 'ai',
+                'businessaicode.googleapis.com': 'ai',
+                'api.cursor.com': 'ai',
+                'downloads.cursor.com': 'download',
+                'downloads.claude.ai': 'download',
+                'marketplace.cursorapi.com': 'download',
+                'antigravity-cli-auto-updater-974169037036.us-central1.run.app': 'download',
+                'setup.workos.com': 'global',
+                'forwarder.workos.com': 'global',
+            }.items():
+                labels = hostname.split('.')
+                matches = [(i, rank, name) for i in range(len(labels))
+                           for rank, name in enumerate(order)
+                           if '.'.join(labels[i:]) in domains[name]]
+                self.assertEqual(min(matches)[2], expected, hostname)
+
     def test_templates_are_read_only_and_check_behavior(self):
         behaviors = mrs.provider_behaviors()
         before = [path.read_bytes() for path in mrs.TEMPLATES]
