@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-20 00:07:01（北京时间）
-# 规则数量: 3570
+# 更新时间: 2026-12-20 10:31:37（北京时间）
+# 规则数量: 3572
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -1921,6 +1921,7 @@ payload:
   - speedtest.ihrtelecom.com
   - speedtest.il.mycci.net
   - speedtest.ilitha.com
+  - speedtest.ilpt.com
   - speedtest.image1tech.net
   - speedtest.imais.com.br
   - speedtest.imcloud.tw
@@ -2202,6 +2203,7 @@ payload:
   - speedtest.norwoodlight.com
   - speedtest.novateldigital.com
   - speedtest.novatelekom.com.tr
+  - speedtest.novatio.es
   - speedtest.nrbn.ca
   - speedtest.nrflvaaa.metronetinc.com
   - speedtest.nsxt.eu
