@@ -94,7 +94,11 @@ class BuildTests(unittest.TestCase):
         rules = config['rules']
         for host in ('downloads.claude.ai', 'downloads.cursor.com'):
             self.assertLess(rules.index(f'DOMAIN,{host},CDN'), rules.index('RULE-SET,ai,AI'))
-        self.assertLess(rules.index('RULE-SET,download,CDN'), rules.index('RULE-SET,github,GitHub'))
+        self.assertLess(rules.index('RULE-SET,download,CDN'), rules.index('RULE-SET,cdn,CDN'))
+        self.assertLess(rules.index('RULE-SET,cdn,CDN'), rules.index('RULE-SET,proxy,Proxy'))
+        self.assertNotIn('github', config['rule-providers'])
+        self.assertNotIn('GitHub', {group['name'] for group in config['proxy-groups']})
+        self.assertNotIn('rule-set:github', config['dns']['nameserver-policy'])
         policy = config['dns']['nameserver-policy']
         self.assertTrue(all(url.endswith('#AI') for url in policy['rule-set:ai']))
         for host in ('downloads.claude.ai', 'downloads.cursor.com'):
@@ -164,7 +168,16 @@ class BuildTests(unittest.TestCase):
             'antigravity-cli-auto-updater-974169037036.us-central1.run.app': 'CDN',
             'setup.workos.com': 'Proxy',
             'forwarder.workos.com': 'Proxy',
-            'uploads.github.com': 'GitHub',
+            'github.com': 'Proxy',
+            'api.github.com': 'Proxy',
+            'uploads.github.com': 'Proxy',
+            'raw.githubusercontent.com': 'CDN',
+            'avatars.githubusercontent.com': 'CDN',
+            'github.githubassets.com': 'CDN',
+            'release-assets.githubusercontent.com': 'CDN',
+            'objects.githubusercontent.com': 'CDN',
+            'codeload.github.com': 'CDN',
+            'ghcr.io': 'CDN',
         }.items():
             with self.subTest(hostname=hostname):
                 self.assertEqual(route(hostname), expected)

@@ -51,7 +51,6 @@ dns:
     - RULE-SET,google@cn,real-ip
     - RULE-SET,microsoft@cn,real-ip
     - RULE-SET,download,fake-ip
-    - RULE-SET,github,fake-ip
     - RULE-SET,cdn,fake-ip
     - RULE-SET,google,fake-ip
     - RULE-SET,microsoft,fake-ip
@@ -78,7 +77,6 @@ dns:
     "rule-set:youtube": ["https://dns.google/dns-query#YouTube"]
     "rule-set:apple,google@cn,microsoft@cn": *domestic_dns
     "rule-set:download": *foreign_dns
-    "rule-set:github": ["https://dns.google/dns-query#GitHub"]
     "rule-set:cdn,google,microsoft,proxy": *foreign_dns
     "rule-set:domestic": *domestic_dns
 
@@ -141,12 +139,6 @@ proxy-groups:
     proxies: [Proxy]
     include-all: true
     icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
-
-  - name: GitHub
-    type: select
-    proxies: [Proxy, CDN]
-    include-all: true
-    icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/GitHub.png
 
   - name: Final
     type: select
@@ -218,10 +210,6 @@ rule-providers:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/fakeip-filter.mrs
     path: ./rules/fakeip-filter.mrs
-  github:
-    <<: *md
-    url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/github.mrs
-    path: ./rules/github.mrs
   google:
     <<: *md
     url: https://raw.githubusercontent.com/reddishJade/private_proxy/refs/heads/main/Mihomo/Provider/google.mrs
@@ -308,9 +296,8 @@ rules:
   - RULE-SET,google@cn,DIRECT
   - RULE-SET,microsoft@cn,DIRECT
 
-  # Download before GitHub; dedicated GitHub before generic CDN
+  # Download and CDN traffic before general Proxy
   - RULE-SET,download,CDN
-  - RULE-SET,github,GitHub
   - RULE-SET,cdn,CDN
 
   # Global services

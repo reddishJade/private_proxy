@@ -2,7 +2,7 @@
 
 个人使用的代理规则与配置，主要面向 Mihomo，同时提供 sing-box 规则集、Shadowrocket 配置和 Anywhere 订阅。
 
-AI、YouTube 和 GitHub 使用独立的策略组，下载及 CDN 使用低成本节点，国内服务默认直连。专项规则由本仓库维护，基础规则来自公开上游。
+AI 和 YouTube 使用独立的策略组，下载及 CDN 使用低成本节点，国内服务默认直连。专项规则由本仓库维护，基础规则来自公开上游。
 
 ## Mihomo / FlClash
 
@@ -14,11 +14,10 @@ AI、YouTube 和 GitHub 使用独立的策略组，下载及 CDN 使用低成本
 
 | 策略组 | 流量 | 节点建议 |
 | --- | --- | --- |
-| `Proxy` | 普通境外网站、Google 搜索、Gmail、Microsoft 登录、Telegram Web | 日常代理节点 |
+| `Proxy` | 普通境外网站、Google 搜索、Gmail、Microsoft 登录、GitHub 网页 / API / Git、Telegram Web | 日常代理节点 |
 | `AI` | ChatGPT / Codex、Claude / Claude Code、Gemini / Antigravity、Muse、Grok / Build | 稳定的 AI 节点 |
 | `YouTube` | 网页、API、视频 | 澳门节点 |
-| `GitHub` | 网页、API、Git 操作、Release 上传 | Proxy |
-| `CDN` | Claude Code 安装更新、GitHub Release 资源下载、Codeload、GHCR、通用 CDN、Telegram IP | 低成本、大流量节点 |
+| `CDN` | Claude Code 安装更新、GitHub Raw、Release 资源下载、Codeload、GHCR、通用 CDN、Telegram IP | 低成本、大流量节点 |
 | `Final` | 其余连接 | Proxy、CDN 或 DIRECT |
 
 国内服务、Apple 核心服务、Windows 和 Office 更新，以及指定的 Google FCM / PKI 服务直连。广告、跟踪域名及已知受阻 IP 由 Reject 规则处理。
