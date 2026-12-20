@@ -4,7 +4,7 @@
 
 ## 设计原则
 
-AI、YouTube、GitHub 等专项服务使用本地名单。国内 IP、通用代理、下载和广告拦截复用上游。共享认证、公共云、CDN 和第三方遥测按实际用途分流。
+AI、YouTube 等专项服务使用本地名单。国内 IP、通用代理、下载和广告拦截复用上游。共享认证、公共云、CDN 和第三方遥测按实际用途分流。
 
 游戏、网易云音乐等服务使用通用策略，独立的上游规则可按需订阅。
 
@@ -14,7 +14,6 @@ AI、YouTube、GitHub 等专项服务使用本地名单。国内 IP、通用代�
 | --- | --- | --- | --- |
 | `ai` | domain | AI | 本地 |
 | `youtube` | domain | YouTube | 本地 |
-| `github` | domain | GitHub | 本地 |
 | `apple` | domain | DIRECT | 本地 |
 | `google` / `microsoft` | domain | Proxy | 本地 |
 | `google@cn` / `microsoft@cn` | domain | DIRECT | 本地 |
@@ -35,7 +34,7 @@ AI、YouTube、GitHub 等专项服务使用本地名单。国内 IP、通用代�
 
 `+.example.com` 匹配根域和子域，`example.com` 匹配精确主机。`@ip` 表示 CIDR 规则，`@cn` 表示中国大陆网络环境下的业务例外。
 
-默认配置有 25 个 Provider，其中 23 个使用 MRS，`direct` 和 `applications` 使用 classical YAML。规则目录还提供可读 YAML，以及游戏、流媒体、`skk-*` 和 `dler-*` 等可选规则。
+默认配置有 24 个 Provider，其中 22 个使用 MRS，`direct` 和 `applications` 使用 classical YAML。规则目录还提供可读 YAML，以及游戏、流媒体、`skk-*` 和 `dler-*` 等可选规则。
 
 ## 匹配顺序
 
@@ -52,7 +51,7 @@ Claude/Grok Build 下载例外 → AI → YouTube
   ↓
 Apple → Google/Microsoft 国内例外
   ↓
-Download → GitHub → CDN
+Download → CDN
   ↓
 Google → Microsoft → Proxy → Domestic
   ↓
@@ -75,7 +74,7 @@ Final
 
 [YouTube](../Code/local/youtube.yaml) 包括网站、专属 API、`googlevideo.com` 和图片域名，优先于 Google 与 CDN。
 
-[GitHub](../Code/local/github.yaml) 处理网页、API、Git 和上传。Release 资源、Codeload、对象文件及 GHCR 优先走 CDN。Git clone 可能与网页共用 `github.com`，域名规则无法进一步区分 HTTPS 路径。
+GitHub 网页、API、Git 和上传使用 Proxy；Raw、头像等静态资源及 Release 资源、Codeload、对象文件和 GHCR 按现有 Download / CDN 规则走 CDN。Git clone 可能与网页共用 `github.com`，域名规则无法进一步区分 HTTPS 路径。
 
 Apple 核心服务直连。Google、Microsoft 的境外核心服务走 Proxy，明确的地区服务、FCM、PKI、Windows 和 Office 更新直连。
 
@@ -83,7 +82,7 @@ Telegram 的 [官方 CIDR](https://core.telegram.org/resources/cidr.txt) 走 CDN
 
 ## DNS 与协议
 
-完整模板通过 `fake-ip-filter` 选择真实地址或 Fake-IP，通过 `nameserver-policy` 选择解析器。AI、YouTube、GitHub 的 DoH 使用对应策略组；普通境外流量、Download 和 CDN 的境外 DNS 查询走 Proxy；国内及明确直连服务使用国内解析器。
+完整模板通过 `fake-ip-filter` 选择真实地址或 Fake-IP，通过 `nameserver-policy` 选择解析器。AI、YouTube 的 DoH 使用对应策略组；普通境外流量、Download 和 CDN 的境外 DNS 查询走 Proxy；国内及明确直连服务使用国内解析器。
 
 `nameserver-policy` 按顺序匹配，编辑时保留键的顺序。
 

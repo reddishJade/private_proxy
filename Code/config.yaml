@@ -184,16 +184,6 @@
       format: yaml
       behavior: domain
 
-- path: output/github.yaml
-  format: yaml
-  behavior: domain
-  upstream:
-    local_github:
-      type: file
-      path: "local/github.yaml"
-      format: yaml
-      behavior: domain
-
 - path: output/google.yaml
   format: yaml
   behavior: domain

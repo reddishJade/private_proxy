@@ -6,7 +6,7 @@
 
 | 需要修改的内容 | 文件 |
 | --- | --- |
-| AI、YouTube、GitHub 等专项域名 | [local/](local) |
+| AI、YouTube 等专项域名 | [local/](local) |
 | CDN、Download 本地补充与 LocalSend | [local/](local) |
 | 上游来源、规则类型、过滤及排除项 | [config.yaml](config.yaml) |
 | 默认策略顺序 | [Mihomo/Rule.yaml](../Mihomo/Rule.yaml) 和 [完整模板](../Mihomo/Full_Config/mihomo.yaml) |
