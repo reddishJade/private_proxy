@@ -1,8 +1,8 @@
 # NAME: ChinaIP
 # DESCRIPTION: Sukka china_ip
-# RULES: 5158
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3856; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml); accepted=1302; widened=0; exact skipped=0; unsupported=0; marker=0
+# RULES: 5165
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3855; widened=0; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml); accepted=1310; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaIP
 
 0, 1.1.8.0/24
@@ -3609,7 +3609,6 @@ name = ChinaIP
 0, 45.254.8.0/22
 0, 45.40.192.0/18
 0, 45.61.200.0/23
-0, 45.61.226.0/24
 0, 45.65.20.0/22
 0, 45.67.223.0/24
 0, 45.81.34.0/24
@@ -5024,16 +5023,24 @@ name = ChinaIP
 1, 240a:a080::/25
 1, 240a:a100::/24
 1, 240a:a200::/23
-1, 240a:a400::/27
-1, 240a:a420::/28
-1, 240a:a430::/29
-1, 240a:a438::/31
-1, 240a:a43a::/32
-1, 240a:a43c::/30
-1, 240a:a440::/26
-1, 240a:a480::/25
-1, 240a:a500::/24
-1, 240a:a600::/23
+1, 240a:a400::/24
+1, 240a:a500::/25
+1, 240a:a580::/27
+1, 240a:a5a0::/28
+1, 240a:a5b0::/29
+1, 240a:a5b8::/30
+1, 240a:a5bc::/31
+1, 240a:a5be::/32
+1, 240a:a5c0::/26
+1, 240a:a600::/24
+1, 240a:a700::/25
+1, 240a:a780::/27
+1, 240a:a7a0::/28
+1, 240a:a7b0::/29
+1, 240a:a7b8::/30
+1, 240a:a7bd::/32
+1, 240a:a7be::/31
+1, 240a:a7c0::/26
 1, 240a:a800::/31
 1, 240a:a804::/31
 1, 240a:a807::/32
