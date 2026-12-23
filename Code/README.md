@@ -71,6 +71,7 @@ config.yaml + local/ + HTTP 上游
   → Mihomo/Provider/*.yaml
   → mrs_converter.py → MRS + 只读模板校验
   → singbox_converter.py + sing-box → JSON / SRS
+  → popcat_converter.py → PopCat/generated/*.sgmodule
 ```
 
 主规则逐个检查必选输入，缺失、读取或解析失败、意外为空时终止构建。SKK、Dler 的独立导出允许域名或 IP 拆分为空，并检查废弃列表的替代来源。classical 转换时只保留目标类型支持的规则。

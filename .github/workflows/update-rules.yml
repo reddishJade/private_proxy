@@ -72,10 +72,13 @@ jobs:
                   raise RuntimeError(f'Empty sing-box output for {name}')
           PY
 
+      - name: Generate PopCat modules
+        run: python Code/popcat_converter.py
+
       - name: Publish changed artifacts
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
-          git add -A -- Mihomo/Provider SingBox/Source SingBox/RuleSet
+          git add -A -- Mihomo/Provider SingBox/Source SingBox/RuleSet PopCat/generated
           if git diff --cached --quiet -I '^# 更新时间:'; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
