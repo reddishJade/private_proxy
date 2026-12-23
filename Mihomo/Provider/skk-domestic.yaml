@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-23 11:45:47（北京时间）
-# 规则数量: 874
+# 更新时间: 2026-12-23 16:35:49（北京时间）
+# 规则数量: 877
 payload:
   - +.10010.com
   - +.10086.cn
@@ -64,6 +64,8 @@ payload:
   - +.6600.org
   - +.66law.cn
   - +.71.am.com
+  - +.71edge.com
+  - +.71edge.net
   - +.7766.org
   - +.8686c.com
   - +.88.com
@@ -781,6 +783,7 @@ payload:
   - +.wpscdn.com
   - +.wscn.net
   - +.wukong.com
+  - +.wxlivecdn.com
   - +.x3322.net
   - +.xhscdn.com
   - +.xiachufang.com
