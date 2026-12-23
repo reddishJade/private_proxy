@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-23 16:35:47（北京时间）
-# 规则数量: 57
+# 更新时间: 2026-12-24 02:17:28（北京时间）
+# 规则数量: 58
 payload:
   - +.ai.com
   - +.aistudio.google.com
@@ -53,6 +53,7 @@ payload:
   - daily-cloudcode-pa.googleapis.com
   - daily-cloudcode-pa.sandbox.googleapis.com
   - gateway.ai.cloudflare.com
+  - geminiweb-pa.clients6.google.com
   - jules.google.com
   - openrouter.ai
   - robinfrontend-pa.googleapis.com
