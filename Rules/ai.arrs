@@ -1,7 +1,7 @@
 # NAME: ai
 # DESCRIPTION: Sukka + local ai
 # RULES: 968
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml); accepted=57; widened=20; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml); accepted=58; widened=21; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml); accepted=853; widened=0; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/ai.yaml; accepted=87; widened=41; exact skipped=0; unsupported=0; marker=0
 name = ai

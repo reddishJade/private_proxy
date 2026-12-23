@@ -1,6 +1,6 @@
 {
-  "duplicateCount": 162,
-  "conflictCount": 1757,
+  "duplicateCount": 163,
+  "conflictCount": 1756,
   "byPair": {
     "suffix: ai / download": 4,
     "suffix: ai / global": 8,
@@ -35,12 +35,12 @@
     "suffix: direct / AppleServices": 2,
     "suffix: direct / cdn": 1,
     "duplicate: ChinaDomain / direct": 1,
-    "duplicate: ChinaDomain / domestic_cdn": 22,
+    "duplicate: ChinaDomain / domestic_cdn": 23,
     "duplicate: ChinaDomain / global": 1,
     "suffix: ChinaDomain / download": 2,
     "duplicate: ChinaDomain / MicrosoftCDN": 1,
     "suffix: MicrosoftCDN / download": 33,
-    "suffix: domestic_cdn / ChinaDomain": 23,
+    "suffix: domestic_cdn / ChinaDomain": 22,
     "duplicate: download / global": 9,
     "suffix: download / MicrosoftServices": 16,
     "suffix: download / ChinaDomain": 34,
@@ -993,6 +993,13 @@
     },
     {
       "row": "2, hdslb.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, npmmirror.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -8166,12 +8173,6 @@
       "domain": "ntp7.aliyun.com",
       "broad": "ChinaDomain",
       "suffix": "aliyun.com"
-    },
-    {
-      "narrow": "domestic_cdn",
-      "domain": "registry.npmmirror.com",
-      "broad": "ChinaDomain",
-      "suffix": "npmmirror.com"
     },
     {
       "narrow": "domestic_cdn",

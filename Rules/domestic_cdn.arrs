@@ -1,7 +1,7 @@
 # NAME: domestic_cdn
 # DESCRIPTION: Sukka domestic_cdn
 # RULES: 45
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=45; widened=19; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=45; widened=18; exact skipped=0; unsupported=0; marker=0
 name = domestic_cdn
 
 2, 360buyimg.com
@@ -21,6 +21,7 @@ name = domestic_cdn
 2, longcloud.weixin.com
 2, mediastatic.tencent-cloud.com
 2, music.126.net
+2, npmmirror.com
 2, ntp.aliyun.com
 2, ntp1.aliyun.com
 2, ntp2.aliyun.com
@@ -35,7 +36,6 @@ name = domestic_cdn
 2, qhres2.com
 2, qlogo.cn
 2, qpic.cn
-2, registry.npmmirror.com
 2, res.netease.com
 2, shangri-la.com
 2, shortcloud.weixin.com

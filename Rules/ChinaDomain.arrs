@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # DESCRIPTION: Sukka domestic
-# RULES: 876
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=874; widened=29; exact skipped=0; unsupported=0; marker=0
+# RULES: 879
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=877; widened=29; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaDomain
 
@@ -70,6 +70,8 @@ name = ChinaDomain
 2, 6600.org
 2, 66law.cn
 2, 71.am.com
+2, 71edge.com
+2, 71edge.net
 2, 7766.org
 2, 8686c.com
 2, 88.com
@@ -816,6 +818,7 @@ name = ChinaDomain
 2, www.intel.cn
 2, www.layuicdn.com
 2, www.viayoo.com
+2, wxlivecdn.com
 2, x3322.net
 2, xhscdn.com
 2, xiachufang.com
