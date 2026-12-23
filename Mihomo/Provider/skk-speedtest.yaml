@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-23 02:24:12（北京时间）
-# 规则数量: 3572
+# 更新时间: 2026-12-23 11:46:17（北京时间）
+# 规则数量: 3574
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -2569,6 +2569,7 @@ payload:
   - speedtest.vsm.sh
   - speedtest.vt.mycci.net
   - speedtest.vuduacres.com
+  - speedtest.vulut.com
   - speedtest.vyme.fr
   - speedtest.w-net.us
   - speedtest.wa.edgeix.net.au
@@ -3032,6 +3033,7 @@ payload:
   - spt-noc.umal-nds.com
   - spt-nyc.as13786.net
   - spt-sjo1.edgeuno.com
+  - spt.ipnetbroadband.com
   - spt.valexcloud.com
   - spt1.seed.net.tw
   - spt2.valexcloud.com
