@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-24 02:18:07（北京时间）
-# 规则数量: 3574
+# 更新时间: 2026-12-24 11:50:11（北京时间）
+# 规则数量: 3613
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -183,6 +183,7 @@ payload:
   - bur1speedtest.turktelekom.com.tr
   - bursaspeedtest.pendns.net
   - bytp-speedtest-1.123.net
+  - ca-speedtest.sitehub.com.ng
   - ca00svp-speed11.svc.tds.net
   - cbpuspeed.aspensmart.net
   - cellular-st.pttnz.com
@@ -272,6 +273,7 @@ payload:
   - fast.blackbearfiber.com
   - fast.kabi.tk
   - fastme.ir
+  - fat1-speedtest01.unwiredbb.net
   - fetcy1.seed.net.tw
   - fetdl2.seed.net.tw
   - fetkt1.seed.net.tw
@@ -484,6 +486,7 @@ payload:
   - msk3.companion.t2.ru
   - mspeedtest.linkceara.com.br
   - mtcspeedtest.catskill.net
+  - mtpkca-speedtest-ookla-01.st.charter.com
   - mu.st.spacecore.pro
   - mum-speedtest.digianaspeednet.com
   - mum-speedtest.sanghviinfo.com
@@ -598,6 +601,7 @@ payload:
   - ookla.araujotelecom.com.br
   - ookla.argsment.com
   - ookla.as400442.net
+  - ookla.ayera.com
   - ookla.b2.neptune.net.au
   - ookla.ber-01.testpub.telefonica.de
   - ookla.besttelekom.com.tr
@@ -674,10 +678,12 @@ payload:
   - ookla.speedtest.cnix.cn
   - ookla.speedtest.freethought-internet.co.uk
   - ookla.surnet.com.tr
+  - ookla.sv1.as6453.net
   - ookla.svw.as6453.net
   - ookla.sy1.neptune.net.au
   - ookla.tv2.as6453.net
   - ookla.ukcell.net
+  - ookla.unwiredltd.com
   - ookla.xponnet.com.br
   - ookla01.citynet.net
   - ookla1.1und1-mobilfunk.de
@@ -690,6 +696,7 @@ payload:
   - ookla2.eaglecable.net
   - ookla2.mbspeed.net
   - ookla3.1und1-mobilfunk.de
+  - ookla6.eaglecable.net
   - ooklaserver.aryk.fr
   - ooklaserver.asbn.va.ogital.net
   - ooklaserver.atln.ga.ogital.net
@@ -708,6 +715,8 @@ payload:
   - open.cachefly.net
   - ord-cos1-ookla-1.99.network
   - orl-vm-pro-app-ookl-01.smartcitytelecom.com
+  - ospeed1.cruzio.com
+  - ost-c1-h1.fmt.prodinfra.com
   - owst.gilat.net
   - oxfrma-speedtest-ookla-01.st.charter.com
   - par1speedtest01.skylogic.com
@@ -737,6 +746,7 @@ payload:
   - qoeookla-mimi-01.sys.comcast.net
   - qoeookla-ncst-01.sys.comcast.net
   - qoeookla-rmnd-01.sys.comcast.net
+  - qoeookla-scla-01.sys.comcast.net
   - qoeookla-seat-01.sys.comcast.net
   - qspt.technofiber.net
   - radnc-speedtest-ookla-01.st.charter.com
@@ -777,6 +787,8 @@ payload:
   - serv8.a2jnetwork.in
   - servidor.speedplay.com.br
   - seveninternet.brsserver.com.br
+  - sfosf0003paxiospeedtestserver01.wiline.com
+  - sfosfookla.wiline.com
   - sfosj0096speedtestserver01.wiline.com
   - sfosj0096speedtestserver02.wiline.com
   - sg-bgp-speedtest.nearoute.io
@@ -806,6 +818,7 @@ payload:
   - sllgooklaspeed1.jioconnect.com
   - slrmpqfh-speedtest-01.telus.com
   - smtest.supermedia.pl
+  - snloca-speedtest-ookla-01.st.charter.com
   - sosimhk.datapath.three.com.hk
   - sp-chi-01.ezeefiber.net
   - sp-sea-01.ezeefiber.net
@@ -1214,6 +1227,7 @@ payload:
   - speedtest-chi.dish-wireless.com
   - speedtest-chicago.ripplefiber.com
   - speedtest-coda.noc.gatech.edu
+  - speedtest-conc.waveip.org
   - speedtest-cv-1.zoominternet.net
   - speedtest-dallas.swyftfiber.com
   - speedtest-darwin-nt.optusnet.com.au
@@ -1229,6 +1243,7 @@ payload:
   - speedtest-east.eastlink.ca
   - speedtest-eastburwood.optusnet.com.au
   - speedtest-ebw.optusnet.com.au
+  - speedtest-ebw.telta.de
   - speedtest-engine.primus.ca
   - speedtest-ens-nl.as215248.net
   - speedtest-eqx-sg1.ixtelecom.net
@@ -1519,6 +1534,7 @@ payload:
   - speedtest.ama-networx.net
   - speedtest.amazonasfiber.com.br
   - speedtest.amazontelecom.com.br
+  - speedtest.americancloud.com
   - speedtest.americatelecom.net.br
   - speedtest.amesiaaa.metronetinc.com
   - speedtest.amgtelecomunicaciones.es
@@ -1538,6 +1554,7 @@ payload:
   - speedtest.antisatelecom.es
   - speedtest.aoter.net
   - speedtest.apexbroadband.in
+  - speedtest.apfutura.net
   - speedtest.apnet-rr.com.br
   - speedtest.apnetbv.com.br
   - speedtest.apnic.net
@@ -1562,6 +1579,7 @@ payload:
   - speedtest.ash.rolltide.network
   - speedtest.asimonetworks.com
   - speedtest.asmfibra.es
+  - speedtest.aspirebroadband.net
   - speedtest.asvt.ru
   - speedtest.asymptote.cc
   - speedtest.atccomm.net
@@ -1622,6 +1640,7 @@ payload:
   - speedtest.ca1.colobix.com
   - speedtest.cablevision.at
   - speedtest.cadence.net.uk
+  - speedtest.caltel.com
   - speedtest.capti.com.au
   - speedtest.cascadecomm.com
   - speedtest.cdlan.net
@@ -1663,6 +1682,7 @@ payload:
   - speedtest.co-fi.net
   - speedtest.cod4-server.com
   - speedtest.cogeco.ca
+  - speedtest.colera.jctecnics.net
   - speedtest.coliseunet.com.br
   - speedtest.comunica.com
   - speedtest.comvive.es
@@ -1676,6 +1696,7 @@ payload:
   - speedtest.connectsp.com
   - speedtest.connectzone.in
   - speedtest.connexio.ca
+  - speedtest.consamtelecom.com
   - speedtest.coopesantos.com
   - speedtest.cooptel.ca
   - speedtest.coreix.net
@@ -1781,6 +1802,7 @@ payload:
   - speedtest.extremanetwork.com.br
   - speedtest.eyeit.com.br
   - speedtest.eyg01.nl
+  - speedtest.ezwave.com
   - speedtest.falconet.in
   - speedtest.fastel.net.in
   - speedtest.fastwebnetworks.in
@@ -1945,6 +1967,7 @@ payload:
   - speedtest.instantsupport.co.in
   - speedtest.interligpro.com.br
   - speedtest.internet.one
+  - speedtest.internet314.com
   - speedtest.internetarribes.es
   - speedtest.internetbolaget.nu
   - speedtest.internetsubway.com
@@ -2215,6 +2238,7 @@ payload:
   - speedtest.ny.sptrnd.id
   - speedtest.nyc.elcro.digital
   - speedtest.oa.net
+  - speedtest.oacys.com
   - speedtest.oc.edu
   - speedtest.oceansls.com
   - speedtest.octaplus.uk
@@ -2280,6 +2304,7 @@ payload:
   - speedtest.pnb.vodafoneidea.com
   - speedtest.pnpt.com
   - speedtest.polycomm.net
+  - speedtest.poohslab.xyz
   - speedtest.por-aire.es
   - speedtest.power-speed.at
   - speedtest.powernet.com.ru
@@ -2321,8 +2346,10 @@ payload:
   - speedtest.rfnow.net
   - speedtest.rit.edu
   - speedtest.rlimn.com
+  - speedtest.robinsonhss.com
   - speedtest.rochestercolo.com
   - speedtest.rochmnaa.metronetinc.com
+  - speedtest.rocketbroadband.net
   - speedtest.ropa.de
   - speedtest.roraimanet.com.br
   - speedtest.routinger.com.br
@@ -2335,6 +2362,7 @@ payload:
   - speedtest.saidnettelecom.com.br
   - speedtest.samparkinfo.com
   - speedtest.sandiego.intrepidfiber.com
+  - speedtest.santlloren.jctecnics.net
   - speedtest.sarnettelekom.net.tr
   - speedtest.satellitenetcom.in
   - speedtest.sc1.loopinternet.com
@@ -2389,6 +2417,8 @@ payload:
   - speedtest.slic.com
   - speedtest.snghosting.com
   - speedtest.snnet.com.br
+  - speedtest.sntc.ca.sailx.co
+  - speedtest.softcom.net
   - speedtest.softechinfosol.com
   - speedtest.softether.co.jp
   - speedtest.softwareeni.com
@@ -2456,6 +2486,7 @@ payload:
   - speedtest.technobulut.com
   - speedtest.technofiber.co
   - speedtest.tefenet.com.br
+  - speedtest.tekify.com
   - speedtest.teknosos.com.tr
   - speedtest.telbo.net
   - speedtest.telecablecr.com
@@ -2527,6 +2558,7 @@ payload:
   - speedtest.us-la.kamatera.com
   - speedtest.us-mi2.kamatera.com
   - speedtest.us-ny2.kamatera.com
+  - speedtest.us-sc.kamatera.com
   - speedtest.us-se.kamatera.com
   - speedtest.us-tx.kamatera.com
   - speedtest.us.grupogtd.com
@@ -2542,6 +2574,7 @@ payload:
   - speedtest.valleycom.com
   - speedtest.vanberkelgroep.nl
   - speedtest.vanciscloud.nl
+  - speedtest.vastnetworks.com
   - speedtest.vc.shawcable.net
   - speedtest.vdns.it
   - speedtest.vee.com.tw
@@ -2639,6 +2672,7 @@ payload:
   - speedtest.zenex5ive.com
   - speedtest.zentrointernet.com
   - speedtest.zerospace.cloud
+  - speedtest.zetabroadband.com
   - speedtest.zetrikcloud.com
   - speedtest.zivlinaa.metronetinc.com
   - speedtest.zl.osso.network
@@ -2799,6 +2833,7 @@ payload:
   - speedtest2.aureon.com
   - speedtest2.avatel.es
   - speedtest2.bitsandbyte.co.in
+  - speedtest2.bluefur.net
   - speedtest2.cfoc.tech
   - speedtest2.co-fi.es
   - speedtest2.comvergence.com.au
@@ -3288,6 +3323,7 @@ payload:
   - stosat-pima-01.sys.comcast.net
   - stosat-plfi-08p.sys.comcast.net
   - stosat-rvlt-01.sys.comcast.net
+  - stosat-scla-01.sys.comcast.net
   - stosat-smil-01.sys.comcast.net
   - stosat-tall-01.sys.comcast.net
   - stoshawa.netcrawler.ca
@@ -3346,6 +3382,7 @@ payload:
   - sulfur.burlingtontelecom.net
   - sunmobile.hkspeedtest.com
   - suntechspeedtest.com
+  - surfnetspeedtest.com
   - sv-ookla.geolinks.com
   - syd.speedtest.pttnz.net
   - sydgs2speed4.wireline.com.au
@@ -3372,6 +3409,7 @@ payload:
   - test.intred.it
   - test.logae.net.br
   - test.mycloudvps.net
+  - test.nextlevel.net
   - test.rconnects.com
   - test.rnfibra.com.br
   - test.royalgirl.de
@@ -3497,6 +3535,7 @@ payload:
   - velocidade.csrnetwork.com.br
   - velocidade.danieltechpro.com
   - velocidade.exytelecom.com.br
+  - velocidade.futuredigital.net.br
   - velocidade.gcnetprovedor.com.br
   - velocidade.giga7telecom.com.br
   - velocidade.gtmtelecom.com.br
