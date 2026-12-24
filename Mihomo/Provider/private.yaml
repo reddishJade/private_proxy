@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-24 11:49:18（北京时间）
-# 规则数量: 157
+# 更新时间: 2026-12-25 01:58:24（北京时间）
+# 规则数量: 158
 payload:
   - +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
   - +.10.in-addr.arpa
@@ -94,6 +94,7 @@ payload:
   - +.98.100.in-addr.arpa
   - +.99.100.in-addr.arpa
   - +.a.e.f.ip6.arpa
+  - +.acl4.ssr
   - +.asusrouter.com
   - +.b.e.f.ip6.arpa
   - +.d.f.ip6.arpa
@@ -104,6 +105,8 @@ payload:
   - +.huaweimobilewifi.com
   - +.internal
   - +.invalid
+  - +.ip6-localhost
+  - +.ip6-loopback
   - +.kis.v2.scr.kaspersky-labs.com
   - +.lan
   - +.leike.cc
@@ -112,7 +115,9 @@ payload:
   - +.localhost
   - +.localhost.ptlogin2.qq.com
   - +.localhost.sec.qq.com
+  - +.miwifi.com
   - +.my.router
+  - +.p.to
   - +.peiluyou.com
   - +.phicomm.me
   - +.plex.direct
@@ -130,6 +135,7 @@ payload:
   - +.tplogin.cn
   - +.ts.net
   - +.ui.direct
+  - +.wifi.cmcc
   - +.zte.home
   - asusrouter.com
   - aterm.me
@@ -142,19 +148,14 @@ payload:
   - localhost.work.weixin.qq.com
   - metacubex.github.io
   - metacubexd.pages.dev
-  - miwifi.com
   - mobile.hotspot
   - ntt.setup
   - oasisauth.h3c.com
   - pi.hole
   - repeater.asus.com
   - router.asus.com
-  - routerlogin.com
   - setmeup.arubanetworks.com
   - sing-box-dashboard.sagernet.org
-  - tplogin.cn
   - unifi
   - www.asusrouter.com
-  - www.miwifi.com
-  - www.routerlogin.com
   - yacd.metacubex.one

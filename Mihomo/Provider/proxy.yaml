@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-24 11:49:32（北京时间）
-# 规则数量: 26545
+# 更新时间: 2026-12-25 01:58:40（北京时间）
+# 规则数量: 26550
 payload:
   - +.000webhost.com
   - +.01.org
@@ -3630,6 +3630,7 @@ payload:
   - +.binance.vision
   - +.binanceapi.com
   - +.binancecnt.com
+  - +.binancefuture.com
   - +.binanceru.net
   - +.binancezh.be
   - +.binancezh.biz
@@ -6581,6 +6582,7 @@ payload:
   - +.delltechnologies.com
   - +.delltechnologiescapital.com
   - +.delltechnologiesworld.com
+  - +.delta-dubbing.online
   - +.deltacredit.ru
   - +.deluxe.com.hk
   - +.delvenetworks.com
@@ -19494,6 +19496,7 @@ payload:
   - +.redditspace.com
   - +.redditstatic.com
   - +.redditstatus.com
+  - +.reddituploads.com
   - +.redfaptube.com
   - +.redgifs.com
   - +.redhat.org
@@ -23487,6 +23490,7 @@ payload:
   - +.veporn.com
   - +.vepornhd.club
   - +.veporno.net
+  - +.vercel-analytics.com
   - +.vercel-dns.com
   - +.vercel-insights.com
   - +.vercel-status.com
@@ -23496,6 +23500,7 @@ payload:
   - +.vercel.com
   - +.vercel.dev
   - +.vercel.events
+  - +.vercel.link
   - +.vercel.live
   - +.vercel.pub
   - +.vercel.sh

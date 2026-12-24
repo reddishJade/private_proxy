@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-24 11:49:18（北京时间）
-# 规则数量: 399
+# 更新时间: 2026-12-25 01:58:23（北京时间）
+# 规则数量: 396
 payload:
   - +.123u.com
   - +.17173.com
@@ -89,6 +89,7 @@ payload:
   - +.changyou.com
   - +.chunithm.wahlap.com
   - +.client-update.queniuqe.com
+  - +.cm.steampowered.com
   - +.codm.com
   - +.cowlevel.net
   - +.csgo.com.cn
@@ -275,9 +276,9 @@ payload:
   - +.st.dl.pinyuncloud.com
   - +.steam302.xyz
   - +.steamchina.com
+  - +.steamcontent.com
   - +.steampowered.com.8686c.com
   - +.steampp.net
-  - +.steamserver.net
   - +.steamstatic.com.8686c.com
   - +.steamusercontent.com
   - +.supercellcommunity.cn
@@ -383,18 +384,14 @@ payload:
   - blzdist-ow.necdn.leihuo.netease.com
   - blzdist-phx.necdn.leihuo.netease.com
   - blzdist-wow.necdn.leihuo.netease.com
-  - cdn-ali.content.steamchina.com
-  - cdn-qc.content.steamchina.com
-  - cdn-ws.content.steamchina.com
   - dl.delivery.mp.microsoft.com
-  - dl.steam.clngaa.com
+  - dl.steam.ksyna.com
   - end-api.shallow.ink
   - end.shallow.ink
   - epicgames-download1-1251447533.file.myqcloud.com
   - lv.queniujq.cn
   - st-bak.viv.wanwang.space
-  - st.dl.bscstorage.net
-  - st.dl.eccdnx.com
+  - steampipe.steamcontent.tnkjmec.com
   - tlu.dl.delivery.mp.microsoft.com
   - trts.baishancdnx.cn
   - ubisoftconnect.eo-edgefunctions7.com
