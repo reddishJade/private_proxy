@@ -10,7 +10,7 @@
 
 | 规则 | 条数 | 订阅 | 导入地址 |
 | --- | ---: | --- | --- |
-| ChinaIP | 5,159 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
+| ChinaIP | 5,397 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
 | direct | 164 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs` |
 | ChinaDomain | 879 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs` |
 | domestic_cdn | 45 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs` |
@@ -49,7 +49,7 @@
 
 | 规则 | 条数 | 订阅 | 导入地址 |
 | --- | ---: | --- | --- |
-| cdn | 4,709 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/cdn.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/cdn.arrs` |
+| cdn | 4,710 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/cdn.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/cdn.arrs` |
 | download | 1,987 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/download.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/download.arrs` |
 
 [配置说明](https://github.com/reddishJade/private_proxy/blob/main/Anywhere/README.md) · [规则来源](catalog.json) · [规则审计](audit.json)

@@ -1,7 +1,7 @@
 # NAME: cdn
 # DESCRIPTION: Sukka cdn
-# RULES: 4709
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4706; widened=3473; exact skipped=0; unsupported=0; marker=0
+# RULES: 4710
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4707; widened=3474; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml); accepted=3; widened=0; exact skipped=0; unsupported=0; marker=0
 name = cdn
 
@@ -801,6 +801,7 @@ name = cdn
 2, cdn.cmcmarkets.com
 2, cdn.cms-twdigitalassets.com
 2, cdn.cnn.com
+2, cdn.cnstrc.com
 2, cdn.cnx-software.com
 2, cdn.codeblackbelt.com
 2, cdn.comparitech.com
