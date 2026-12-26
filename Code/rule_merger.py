@@ -19,7 +19,6 @@
 """
 
 import sys
-import os
 import logging
 from pathlib import Path
 
@@ -136,7 +135,7 @@ def main():
         # 创建合并器并执行合并
         logger.info("开始规则合并流程...")
         merger = RulesMerger(config_path)
-        merger.merge_rules(audit_path=os.environ.get("PRIVATE_PROXY_SOURCE_AUDIT"))
+        merger.merge_rules()
         logger.info("规则合并完成！")
         logger.info("所有规则文件已迁移到 %s 目录下。", merger.get_target_provider_dir())
         

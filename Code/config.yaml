@@ -153,9 +153,9 @@
       url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.list"
       format: txt
       behavior: domain
-    bett_connectivity-check:
+    MetaCubeX_connectivity-check:
       type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/connectivity-check.yaml"
+      url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/connectivity-check.yaml"
       format: yaml
       behavior: domain
 
@@ -280,12 +280,17 @@
 - path: output/reject.yaml
   format: yaml
   behavior: domain
-  # Exclude security checks from tracking lists without allowing their parent domains.
+  # Avoid blocking security checks or whole shared service infrastructure.
+  # Explicit child ad rules remain in the reject list.
   exclude_rules:
     - safebrowsing.googleapis.com
     - safebrowsing.googleapis-cn.com
     - token.safebrowsing.apple
     - safebrowsing.urlsec.qq.com
+    - msedge.net
+    - +.msedge.net
+    - gvt2.com
+    - +.gvt2.com
   upstream:
     skk_reject_domainset:
       type: http
@@ -406,7 +411,27 @@
 - path: output/youtube.yaml
   format: yaml
   behavior: domain
+  # DLC (v2fly/domain-list-community/data/youtube), via MetaCubeX's YAML projection.
+  # Keep service-specific endpoints on shared Google infrastructure exact.
+  # Do not claim all ggpht.com/.cn or the entire .youtube TLD.
+  exclude_rules:
+    - +.ggpht.com
+    - ggpht.com
+    - +.ggpht.cn
+    - ggpht.cn
+    - +.youtube
+    - youtube
+    - +.youtube.googleapis.com
+    - +.youtubei.googleapis.com
+    - +.youtubeembeddedplayer.googleapis.com
+    - +.youtube-ui.l.google.com
+    - +.wide-youtube.l.google.com
   upstream:
+    MetaCubeX_youtube:
+      type: http
+      url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml"
+      format: yaml
+      behavior: domain
     local_youtube:
       type: file
       path: "local/youtube.yaml"

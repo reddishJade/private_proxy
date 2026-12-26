@@ -8,6 +8,29 @@ import yaml
 
 from core.merger import RulesMerger
 import mrs_converter as mrs
+from core.provenance import fingerprint
+
+
+def domain_index(entries):
+    """Exact and +. suffix rules, plus their classical equivalents."""
+    exact, suffix = set(), set()
+    for rule in entries:
+        if rule.startswith('DOMAIN,'):
+            exact.add(rule.split(',')[1].lower())
+        elif rule.startswith('DOMAIN-SUFFIX,'):
+            suffix.add(rule.split(',')[1].lower())
+        elif rule.startswith('+.'):
+            suffix.add(rule[2:].lower())
+        elif ',' not in rule and not rule.startswith(('.', '*')):
+            exact.add(rule.lower())
+    return exact, suffix
+
+
+def matches(index, host):
+    exact, suffix = index
+    host = host.lower()
+    labels = host.split('.')
+    return host in exact or any('.'.join(labels[i:]) in suffix for i in range(len(labels)))
 
 
 class BuildTests(unittest.TestCase):
@@ -81,13 +104,70 @@ class BuildTests(unittest.TestCase):
         self.assertIn('rule-set:reject@ip', config['sniffer']['skip-dst-address'])
         hosts = ['safebrowsing.googleapis.com', 'safebrowsing.googleapis-cn.com',
                  'token.safebrowsing.apple', 'safebrowsing.urlsec.qq.com']
+        # Whole shared service roots must not be blocked. Explicit advertisement
+        # subdomains remain eligible for rejection.
+        hosts += ['msedge.net', 'gvt2.com']
         for name in ('reject', 'skk-reject-drop'):
-            blocked = set(yaml.safe_load((mrs.PROVIDERS / f'{name}.yaml').read_bytes())['payload'])
+            index = domain_index(yaml.safe_load(
+                (mrs.PROVIDERS / f'{name}.yaml').read_bytes())['payload'])
             for host in hosts:
-                self.assertNotIn(host, blocked)
-                labels = host.split('.')
-                for i in range(len(labels)):
-                    self.assertNotIn('+.' + '.'.join(labels[i:]), blocked)
+                with self.subTest(provider=name, host=host):
+                    self.assertFalse(matches(index, host), f'{name} blocks {host}')
+
+    def test_reject_exceptions_keep_specific_ad_rules(self):
+        config = next(entry for entry in yaml.safe_load(
+            (mrs.ROOT / 'Code/config.yaml').read_bytes())
+            if entry['path'] == 'output/reject.yaml')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / 'config.yaml'
+            source.write_text('- path: unused.yaml')
+            config['path'] = str(root / 'reject.yaml')
+            RulesMerger(str(source))._write_config_rules(config, [
+                '+.msedge.net', 'msedge.net', '+.gvt2.com', 'gvt2.com',
+                'ads.msedge.net', 'tracker.other.test',
+            ])
+            rules = yaml.safe_load(Path(config['path']).read_bytes())['payload']
+            self.assertEqual(rules, ['ads.msedge.net', 'tracker.other.test'])
+
+    def test_youtube_migration(self):
+        rules = yaml.safe_load((mrs.PROVIDERS / 'youtube.yaml').read_bytes())['payload']
+        index = domain_index(rules)
+        # Historical suffix coverage and exact shared endpoints.
+        for domain in ('googlevideo.com', 'withyoutube.com', 'youtu.be',
+                       'youtube-nocookie.com', 'youtube.com', 'youtubeeducation.com',
+                       'youtubegaming.com', 'youtubekids.com', 'yt.be', 'ytimg.com',
+                       'youtube.co.uk', 'youtube.com.au'):
+            with self.subTest(domain=domain):
+                self.assertTrue(matches(index, domain))
+                self.assertTrue(matches(index, 'www.' + domain))
+        for host in ('youtube.googleapis.com', 'youtubei.googleapis.com',
+                     'yt3.ggpht.com', 'yt3.googleusercontent.com',
+                     'youtubeembeddedplayer.googleapis.com'):
+            self.assertIn(host, index[0])
+            self.assertFalse(matches(index, 'unrelated.' + host))
+        for host in ('ggpht.com', 'ggpht.cn', 'geo0.ggpht.com', 'lh3.googleusercontent.com',
+                     'maps.googleapis.com', 'unrelated.youtube'):
+            self.assertFalse(matches(index, host), f'YouTube consumes shared domain {host}')
+
+    def test_clean_source_fingerprints_are_stable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / 'config.yaml'
+            config.write_text('- path: unused.yaml')
+            merger = RulesMerger(str(config))
+            source = dict(type='http', url='https://example.invalid/list',
+                          format='txt', behavior='domain')
+            with patch.object(merger.fetcher, 'fetch_rules', side_effect=[
+                ['# Updated: yesterday', 'example.org', 'example.org', 'example.com'],
+                ['# Updated: today', 'example.com # comment', 'example.org'],
+            ]):
+                with self.assertLogs('core.merger', 'INFO') as logs1:
+                    merger._process_source(source, 'domain')
+                with self.assertLogs('core.merger', 'INFO') as logs2:
+                    merger._process_source(source, 'domain')
+            self.assertEqual(logs1.output, logs2.output)
+            self.assertIn(fingerprint(['example.org', 'example.com'])['sha256'],
+                          logs1.output[0])
 
     def test_business_routes(self):
         config = yaml.safe_load(mrs.TEMPLATES[1].read_bytes())
@@ -127,37 +207,27 @@ class BuildTests(unittest.TestCase):
 
         def domains(name):
             if name not in cache:
-                exact, suffix = set(), set()
                 provider = 'skk-reject-drop' if name == 'reject-drop' else name
                 entries = yaml.safe_load((mrs.PROVIDERS / f'{provider}.yaml').read_bytes())['payload']
-                for rule in entries:
-                    if rule.startswith('DOMAIN,'):
-                        exact.add(rule.split(',')[1])
-                    elif rule.startswith('DOMAIN-SUFFIX,'):
-                        suffix.add(rule.split(',')[1])
-                    elif rule.startswith('+.'):
-                        suffix.add(rule[2:])
-                    else:
-                        exact.add(rule)
-                cache[name] = exact, suffix
+                cache[name] = domain_index(entries)
             return cache[name]
 
         def route(host):
-            labels = host.split('.')
-            candidates = {'.'.join(labels[i:]) for i in range(len(labels))}
             for rule in config['rules']:
                 parts = rule.split(',')
                 if parts[0] == 'DOMAIN' and parts[1] == host:
                     return parts[2]
                 if (parts[0] == 'RULE-SET'
                         and config['rule-providers'][parts[1]]['behavior'] != 'ipcidr'):
-                    exact, suffix = domains(parts[1])
-                    if host in exact or candidates & suffix:
+                    if matches(domains(parts[1]), host):
                         return parts[2]
             return 'Final'
 
         for hostname, expected in {
             'api.openai.com': 'AI',
+            'www.youtube.com': 'YouTube',
+            'www.youtube.co.uk': 'YouTube',
+            'yt3.ggpht.com': 'YouTube',
             'files.oaiusercontent.com': 'AI',
             'cursor.com': 'AI',
             'api.cursor.com': 'AI',

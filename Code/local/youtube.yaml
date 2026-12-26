@@ -1,16 +1,10 @@
-# YouTube website, API, video and images. Excludes shared Google login/CDN parents.
+# Exact service dependencies on shared Google infrastructure.
+# Base data: https://github.com/v2fly/domain-list-community/blob/master/data/youtube
+# Do not route all Google Photos/Maps or Google API namespaces via YouTube.
 payload:
-  - +.googlevideo.com
-  - +.withyoutube.com
-  - +.youtu.be
-  - +.youtube-nocookie.com
-  - +.youtube.com
-  - +.youtubeeducation.com
-  - +.youtubegaming.com
-  - +.youtubekids.com
-  - +.yt.be
-  - +.ytimg.com
   - youtube.googleapis.com
   - youtubei.googleapis.com
+  - youtubeembeddedplayer.googleapis.com
+  - youtube-ui.l.google.com
+  - wide-youtube.l.google.com
   - yt3.ggpht.com
-  - yt3.googleusercontent.com

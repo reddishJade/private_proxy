@@ -12,7 +12,7 @@ import yaml
 from .constants import RuleSource
 from .fetchers import RuleFetcher
 from .processors import RuleProcessor
-from .provenance import fingerprint, write_json
+from .provenance import fingerprint
 
 
 class RulesMerger:
@@ -24,49 +24,43 @@ class RulesMerger:
         self.fetcher = RuleFetcher()
         self.processor = RuleProcessor()
 
-    def _process_source(self, source: dict, target_behavior: str, record=None) -> list[str]:
+    def _process_source(self, source: dict, target_behavior: str) -> list[str]:
         spec = RuleSource(
             type=source["type"], url=source.get("url", ""), path=source.get("path", ""),
             behavior=source.get("behavior", "classical"), format=source.get("format", "yaml"),
         )
-        rules = self.fetcher.fetch_rules(spec)
-        if record is not None:
-            record.update({
-                "type": spec.type, "location": spec.path or spec.url,
-                "format": spec.format, "source_behavior": spec.behavior,
-                "target_behavior": target_behavior,
-                "parsed": fingerprint([r for r in rules if isinstance(r, str)]),
-            })
-        if not any(isinstance(r, str) and self.processor.clean_rule(r) for r in rules):
+        location = spec.path or spec.url
+        try:
+            rules = self.fetcher.fetch_rules(spec)
+        except Exception as exc:
+            self.logger.error("Required source failed: %s: %s", location, exc)
+            raise
+        clean = [c for rule in rules if isinstance(rule, str)
+                 if (c := self.processor.clean_rule(rule))]
+        if not clean:
             is_comment_only = all(
                 isinstance(r, str) and (not r.strip() or r.strip().startswith("#"))
                 for r in rules
             )
             if source.get("allow_empty_projection") and is_comment_only:
-                if record is not None:
-                    record["projected"] = fingerprint([])
+                self.logger.info("Source %s: empty projection (allowed)", location)
                 return []
             raise ValueError(f"Empty rule source: {spec.path or spec.url}")
         result = self.processor.process_rules(rules, spec.behavior, target_behavior)
         # Split exports may have only one usable behavior. Required inputs stay strict.
         if not result and not source.get("allow_empty_projection"):
             raise ValueError(f"No usable {target_behavior} rules: {spec.path or spec.url}")
-        if record is not None:
-            record["projected"] = fingerprint(result)
+        self.logger.info("Source %s -> %s: cleaned=%s projected=%s",
+                         location, target_behavior, fingerprint(clean), fingerprint(result))
         return result
 
-    def _fetch_sources(self, upstream, behavior, executor, records=None):
+    def _fetch_sources(self, upstream, behavior, executor):
         if not upstream:
             raise ValueError("Missing upstream")
-        futures = []
-        for name, item in upstream.items():
-            record = None
-            if records is not None:
-                record = records[name] = {}
-            futures.append(executor.submit(self._process_source, item, behavior, record))
+        futures = [executor.submit(self._process_source, item, behavior) for item in upstream.values()]
         return [rule for future in futures for rule in future.result()]
 
-    def _write_config_rules(self, config, rules, record=None):
+    def _write_config_rules(self, config, rules):
         path = Path(config["path"])
         include = config.get("include_rule_types")
         if include is not None:
@@ -83,58 +77,37 @@ class RulesMerger:
         else:
             body = yaml.safe_dump({"payload": rules}, allow_unicode=True, sort_keys=False)
             body = re.sub(r"\n- ", "\n  - ", body)
-        if record is not None:
-            record["generated"] = fingerprint(rules)
-            record["exclude_rules"] = sorted(excluded)
-            record["include_rule_types"] = config.get("include_rule_types")
         now = datetime.now(pytz.timezone("Asia/Shanghai")).strftime("%Y-%m-%d %H:%M:%S")
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(f"# 更新时间: {now}（北京时间）\n# 规则数量: {len(rules)}\n{body}", encoding="utf-8")
-        self.logger.info("已生成 %s，共 %d 条规则", path, len(rules))
+        self.logger.info("Generated %s: %s", path, fingerprint(rules))
 
     def get_target_provider_dir(self) -> str:
         return str(Path(__file__).resolve().parents[2] / "Mihomo" / "Provider")
 
-    def merge_rules(self, audit_path=None) -> None:
+    def merge_rules(self) -> None:
         pending = {}
-        report = {"schema": 1, "targets": {}} if audit_path else None
         with ThreadPoolExecutor() as executor:
             for config in self.config:
                 if not config.get("path") or not config.get("upstream"):
                     raise ValueError(f"Missing target path or upstream: {config.get('path')}")
                 behavior = config.get("behavior", "classical")
-                record = None
-                if report is not None:
-                    record = report["targets"][Path(config["path"]).stem] = {
-                        "behavior": behavior, "upstream": {},
-                    }
-                rules = self._fetch_sources(config["upstream"], behavior, executor,
-                                            record["upstream"] if record is not None else None)
+                rules = self._fetch_sources(config["upstream"], behavior, executor)
                 if "supplement" in config:
                     if behavior != "domain":
                         raise ValueError("补充规则仅支持 domain 规则集")
-                    extra_records = None
-                    if record is not None:
-                        extra_records = record["supplement"] = {}
-                        record["supplement_against"] = config["supplement"]["against"]
-                    extra = self._fetch_sources(config["supplement"]["upstream"], behavior, executor,
-                                                extra_records)
-                    pending[config["path"]] = (config, rules, extra, record)
+                    extra = self._fetch_sources(config["supplement"]["upstream"], behavior, executor)
+                    pending[config["path"]] = (config, rules, extra)
                 else:
-                    self._write_config_rules(config, rules, record)
+                    self._write_config_rules(config, rules)
 
-        for config, rules, extra, record in pending.values():
-            _, opposing, opposing_extra, _ = pending[config["supplement"]["against"]]
+        for config, rules, extra in pending.values():
+            _, opposing, opposing_extra = pending[config["supplement"]["against"]]
             accepted = self.processor.exclude_domain_overlaps(extra, opposing + opposing_extra)
-            if record is not None:
-                record["supplement_accepted"] = fingerprint(accepted)
-            self._write_config_rules(config, rules + accepted, record)
+            self._write_config_rules(config, rules + accepted)
 
         destination = Path(self.get_target_provider_dir())
         destination.mkdir(parents=True, exist_ok=True)
         for config in self.config:
             source = Path(config["path"])
             source.replace(destination / source.name)
-
-        if report is not None:
-            write_json(audit_path, report)
