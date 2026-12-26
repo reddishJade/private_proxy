@@ -24,7 +24,7 @@ source .venv/bin/activate
 python -m pip install -r Code/requirements.txt
 
 # 合并主规则和独立上游规则
-(cd Code && python rule_merger.py config.yaml)
+python Code/rule_merger.py
 python Code/skk_ruleset.py
 python Code/dler_ruleset.py
 
@@ -42,7 +42,7 @@ python Code/singbox_converter.py Mihomo/Provider/proxy.yaml SingBox/Source/proxy
 .github/bin/sing-box rule-set compile --output SingBox/RuleSet/proxy.srs SingBox/Source/proxy.json
 ```
 
-[update-rules.yml](../.github/workflows/update-rules.yml) 批量转换 `config.yaml` 中除 `applications` 外的主规则。
+`python Code/singbox_converter.py --all` 批量转换并编译 `config.yaml` 中除 `applications` 外的主规则。
 
 ## 配置格式
 
@@ -77,7 +77,7 @@ config.yaml + local/ + HTTP 上游
 
 MRS 按 behavior 编译：domain/ipcidr 使用 MRS，classical 保留 YAML。转换器只读校验两份模板的路由、Provider 映射、类型、格式、URL、缓存路径和生成文件。
 
-[GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。相关 PR 也执行同样的构建、单元测试与内核配置检查，但不发布生成物。仅 main 的非 PR 构建通过后，将变化的生成物提交至 main。Python 依赖版本固定在 requirements.txt。
+[GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。相关 PR 也执行同样的构建与内核配置检查，但不发布生成物。仅 main 的非 PR 构建通过后，将变化的生成物提交至 main。Python 依赖版本固定在 requirements.txt。
 
 Anywhere 有独立的[构建与发布流程](../.github/workflows/anywhere.yml)，读取仓库 SKK YAML 快照及 `Anywhere/catalog.yaml` 声明的本地补充，生成至 `anywhere-published` 分支。
 
