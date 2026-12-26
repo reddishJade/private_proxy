@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 from io import BytesIO
 from pathlib import Path, PurePosixPath
 from tempfile import TemporaryDirectory
-from urllib.parse import quote, unquote, urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 from zipfile import ZipFile
 
 import requests
@@ -16,7 +16,6 @@ from rule_merger import PROVIDER_DIR, download, merge_rules
 
 SKK_INDEX = "https://ruleset.skk.moe/"
 DLER_ARCHIVE = "https://codeload.github.com/dler-io/Rules/zip/refs/heads/main"
-DLER_RAW = "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider"
 
 
 class Links(HTMLParser):
@@ -64,12 +63,12 @@ def skk_sources(url):
 
     for (category, name), (url, fmt) in sorted(entries.items()):
         behavior = {"domainset": "domain", "non_ip": "classical", "ip": "ipcidr"}[category]
-        yield name, url, fmt, behavior, behavior == "classical" or (
+        yield name, {"type": "http", "url": url}, fmt, behavior, behavior == "classical" or (
             category == "ip" and name.startswith("stream_")
         )
 
 
-def dler_sources(api_url):
+def dler_sources(api_url, directory):
     entries = {}
     if api_url:
         response = requests.get(api_url, headers={
@@ -88,7 +87,7 @@ def dler_sources(api_url):
             url = item.get("download_url")
             if not isinstance(url, str) or not url:
                 raise ValueError(f"Missing Dler URL for {filename}")
-            entries[safe_name(Path(filename).stem.lower())] = url
+            entries[safe_name(Path(filename).stem.lower())] = {"type": "http", "url": url}
     else:
         response = requests.get(DLER_ARCHIVE, timeout=30)
         response.raise_for_status()
@@ -97,18 +96,21 @@ def dler_sources(api_url):
                 path = PurePosixPath(member.filename)
                 if (not member.is_dir() and path.parts[1:-1] == ("Clash", "Provider")
                         and path.suffix.lower() in {".yaml", ".yml"}):
-                    entries[safe_name(path.stem.lower())] = f"{DLER_RAW}/{quote(path.name)}"
-    for name, url in sorted(entries.items()):
-        yield name, url, "yaml", "classical", True
+                    name = safe_name(path.stem.lower())
+                    source = directory / f"source-{name}.yaml"
+                    source.write_bytes(archive.read(member))
+                    entries[name] = {"type": "file", "path": str(source)}
+    for name, source in sorted(entries.items()):
+        yield name, source, "yaml", "classical", True
 
 
 def catalog_configs(entries, prefix, output):
     grouped = defaultdict(list)
-    for name, url, fmt, behavior, allow_empty in entries:
+    for name, source, fmt, behavior, allow_empty in entries:
         for target in ("domain", "ipcidr") if behavior == "classical" else (behavior,):
             suffix = "@ip" if target == "ipcidr" else ""
             grouped[prefix + name + suffix, target].append({
-                "type": "http", "url": url, "format": fmt, "behavior": behavior,
+                **source, "format": fmt, "behavior": behavior,
                 "allow_empty_projection": allow_empty,
             })
     return [
@@ -127,10 +129,11 @@ def main(catalog):
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
-    entries = list(skk_sources(args.index_url) if catalog == "skk" else dler_sources(args.api_url))
     prefix = catalog + "-"
     with TemporaryDirectory(dir=PROVIDER_DIR.parent) as temporary:
-        configs = catalog_configs(entries, prefix, Path(temporary))
+        output = Path(temporary)
+        entries = list(skk_sources(args.index_url) if catalog == "skk" else dler_sources(args.api_url, output))
+        configs = catalog_configs(entries, prefix, output)
         if not configs:
             raise ValueError(f"No supported {catalog} providers found")
         logging.info("Discovered %d sources and %d targets", len(entries), len(configs))
