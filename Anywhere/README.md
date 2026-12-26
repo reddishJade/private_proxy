@@ -34,7 +34,7 @@ python -m pip install -r Code/requirements.txt
 python Code/anywhere_converter.py
 ```
 
-默认输出 `Anywhere/dist`。独立的 [GitHub Actions](../.github/workflows/anywhere.yml) 每 12 小时（UTC 01:30、13:30）、手动触发及相关配置变化时构建，发布至 `anywhere-published` 分支。
+默认输出 `Anywhere/dist`。独立的 [GitHub Actions](../.github/workflows/anywhere.yml) 在 main 主规则构建成功后执行（通常每 12 小时），也可手动触发，读取已发布的 Provider 快照并发布至 `anywhere-published` 分支。
 
 [规则文件](https://github.com/reddishJade/private_proxy/tree/anywhere-published/Rules) · [来源与转换报告](https://github.com/reddishJade/private_proxy/blob/anywhere-published/catalog.json) · [重复及后缀重叠报告](https://github.com/reddishJade/private_proxy/blob/anywhere-published/audit.json)
 

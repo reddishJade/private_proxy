@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - Code/**
+      - Anywhere/**
+      - .github/workflows/anywhere.yml
       - Mihomo/Full_Config/mihomo.yaml
       - Mihomo/Rule.yaml
       - .github/bin/**
@@ -16,6 +18,8 @@ on:
     branches: [main]
     paths:
       - Code/**
+      - Anywhere/**
+      - .github/workflows/anywhere.yml
       - Mihomo/Full_Config/mihomo.yaml
       - Mihomo/Rule.yaml
       - .github/bin/**
