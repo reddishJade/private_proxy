@@ -79,7 +79,7 @@ MRS 按 behavior 编译：domain/ipcidr 使用 MRS，classical 保留 YAML。转
 
 [GitHub Actions](../.github/workflows/update-rules.yml) 每 12 小时、手动触发或相关代码及模板变更时执行。相关 PR 也执行同样的构建与内核配置检查，但不发布生成物。仅 main 的非 PR 构建通过后，将变化的生成物提交至 main。Python 依赖版本固定在 requirements.txt。
 
-Anywhere 有独立的[构建与发布流程](../.github/workflows/anywhere.yml)，读取仓库 SKK YAML 快照及 `Anywhere/catalog.yaml` 声明的本地补充，生成至 `anywhere-published` 分支。
+Anywhere 的[发布流程](../.github/workflows/anywhere.yml) 在 main 主规则构建成功后执行，也可手动触发。它读取最新的 Provider YAML 及 `Anywhere/catalog.yaml` 声明的补充来源，生成至 `anywhere-published` 分支。
 
 ## 回归验收
 

@@ -1,16 +1,10 @@
 name: Update Anywhere rules
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 1,13 * * *'
-  push:
+  workflow_run:
+    workflows: [update rules]
+    types: [completed]
     branches: [main]
-    paths:
-      - 'Anywhere/**'
-      - 'Code/anywhere_converter.py'
-      - 'Code/local/download.yaml'
-      - 'Code/requirements.txt'
-      - '.github/workflows/anywhere.yml'
 permissions:
   contents: read
 concurrency:
@@ -18,6 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request'))
     runs-on: ubuntu-latest
     permissions:
       contents: write
