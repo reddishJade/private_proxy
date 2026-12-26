@@ -34,6 +34,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: ${{ github.event_name != 'pull_request' }}
+          fetch-depth: 2
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.10"
@@ -41,10 +42,17 @@ jobs:
       - run: pip install -r Code/requirements.txt
 
       - name: Build and verify Mihomo providers
+        env:
+          AUDIT_BASE: ${{ github.event.pull_request.base.sha || github.sha }}
         run: |
-          (cd Code && python rule_merger.py config.yaml)
+          if ! git cat-file -e "${AUDIT_BASE}^{commit}"; then
+            git fetch --depth=1 origin "$AUDIT_BASE"
+          fi
+          python Code/source_audit.py --validate-catalog
+          (cd Code && PRIVATE_PROXY_SOURCE_AUDIT="$RUNNER_TEMP/rule-audit/source-inputs.json" python rule_merger.py config.yaml)
           python Code/skk_ruleset.py
           python Code/dler_ruleset.py
+          python Code/source_audit.py --base-ref "$AUDIT_BASE" --output "$RUNNER_TEMP/rule-audit/semantic-diff.json"
           python Code/mrs_converter.py
           python -m unittest discover -s Code
           .github/bin/mihomo -d "$RUNNER_TEMP" -f "$PWD/Mihomo/Full_Config/mihomo.yaml" -t
@@ -74,6 +82,14 @@ jobs:
 
       - name: Generate PopCat modules
         run: python Code/popcat_converter.py
+
+      - name: Retain source and semantic audit reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: rule-audit
+          path: ${{ runner.temp }}/rule-audit
+          if-no-files-found: ignore
 
       - name: Publish changed artifacts
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

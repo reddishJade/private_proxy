@@ -1,0 +1,42 @@
+name: Monitor official rule evidence
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: official-rule-evidence
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: pip install -r Code/requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: .reference-cache
+          key: official-evidence-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: official-evidence-v1-
+      - name: Compare official reference candidates
+        run: |
+          python Code/reference_snapshot.py --previous .reference-cache/references.json --output .reference-cache/references.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: official-reference-candidates
+          path: .reference-cache/references.json
+      - uses: actions/cache/save@v4
+        with:
+          path: .reference-cache
+          key: official-evidence-v1-${{ github.run_id }}-${{ github.run_attempt }}

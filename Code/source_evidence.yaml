@@ -1,0 +1,110 @@
+# Evidence references are review inputs, not automatically imported rules.
+# Existing curated payloads remain a baseline; individual claims are not
+# certified merely because a document is referenced here.
+schema: 1
+sources:
+  openai_network:
+    kind: official
+    url: https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
+    scope: ChatGPT network requirements; shared identity, telemetry and CDN need separate policy review.
+  anthropic_network:
+    kind: official
+    url: https://code.claude.com/docs/en/network-config
+    scope: Claude Code API, authentication, downloads and operational dependencies.
+  antigravity_network:
+    kind: official
+    url: https://antigravity.google/docs/business/networking/
+    scope: Antigravity enterprise endpoints, updates and service dependencies.
+  gemini_code_assist:
+    kind: official
+    url: https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
+    scope: Gemini Code Assist service endpoints.
+  grok_build_network:
+    kind: official
+    url: https://docs.grok.com/build/agents-window/enterprise/network-configuration
+    scope: Grok Build network requirements and third-party dependencies.
+  google_maps_network:
+    kind: official
+    url: https://developers.google.com/maps/domains
+    scope: Negative evidence for YouTube-only classification of shared Google hosts.
+  google_fcm:
+    kind: official
+    url: https://firebase.google.com/docs/cloud-messaging/network-configuration
+    scope: Android messaging and enrollment; does not establish regional direct reachability.
+  google_pki:
+    kind: official
+    url: https://developers.google.com/public-key-infrastructure
+    scope: Google Trust Services and PKI.
+  apple_network:
+    kind: official
+    url: https://support.apple.com/en-us/101555
+    scope: Apple device activation, updates, core services, identity and certificate checks.
+  microsoft_windows:
+    kind: official
+    url: https://learn.microsoft.com/en-us/windows/privacy/windows-11-endpoints-non-enterprise-editions
+    scope: Windows and Office system endpoints; not itself a regional reachability list.
+  microsoft_365:
+    kind: official
+    url: https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges
+    scope: Microsoft 365 service endpoint categories and machine-readable data.
+  community_dlc:
+    kind: community
+    url: https://github.com/v2fly/domain-list-community/tree/master/data
+    scope: Candidate service domains; original attributes and includes require correct interpretation.
+  community_dler:
+    kind: community
+    url: https://github.com/dler-io/Rules
+    scope: Candidate service and FCM categories.
+  community_sukka:
+    kind: community
+    url: https://ruleset.skk.moe/
+    scope: Service, system, CDN and download categories.
+  community_google_cn:
+    kind: community
+    url: https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf
+    scope: Regional DNS candidates, not a guarantee of direct connectivity.
+local:
+  local/ai.yaml:
+    review: baseline
+    sources: [openai_network, anthropic_network, antigravity_network, gemini_code_assist, grok_build_network, community_dlc, community_dler, community_sukka]
+    policy: Core AI traffic and relevant service-specific dependencies; telemetry is evaluated by purpose and policy, not ownership alone. No automatic ingestion.
+  local/apple.yaml:
+    review: baseline
+    sources: [apple_network, community_dlc, community_sukka]
+    policy: Apple core services direct; shared cloud or other specialized service dependencies reviewed separately.
+  local/applications.yaml:
+    review: baseline
+    sources: []
+    policy: Local explicit process rule for LocalSend.
+  local/cdn.yaml:
+    review: baseline
+    sources: [community_sukka, community_dlc]
+    policy: CDN fallback; YouTube specialization has precedence.
+  local/download.yaml:
+    review: baseline
+    sources: [anthropic_network, antigravity_network, grok_build_network, community_sukka]
+    policy: Application downloads and static assets use a separate exit; authenticated uploads retain normal routing.
+  local/google.yaml:
+    review: baseline
+    sources: [google_maps_network, community_dlc]
+    policy: Core Google fallback, not generic third-party cloud tenant suffixes.
+  local/google@cn.yaml:
+    review: baseline
+    sources: [google_fcm, google_pki, community_google_cn, community_dler]
+    policy: Explicit local services, FCM and PKI exceptions; regional reachability is a separate claim.
+  local/microsoft.yaml:
+    review: baseline
+    sources: [microsoft_365, microsoft_windows, community_sukka, community_dlc]
+    policy: Core Microsoft services; generic hosting and GitHub are not absorbed solely by ownership.
+  local/microsoft@cn.yaml:
+    review: baseline
+    sources: [microsoft_windows, microsoft_365, community_sukka, community_dlc]
+    policy: Explicit regional services and system update exceptions; no automatic @cn expansion.
+  local/proxy.yaml:
+    review: baseline
+    sources: [openai_network]
+    policy: Shared authentication follows normal Proxy rather than a dedicated AI exit.
+  local/youtube.yaml:
+    review: baseline
+    sources: [community_dlc, google_maps_network]
+    policy: Dedicated YouTube exit; shared ggpht.com does not qualify as YouTube-only. Official positive full list not yet established.
