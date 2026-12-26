@@ -1,6 +1,6 @@
 {
-  "duplicateCount": 163,
-  "conflictCount": 1756,
+  "duplicateCount": 164,
+  "conflictCount": 1759,
   "byPair": {
     "suffix: ai / download": 4,
     "suffix: ai / global": 8,
@@ -20,8 +20,8 @@
     "suffix: cdn / MicrosoftServices": 53,
     "duplicate: MicrosoftServices / cdn": 8,
     "suffix: cdn / ChinaDomain": 4,
-    "duplicate: cdn / download": 5,
-    "suffix: download / global": 469,
+    "duplicate: cdn / download": 6,
+    "suffix: download / global": 471,
     "duplicate: Telegram / cdn": 1,
     "suffix: cdn / Telegram": 10,
     "duplicate: ChinaDomain / cdn": 1,
@@ -42,7 +42,7 @@
     "suffix: MicrosoftCDN / download": 33,
     "suffix: domestic_cdn / ChinaDomain": 22,
     "duplicate: download / global": 9,
-    "suffix: download / MicrosoftServices": 16,
+    "suffix: download / MicrosoftServices": 17,
     "suffix: download / ChinaDomain": 34,
     "suffix: download / cdn": 20,
     "duplicate: MicrosoftCDN / download": 2,
@@ -268,6 +268,13 @@
       "ids": [
         "cdn",
         "global"
+      ]
+    },
+    {
+      "row": "2, cursor-cdn.com",
+      "ids": [
+        "cdn",
+        "download"
       ]
     },
     {
@@ -8236,6 +8243,12 @@
     },
     {
       "narrow": "download",
+      "domain": "anysphere-binaries.s3.us-east-1.amazonaws.com",
+      "broad": "global",
+      "suffix": "amazonaws.com"
+    },
+    {
+      "narrow": "download",
       "domain": "api-updates.orbstack.dev",
       "broad": "global",
       "suffix": "orbstack.dev"
@@ -8545,6 +8558,18 @@
       "domain": "ctldl.windowsupdate.com",
       "broad": "MicrosoftServices",
       "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "download",
+      "domain": "cursor.blob.core.windows.net",
+      "broad": "global",
+      "suffix": "windows.net"
+    },
+    {
+      "narrow": "download",
+      "domain": "cursor.blob.core.windows.net",
+      "broad": "MicrosoftServices",
+      "suffix": "windows.net"
     },
     {
       "narrow": "download",

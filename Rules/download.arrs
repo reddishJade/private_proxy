@@ -1,9 +1,9 @@
 # NAME: download
-# DESCRIPTION: Sukka + local download
-# RULES: 1987
+# DESCRIPTION: Sukka + private_proxy download
+# RULES: 1990
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml); accepted=1971; widened=1435; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/download.yaml; accepted=10; widened=10; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/download.yaml; accepted=13; widened=11; exact skipped=0; unsupported=0; marker=0
 name = download
 
 0, 162.208.16.0/24
@@ -32,6 +32,7 @@ name = download
 2, anorien.csc.warwick.ac.uk
 2, antigravity-cli-auto-updater-974169037036.us-central1.run.app
 2, antigravity-hub-auto-updater-974169037036.us-central1.run.app
+2, anysphere-binaries.s3.us-east-1.amazonaws.com
 2, apache-mirror.rbc.ru
 2, apache.40b.nl
 2, apache.cbox.biz
@@ -237,6 +238,9 @@ name = download
 2, ctan.tetaneutral.net
 2, ctan.uib.no
 2, ctldl.windowsupdate.com
+2, cursor-cdn.com
+2, cursor.blob.core.windows.net
+2, cursorapi.com
 2, d.myani.org
 2, d2.myani.org
 2, dafi.inf.um.es
@@ -778,7 +782,6 @@ name = download
 2, lzip.nongnu.org
 2, mac-release-static.stash.ws
 2, mapgen-fi-1.comaps.app
-2, marketplace.cursorapi.com
 2, maven.fabricmc.net
 2, maven.google.com
 2, maven.is-quite.gay

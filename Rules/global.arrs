@@ -1,8 +1,7 @@
 # NAME: global
-# DESCRIPTION: Sukka + local global
-# RULES: 1170
+# DESCRIPTION: Sukka global
+# RULES: 1168
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-global.yaml); accepted=1168; widened=7; exact skipped=0; unsupported=100; marker=0
-# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/proxy.yaml; accepted=2; widened=2; exact skipped=0; unsupported=0; marker=0
 name = global
 
 2, 123av.com
@@ -360,7 +359,6 @@ name = global
 2, fly.dev
 2, fly.io
 2, forbes.com
-2, forwarder.workos.com
 2, fosshub.com
 2, foxnews.com
 2, framer.com
@@ -890,7 +888,6 @@ name = global
 2, serverfault.com
 2, serviporno.com
 2, setapp.com
-2, setup.workos.com
 2, sex.com
 2, sf.net
 2, sfmcompile.club
