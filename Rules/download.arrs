@@ -1,7 +1,7 @@
 # NAME: download
 # DESCRIPTION: Sukka + private_proxy download
-# RULES: 1990
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml); accepted=1971; widened=1435; exact skipped=0; unsupported=0; marker=0
+# RULES: 1989
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download.yaml); accepted=1970; widened=1434; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-download@ip.yaml); accepted=11; widened=0; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Code/local/download.yaml; accepted=13; widened=11; exact skipped=0; unsupported=0; marker=0
 name = download
@@ -1253,7 +1253,6 @@ name = download
 2, mirrors.accretive-networks.net
 2, mirrors.advancedhosters.com
 2, mirrors.ae-online.de
-2, mirrors.aliyun.com
 2, mirrors.arpnetworks.com
 2, mirrors.asnet.am
 2, mirrors.atlas.net.co

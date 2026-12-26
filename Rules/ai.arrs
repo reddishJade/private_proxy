@@ -1,9 +1,9 @@
 # NAME: ai
 # DESCRIPTION: Sukka + private_proxy ai
-# RULES: 968
+# RULES: 1003
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml); accepted=58; widened=21; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml); accepted=853; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Mihomo/Provider/ai.yaml; accepted=87; widened=41; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Mihomo/Provider/ai.yaml; accepted=132; widened=64; exact skipped=0; unsupported=0; marker=0
 name = ai
 
 0, 102.37.57.54/32
@@ -863,6 +863,7 @@ name = ai
 2, agent-stores.s3.amazonaws.com
 2, agent-stores.s3.us-east-1.amazonaws.com
 2, ai.com
+2, ai.dev
 2, ai.google.dev
 2, ai.studio
 2, aicode.clients.google.com
@@ -875,6 +876,8 @@ name = ai
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
 2, alkalimakersuite-pa.clients6.google.com
+2, alkalimakersuiteapplets.pa.clients.google.com
+2, alkalimakersuiteapplets.pa.clients6.google.com
 2, anthropic.com
 2, anthropic.team
 2, antigravity-pa.googleapis.com
@@ -890,11 +893,15 @@ name = ai
 2, appsgenaiserver-pa.googleapis.com
 2, bard.google.com
 2, bridge.claudeusercontent.com
+2, browser-intake-datadoghq.com
+2, browser-intake-us5-datadoghq.com
 2, businessaicode.eu.rep.googleapis.com
 2, businessaicode.googleapis.com
 2, businessaicode.mtls.googleapis.com
 2, businessaicode.us.rep.googleapis.com
 2, cdn.openaimerge.com
+2, cdn.workos.com
+2, challenges.cloudflare.com
 2, chat.com
 2, chatgpt.com
 2, chatgpt.livekit.cloud
@@ -923,6 +930,10 @@ name = ai
 2, deepmind.com
 2, deepmind.google
 2, dify.ai
+2, flow.google
+2, flow.google.com
+2, forwarder.workos.com
+2, frontend-apps-multi-region.workos.com
 2, g.ai
 2, gateway.ai.cloudflare.com
 2, geller-pa.googleapis.com
@@ -931,26 +942,46 @@ name = ai
 2, gemini.gstatic.com
 2, geminiweb-pa.clients.google.com
 2, geminiweb-pa.clients6.google.com
+2, gemma.ai
 2, generativeai.google
 2, generativelanguage.googleapis.com
 2, grok.com
 2, grok.x.com
 2, grokbot.com
+2, grokipedia.com
 2, grokusercontent.com
 2, groq.com
+2, hcaptcha.com
 2, host.livekit.cloud
+2, http-intake.logs.us5.datadoghq.com
+2, images.workoscdn.com
 2, jasper.ai
+2, jules.google
 2, jules.google.com
+2, labs.google
+2, labs.google.com
+2, labstailwind.pa.googleapis.com
 2, makersuite.google.com
 2, meta.ai
 2, metaaiusercontent.com
 2, metaaivm.com
 2, muse.ai
+2, notebook.google
+2, notebook.google.com
+2, notebooklm-pa.googleapis.com
 2, notebooklm.google
 2, notebooklm.google.com
+2, notebooklm.googleapis.com
+2, o1158394.ingest.us.sentry.io
+2, o207216.ingest.sentry.io
+2, o207216.ingest.us.sentry.io
+2, o33249.ingest.sentry.io
+2, o33249.ingest.us.sentry.io
 2, oaistatic.com
 2, oaistatsig.com
 2, oaiusercontent.com
+2, opal.google
+2, opal.google.com
 2, openai.com
 2, openai.com.cdn.cloudflare.net
 2, openaiapi-site.azureedge.net
@@ -966,11 +997,15 @@ name = ai
 2, proactivebackend-pa.googleapis.com
 2, production-openaicom-storage.azureedge.net
 2, robinfrontend-pa.googleapis.com
+2, rum.browser-intake-datadoghq.com
 2, servd-anthropic-website.b-cdn.net
 2, server.codeium.com
 2, server.self-serve.windsurf.com
+2, setup.workos.com
 2, sora.com
+2, stitch.withgoogle.com
 2, turn.livekit.cloud
 2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com
+2, workos.imgix.net
 2, x.ai

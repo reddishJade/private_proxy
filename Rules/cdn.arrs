@@ -1,7 +1,7 @@
 # NAME: cdn
 # DESCRIPTION: Sukka cdn
-# RULES: 4710
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4707; widened=3474; exact skipped=0; unsupported=0; marker=0
+# RULES: 4713
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4710; widened=3476; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml); accepted=3; widened=0; exact skipped=0; unsupported=0; marker=0
 name = cdn
 
@@ -247,6 +247,7 @@ name = cdn
 2, assets.cmcmarkets.com
 2, assets.codeguru.com
 2, assets.codepen.io
+2, assets.coderabbit.ai
 2, assets.coinbase.com
 2, assets.coingecko.com
 2, assets.context.ly
@@ -1705,6 +1706,7 @@ name = cdn
 2, eggjs.org
 2, ehgt.org
 2, eightcha.com
+2, elfsightcdn.com
 2, els-cdn.com
 2, embed-audio.cnevids.com
 2, embed-cloudfront.wistia.com
@@ -2884,6 +2886,7 @@ name = cdn
 2, media.inhumanity.com
 2, media.invisioncic.com
 2, media.istockphoto.com
+2, media.jewelfeed.com
 2, media.karousell.com
 2, media.kit.com
 2, media.lantern.io

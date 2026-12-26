@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # DESCRIPTION: Sukka domestic
-# RULES: 879
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=877; widened=29; exact skipped=0; unsupported=0; marker=0
+# RULES: 881
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=879; widened=29; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaDomain
 
@@ -495,6 +495,7 @@ name = ChinaDomain
 2, ksurl.cn
 2, ksyun.com
 2, ku6.com
+2, kuaishou.cn
 2, kuaishou.com
 2, kuaishouzt.com
 2, kugou.com
@@ -722,6 +723,7 @@ name = ChinaDomain
 2, soulapp.cn
 2, speedtest.cn
 2, sspai.com
+2, ssrcdn.com
 2, staticdn.net
 2, steam.clngaa.com
 2, steam.ksyna.com
