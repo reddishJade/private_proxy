@@ -4,7 +4,7 @@
 
 ## 设计原则
 
-AI、YouTube 等专项服务使用本地名单。国内 IP、通用代理、下载和广告拦截复用上游。共享认证、公共云、CDN 和第三方遥测按实际用途分流。
+AI、YouTube 等专项服务优先复用细粒度上游，保留必要的本地补充。国内 IP、通用代理、下载和广告拦截复用上游。共享认证、公共云、CDN 和第三方遥测按实际用途分流。
 
 游戏、网易云音乐等服务使用通用策略，独立的上游规则可按需订阅。
 
@@ -12,23 +12,27 @@ AI、YouTube 等专项服务使用本地名单。国内 IP、通用代理、下�
 
 | Provider | 类型 | 默认用途 | 来源 |
 | --- | --- | --- | --- |
-| `ai` | domain | AI | 本地 |
-| `youtube` | domain | YouTube | 本地 |
+| `ai` | domain | AI | Claude/OpenAI 完整版 + Gemini、Grok、Cursor 等 |
+| `claude` / `claude@full` | domain | 可独立订阅 | DLC + [Anthropic 文档](https://code.claude.com/docs/en/network-config) |
+| `openai` / `openai@full` | domain | 可独立订阅 | DLC + [OpenAI 文档](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) |
+| `gemini` / `grok` / `cursor` | domain | 可独立订阅 | DLC 细粒度文件 + 本地补充 |
+| `youtube` | domain | YouTube | DLC 经 MetaCubeX + 精确补充 |
 | `apple` | domain | DIRECT | 本地 |
 | `google` / `microsoft` | domain | Proxy | 本地 |
 | `google@cn` / `microsoft@cn` | domain | DIRECT | 本地 |
 | `download` / `cdn` | domain | CDN | Sukka + 本地补充 |
 | `download@ip` / `cdn@ip` | ipcidr | CDN | Sukka |
 | `telegram@ip` | ipcidr | CDN | Telegram 官方 CIDR |
-| `proxy` / `domestic` | domain | Proxy / DIRECT | Sukka、Dler、DustinWin；Proxy 含本地共享认证补充 |
+| `proxy` / `domestic` | domain | Proxy / DIRECT | Sukka、Dler、DustinWin |
 | `domestic@ip` | ipcidr | DIRECT | Sukka、Dler、bett |
 | `private` / `private@ip` | domain / ipcidr | DIRECT | Sukka、DustinWin、bett |
 | `direct` | classical | DIRECT | Sukka，仅精确域名和后缀 |
 | `applications` | classical | LocalSend 直连 | 本地 |
-| `reject` / `reject@ip` | domain / ipcidr | REJECT | 多上游合并 |
+| `reject` | domain | REJECT | Bett、AWAvenue、Sukka no-drop；过滤 AI 重叠 |
+| `reject@ip` | ipcidr | REJECT | 原有 IP 上游 |
 | `reject-drop` | domain | REJECT-DROP | Sukka 独立导出 |
 | `connectivity-check` | domain | 80 端口直连、DNS 过滤 | MetaCubeX 外部规则 |
-| `fakeip-filter` | domain | Real-IP 例外 | DustinWin、bett |
+| `fakeip-filter` | domain | Real-IP 例外 | DustinWin、MetaCubeX |
 
 [Code/config.yaml](../Code/config.yaml) 定义上游及过滤条件。`reject-drop` 引用 `skk-reject-drop.mrs`。
 
@@ -66,13 +70,13 @@ Final
 
 远端代理解析域名时，最终目标 IP 由远端决定。需要严格限制目标地址时，应配合系统和远端的出站策略。
 
-广告拦截优先于普通业务规则。构建时排除四个 Safe Browsing 安全检查主机。
+广告拦截优先于普通业务规则。构建时排除 Safe Browsing 安全检查、已知误杀与 AI 完整版有域名匹配重叠的广告条目；独立 `skk-*` / `dler-*` 保持上游导出的原有语义。
 
 ## 专项业务
 
-[AI](../Code/local/ai.yaml) 覆盖 ChatGPT/Codex、Claude/Claude Code、Gemini/Antigravity、Muse 和 Grok/Build。登录和 API 使用 AI；Claude 与 Grok Build 的专用下载主机和 Antigravity 自动更新端点走 CDN。共享 Google 登录、WorkOS 认证和公共云由通用规则处理。
+[AI](../Code/config.yaml) 聚合 `claude@full`、`openai@full`、Gemini、Grok、Cursor 与其他本地 AI 服务。精简版不主动收录 DLC 独立标记的遥测域名，完整版加入已登记的认证、验证、功能依赖和操作遥测；一方父域内部的遥测无法仅靠域名规则完全区分。Claude 与 Grok Build 的专用下载主机、Cursor 更新域及 Antigravity 自动更新端点走 CDN。共享 hCaptcha、Cloudflare 验证和指定 WorkOS 端点进入 AI 集合，其他业务访问同一主机时也可能命中；不把整个公共云、通用软件仓库或支付 CDN 放进 AI。
 
-[YouTube](../Code/local/youtube.yaml) 包括网站、专属 API、`googlevideo.com` 和图片域名，优先于 Google 与 CDN。
+[YouTube](../Code/config.yaml) 包括网站、品牌顶级域、专属 API、`googlevideo.com` 和精确图片域名，优先于 Google 与 CDN。
 
 GitHub 网页、API、Git 和上传使用 Proxy；Raw、头像等静态资源及 Release 资源、Codeload、对象文件和 GHCR 按现有 Download / CDN 规则走 CDN。Git clone 可能与网页共用 `github.com`，域名规则无法进一步区分 HTTPS 路径。
 

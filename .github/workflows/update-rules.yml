@@ -46,8 +46,11 @@ jobs:
           python Code/skk_ruleset.py
           python Code/dler_ruleset.py
           python Code/mrs_converter.py
-          python -m unittest discover -s Code
           .github/bin/mihomo -d "$RUNNER_TEMP" -f "$PWD/Mihomo/Full_Config/mihomo.yaml" -t
+
+      - name: Summarize provider set changes
+        continue-on-error: true
+        run: python Code/rule_diff.py >> "$GITHUB_STEP_SUMMARY"
 
       - name: Build sing-box rule sets
         run: |

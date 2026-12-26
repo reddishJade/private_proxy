@@ -16,7 +16,7 @@
 https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/
 ```
 
-将前缀与 `PopCat/generated/` 下的文件名拼接即可（例如 `meta-01.sgmodule`）。大规则会按字节动态拆分，分片数量可能随上游规则增减而变化（生成时会自动清理旧分片），导入或升级时请以当前目录中的文件列表为准。
+将前缀与 `PopCat/generated/` 下的文件名拼接即可（例如 `meta-01.sgmodule`）。大规则会按字节动态拆分，分片数量可能随上游规则增减而变化（生成时会自动清理旧分片），导入或升级时请以当前目录中的文件列表为准。此次广告规则精简发布后，旧的 `meta-02b.sgmodule` 将不再生成；已导入的用户请移除此模块，保留并更新 `meta-02a.sgmodule`。
 
 ## 规则顺序
 

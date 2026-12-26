@@ -1,10 +1,159 @@
-- path: output/ai.yaml
+# AI providers are built before the aggregate. Full means service domains plus
+# documented authentication/verification/operational telemetry dependencies.
+# DLC leaf files retain attributes for the core versions; no HTML scraping.
+- path: output/claude.yaml
+  format: yaml
+  behavior: domain
+  # Community entries without a confirmed official service purpose.
+  exclude_rules: &claude_exclusions
+    - +.ant.dev
+    - +.antspace.dev
+    - +.chatbotclaude.com
+    - +.claudeacademy.com
+  upstream:
+    dlc_anthropic: &claude_source
+      type: http
+      url: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic
+      format: dlc
+      behavior: domain
+      exclude_attributes: ["@telemetry", "@ads"]
+
+- path: output/claude@full.yaml
+  format: yaml
+  behavior: domain
+  exclude_rules: *claude_exclusions
+  upstream:
+    dlc_anthropic_full:
+      <<: *claude_source
+      exclude_attributes: []
+    official_dependencies:
+      type: file
+      path: local/claude-dependencies.yaml
+      format: yaml
+      behavior: domain
+
+- path: output/openai.yaml
+  format: yaml
+  behavior: domain
+  # Shared-host endpoints remain exact. Hosted user sites are not ChatGPT runtime.
+  exclude_rules: &openai_exclusions
+    - +.host.livekit.cloud
+    - +.turn.livekit.cloud
+    - +.openaimerge.com
+    - +.chatgpt.site
+    - +.crixet.com
+    - +.openai.org
+    - +.openaifoundation.org
+    - +.searchgpt.com
+    - openai.qualtrics.com
+  upstream:
+    dlc_openai: &openai_source
+      type: http
+      url: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai
+      format: dlc
+      behavior: domain
+      exclude_attributes: ["@telemetry", "@ads"]
+    exact_service_hosts:
+      type: file
+      path: local/openai.yaml
+      format: yaml
+      behavior: domain
+
+- path: output/openai@full.yaml
+  format: yaml
+  behavior: domain
+  exclude_rules: *openai_exclusions
+  upstream:
+    openai_core:
+      type: file
+      path: output/openai.yaml
+      format: yaml
+      behavior: domain
+    dlc_openai_full:
+      <<: *openai_source
+      exclude_attributes: []
+    official_dependencies:
+      type: file
+      path: local/openai-dependencies.yaml
+      format: yaml
+      behavior: domain
+
+- path: output/gemini.yaml
+  format: yaml
+  behavior: domain
+  exclude_rules: [+.ai.google.dev, cloudcode-pa.googleapis.com, generativelanguage.googleapis.com]
+  upstream:
+    dlc_google_deepmind:
+      type: http
+      url: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind
+      format: dlc
+      behavior: domain
+    local_gemini:
+      type: file
+      path: local/gemini.yaml
+      format: yaml
+      behavior: domain
+
+- path: output/grok.yaml
   format: yaml
   behavior: domain
   upstream:
-    local_ai:
+    dlc_xai:
+      type: http
+      url: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai
+      format: dlc
+      behavior: domain
+    local_grok:
       type: file
-      path: "local/ai.yaml"
+      path: local/grok.yaml
+      format: yaml
+      behavior: domain
+
+- path: output/cursor.yaml
+  format: yaml
+  behavior: domain
+  upstream:
+    dlc_cursor:
+      type: http
+      url: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cursor
+      format: dlc
+      behavior: domain
+
+- path: output/ai.yaml
+  format: yaml
+  behavior: domain
+  # Grok Build documentation identifies these Cursor namespaces as updates/CDN.
+  # They remain in the standalone Cursor set, but not in the aggregate AI exit.
+  exclude_rules: [+.cursorapi.com, +.cursor-cdn.com]
+  upstream:
+    claude_full:
+      type: file
+      path: output/claude@full.yaml
+      format: yaml
+      behavior: domain
+    openai_full:
+      type: file
+      path: output/openai@full.yaml
+      format: yaml
+      behavior: domain
+    gemini:
+      type: file
+      path: output/gemini.yaml
+      format: yaml
+      behavior: domain
+    grok:
+      type: file
+      path: output/grok.yaml
+      format: yaml
+      behavior: domain
+    cursor:
+      type: file
+      path: output/cursor.yaml
+      format: yaml
+      behavior: domain
+    other_ai:
+      type: file
+      path: local/ai.yaml
       format: yaml
       behavior: domain
 
@@ -153,9 +302,9 @@
       url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.list"
       format: txt
       behavior: domain
-    bett_connectivity-check:
+    MetaCubeX_connectivity-check:
       type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/connectivity-check.yaml"
+      url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/connectivity-check.yaml"
       format: yaml
       behavior: domain
 
@@ -253,11 +402,6 @@
   format: yaml
   behavior: domain
   upstream:
-    local_proxy:
-      type: file
-      path: "local/proxy.yaml"
-      format: yaml
-      behavior: domain
     skk_global:
       type: http
       url: "https://ruleset.skk.moe/Clash/non_ip/global.txt"
@@ -280,76 +424,37 @@
 - path: output/reject.yaml
   format: yaml
   behavior: domain
-  # Exclude security checks from tracking lists without allowing their parent domains.
+  # Prioritize low false-positive impact over aggressive coverage.
+  # A shared-host suffix in an advertising source must not override a curated AI dependency.
+  exclude_against: output/ai.yaml
   exclude_rules:
     - safebrowsing.googleapis.com
     - safebrowsing.googleapis-cn.com
     - token.safebrowsing.apple
     - safebrowsing.urlsec.qq.com
+    - msedge.net
+    - +.msedge.net
+    - gvt2.com
+    - +.gvt2.com
+    - +.branch.io
+    - +.pubnub.com
+    - +.juejin.im
   upstream:
-    skk_reject_domainset:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/domainset/reject.txt"
-      format: txt
-      behavior: domain
-    skk_reject_no_drop:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/non_ip/reject-no-drop.txt"
-      format: txt
-      behavior: classical
-    skk_reject_non_ip:
-      type: http
-      url: "https://ruleset.skk.moe/Clash/non_ip/reject.txt"
-      format: txt
-      behavior: classical
+    # Smaller mobile advertising list, and DLC category-ads-all via Bett.
     AWAvenue:
       type: http
-      url: "https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Clash.yaml"
+      url: https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Clash.yaml
       format: yaml
       behavior: domain
-    BanAD:
-      type: http
-      url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"
-      format: txt
-      behavior: domain
-    BanProgramAD:
-      type: http
-      url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list"
-      format: txt
-      behavior: classical
-    dler_ad:
-      type: http
-      url: "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/AdBlock.yaml"
-      format: yaml
-      behavior: classical
     bett_ads:
       type: http
-      url: "https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/category-ads-all.yaml"
+      url: https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geosite/category-ads-all.yaml
       format: yaml
       behavior: domain
-    ConnersHua_advertising:
+    # Keep the existing separate PCDN/HTTPDNS blocking purpose.
+    skk_reject_no_drop:
       type: http
-      url: "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list"
-      format: txt
-      behavior: classical
-    ConnersHua_malicious:
-      type: http
-      url: "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Malicious.list"
-      format: txt
-      behavior: classical
-    ConnersHua_tracking:
-      type: http
-      url: "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list"
-      format: txt
-      behavior: classical
-    ACL4SSR_BanEasyListChina:
-      type: http
-      url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list"
-      format: txt
-      behavior: classical
-    Repcz_reject:
-      type: http
-      url: "https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Custom/Reject.list"
+      url: https://ruleset.skk.moe/Clash/non_ip/reject-no-drop.txt
       format: txt
       behavior: classical
 
@@ -406,7 +511,26 @@
 - path: output/youtube.yaml
   format: yaml
   behavior: domain
+  # DLC (v2fly/domain-list-community/data/youtube), via MetaCubeX's YAML projection.
+  # Keep service-specific endpoints on shared Google infrastructure exact.
+  # Do not claim all ggpht.com/.cn; .youtube is a closed Google brand TLD.
+  exclude_rules:
+    - +.ggpht.com
+    - ggpht.com
+    - +.ggpht.cn
+    - ggpht.cn
+    - +.ads.youtube.com
+    - +.youtube.googleapis.com
+    - +.youtubei.googleapis.com
+    - +.youtubeembeddedplayer.googleapis.com
+    - +.youtube-ui.l.google.com
+    - +.wide-youtube.l.google.com
   upstream:
+    MetaCubeX_youtube:
+      type: http
+      url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml"
+      format: yaml
+      behavior: domain
     local_youtube:
       type: file
       path: "local/youtube.yaml"

@@ -151,7 +151,7 @@ def build(target):
             data = path.read_bytes()
             accepted, stats = parse(data, allow_single=stem == 'lan')
             relative = path.relative_to(ROOT).as_posix()
-            if relative.startswith('Code/local/'):
+            if not path.name.startswith('skk-'):
                 if not accepted or stats['unsupported']:
                     raise ValueError(f'Invalid local Anywhere supplement: {relative}')
                 origin = f'https://github.com/{REPO}/blob/main/{relative}'
@@ -165,7 +165,7 @@ def build(target):
             unavailable.append(dict(id=name, reason='兼容路由条目：0'))
             continue
         sets[name] = sorted(rules)
-        family = 'Sukka + local' if stem in config.get('supplement', {}) else 'Sukka'
+        family = 'Sukka + private_proxy' if stem in config.get('supplement', {}) else 'Sukka'
         item = dict(id=name, group=groups.get(stem, '其他'), description=f'{family} {stem}',
                     sources=inputs, widen=True, allowSingle=stem == 'lan', family=family,
                     upstreamName=stem, reports=reports)

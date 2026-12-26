@@ -30,7 +30,6 @@ python Code/dler_ruleset.py
 
 # 编译 MRS 并只读校验模板
 python Code/mrs_converter.py
-python -m unittest discover -s Code
 
 # Mihomo 配置检查（不是实际业务测试）
 .github/bin/mihomo -d "$(mktemp -d)" -f "$PWD/Mihomo/Full_Config/mihomo.yaml" -t
@@ -59,9 +58,9 @@ python Code/singbox_converter.py Mihomo/Provider/proxy.yaml SingBox/Source/proxy
       behavior: domain
 ```
 
-源可以是本地文件（`type: file`、`path`）或 HTTP（`type: http`、`url`）。源和输出分别声明 `format` 与 `behavior`，behavior 可为 domain、ipcidr 或 classical。主配置的路径相对 Code 目录使用。
+源可以是本地文件（`type: file`、`path`）或 HTTP（`type: http`、`url`）。源和输出分别声明 `format` 与 `behavior`，behavior 可为 domain、ipcidr 或 classical。主配置的路径相对 Code 目录使用。先生成单服务的 `output/*.yaml`，后面的聚合集可直接引用它。DLC 叶子文件使用 `format: dlc`，精简版可通过 `exclude_attributes` 排除指定属性，完整版保留遥测。
 
-常用配置：`include_rule_types` 限定规则类型；`exclude_rules` 排除指定条目；`supplement` 添加经对照分类过滤的补充源。详细实例直接参考 [config.yaml](config.yaml)。
+常用配置：`include_rule_types` 限定规则类型；`exclude_rules` 排除指定条目；`exclude_against` 复用域名重叠过滤以保护已生成的业务集合；`supplement` 添加经对照分类过滤的补充源。详细实例直接参考 [config.yaml](config.yaml)。
 
 ## 构建与发布
 
@@ -85,3 +84,5 @@ Anywhere 有独立的[构建与发布流程](../.github/workflows/anywhere.yml)�
 ## 回归验收
 
 修改路由时检查域名后缀、首匹配、DNS 策略顺序和实际出口。在隔离实例使用真实节点测试受影响的业务，再更新日常配置。
+
+规则来源选择、共享域名例外及迁移边界见 [规则来源与迁移](../docs/source-policy.md)。

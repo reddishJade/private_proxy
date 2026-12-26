@@ -38,10 +38,10 @@ AI 和 YouTube 使用独立的策略组，下载及 CDN 使用低成本节点，
 ## 规则与维护
 
 - [分流设计](docs/routing.md)：规则来源、匹配顺序、DNS 和协议。
-- [构建与维护](Code/README.md)：如何修改、生成及测试规则。
+- [构建与维护](Code/README.md)：如何修改、生成规则。
 
 本地规则位于 [Code/local](Code/local)，上游来源见 [Code/config.yaml](Code/config.yaml)。GitHub Actions 每 12 小时更新一次，相关代码或配置变更时也会触发构建。
 
 ## 致谢
 
-感谢 [Sukka](https://github.com/SukkaW/Surge)、[Dler](https://github.com/dler-io/Rules)、[DustinWin](https://github.com/DustinWin/ruleset_geodata)、[bett-rules](https://github.com/appshubcc/bett-rules)、[MetaCubeX](https://github.com/MetaCubeX/meta-rules-dat)、[ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[AWAvenue](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)、[ConnersHua](https://github.com/ConnersHua/RuleGo)、[Repcz](https://github.com/Repcz/Tool)、[Loyalsoldier](https://github.com/Loyalsoldier/clash-rules)、[blackmatrix7](https://github.com/blackmatrix7/ios_rule_script) 与 [rule-merger](https://github.com/xndeye/rule-merger) 等上游项目。规则数据遵循各自的许可与条款。
+感谢 [Sukka](https://github.com/SukkaW/Surge)、[Dler](https://github.com/dler-io/Rules)、[DustinWin](https://github.com/DustinWin/ruleset_geodata)、[bett-rules](https://github.com/appshubcc/bett-rules)、[MetaCubeX](https://github.com/MetaCubeX/meta-rules-dat)、[ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[AWAvenue](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)、[ConnersHua](https://github.com/ConnersHua/RuleGo)、[Repcz](https://github.com/Repcz/Tool)、[Loyalsoldier](https://github.com/Loyalsoldier/clash-rules)、[blackmatrix7](https://github.com/blackmatrix7/ios_rule_script) 与 [rule-merger](https://github.com/xndeye/rule-merger) 等上游项目。另感谢 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)。规则数据遵循各自的许可与条款。

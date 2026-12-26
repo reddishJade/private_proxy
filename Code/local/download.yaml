@@ -3,7 +3,10 @@ payload:
   - downloads.claude.ai
   # Grok Build app/extension downloads (not inference or session sync).
   - downloads.cursor.com
-  - marketplace.cursorapi.com
+  - +.cursorapi.com
+  - +.cursor-cdn.com
+  - anysphere-binaries.s3.us-east-1.amazonaws.com
+  - cursor.blob.core.windows.net
   # Antigravity app and CLI update endpoints.
   # https://antigravity.google/docs/business/networking/
   - antigravity-hub-auto-updater-974169037036.us-central1.run.app

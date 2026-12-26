@@ -18,9 +18,8 @@ merge:
 
 # Keep the stable Sukka subscription IDs; supplement selected categories with local rules.
 supplement:
-  ai: [Code/local/ai.yaml]
+  ai: [Mihomo/Provider/ai.yaml]
   download: [Code/local/download.yaml]
-  global: [Code/local/proxy.yaml]
 
 # 保持已发布的订阅文件名不变。
 names:
