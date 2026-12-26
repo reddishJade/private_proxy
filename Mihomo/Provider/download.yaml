@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-26 11:30:48（北京时间）
-# 规则数量: 1976
+# 更新时间: 2026-12-27 00:47:37（北京时间）
+# 规则数量: 1978
 payload:
   - +.1fichier.com
   - +.1fichier.info
@@ -42,6 +42,8 @@ payload:
   - +.cos.na-toronto.myqcloud.com
   - +.cos.sa-saopaulo.myqcloud.com
   - +.crates.io
+  - +.cursor-cdn.com
+  - +.cursorapi.com
   - +.deb.debian.org
   - +.debian.map.fastlydns.net
   - +.debian.petiak.ir
@@ -548,6 +550,7 @@ payload:
   - anorien.csc.warwick.ac.uk
   - antigravity-cli-auto-updater-974169037036.us-central1.run.app
   - antigravity-hub-auto-updater-974169037036.us-central1.run.app
+  - anysphere-binaries.s3.us-east-1.amazonaws.com
   - apache-mirror.rbc.ru
   - apache.40b.nl
   - apache.cbox.biz
@@ -716,6 +719,7 @@ payload:
   - ctan.tetaneutral.net
   - ctan.uib.no
   - ctldl.windowsupdate.com
+  - cursor.blob.core.windows.net
   - d.myani.org
   - d2.myani.org
   - dafi.inf.um.es
@@ -1203,7 +1207,6 @@ payload:
   - lzip.nongnu.org
   - mac-release-static.stash.ws
   - mapgen-fi-1.comaps.app
-  - marketplace.cursorapi.com
   - maven.fabricmc.net
   - maven.google.com
   - maven.is-quite.gay
@@ -1613,7 +1616,6 @@ payload:
   - mirrors.accretive-networks.net
   - mirrors.advancedhosters.com
   - mirrors.ae-online.de
-  - mirrors.aliyun.com
   - mirrors.arpnetworks.com
   - mirrors.asnet.am
   - mirrors.atlas.net.co

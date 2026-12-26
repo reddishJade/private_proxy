@@ -1,0 +1,18 @@
+# 更新时间: 2026-12-27 00:47:35（北京时间）
+# 规则数量: 15
+payload:
+  - +.anthropic.com
+  - +.anthropic.team
+  - +.clau.de
+  - +.claude.ai
+  - +.claude.app
+  - +.claude.com
+  - +.claude.dev
+  - +.claude.new
+  - +.claude.site
+  - +.claudemcpclient.com
+  - +.claudemcpcontent.com
+  - +.claudepages.dev
+  - +.claudestudio.com
+  - +.claudeusercontent.com
+  - servd-anthropic-website.b-cdn.net

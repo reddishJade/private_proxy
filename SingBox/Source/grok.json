@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "accounts.spacexsi.com",
+        "agent-stores.s3.amazonaws.com",
+        "agent-stores.s3.us-east-1.amazonaws.com"
+      ],
+      "domain_suffix": [
+        "grok.com",
+        "grok.x.com",
+        "grokbot.com",
+        "grokipedia.com",
+        "grokusercontent.com",
+        "x.ai"
+      ]
+    }
+  ],
+  "version": 3
+}

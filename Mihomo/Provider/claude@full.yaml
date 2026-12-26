@@ -1,0 +1,23 @@
+# 更新时间: 2026-12-27 00:47:35（北京时间）
+# 规则数量: 20
+payload:
+  - +.anthropic.com
+  - +.anthropic.team
+  - +.clau.de
+  - +.claude.ai
+  - +.claude.app
+  - +.claude.com
+  - +.claude.dev
+  - +.claude.new
+  - +.claude.site
+  - +.claudemcpclient.com
+  - +.claudemcpcontent.com
+  - +.claudepages.dev
+  - +.claudestudio.com
+  - +.claudeusercontent.com
+  - +.hcaptcha.com
+  - browser-intake-us5-datadoghq.com
+  - challenges.cloudflare.com
+  - http-intake.logs.us5.datadoghq.com
+  - o1158394.ingest.us.sentry.io
+  - servd-anthropic-website.b-cdn.net

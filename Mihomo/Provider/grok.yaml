@@ -1,0 +1,12 @@
+# 更新时间: 2026-12-27 00:47:35（北京时间）
+# 规则数量: 9
+payload:
+  - +.grok.com
+  - +.grok.x.com
+  - +.grokbot.com
+  - +.grokipedia.com
+  - +.grokusercontent.com
+  - +.x.ai
+  - accounts.spacexsi.com
+  - agent-stores.s3.amazonaws.com
+  - agent-stores.s3.us-east-1.amazonaws.com

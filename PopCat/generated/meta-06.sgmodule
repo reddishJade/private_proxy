@@ -41,6 +41,8 @@ DOMAIN-SUFFIX,cos.na-siliconvalley.myqcloud.com,CDN
 DOMAIN-SUFFIX,cos.na-toronto.myqcloud.com,CDN
 DOMAIN-SUFFIX,cos.sa-saopaulo.myqcloud.com,CDN
 DOMAIN-SUFFIX,crates.io,CDN
+DOMAIN-SUFFIX,cursor-cdn.com,CDN
+DOMAIN-SUFFIX,cursorapi.com,CDN
 DOMAIN-SUFFIX,deb.debian.org,CDN
 DOMAIN-SUFFIX,debian.map.fastlydns.net,CDN
 DOMAIN-SUFFIX,debian.petiak.ir,CDN
@@ -547,6 +549,7 @@ DOMAIN,amupdatedl5.microsoft.com,CDN
 DOMAIN,anorien.csc.warwick.ac.uk,CDN
 DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app,CDN
 DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app,CDN
+DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com,CDN
 DOMAIN,apache-mirror.rbc.ru,CDN
 DOMAIN,apache.40b.nl,CDN
 DOMAIN,apache.cbox.biz,CDN
@@ -715,6 +718,7 @@ DOMAIN,ctan.space-pro.be,CDN
 DOMAIN,ctan.tetaneutral.net,CDN
 DOMAIN,ctan.uib.no,CDN
 DOMAIN,ctldl.windowsupdate.com,CDN
+DOMAIN,cursor.blob.core.windows.net,CDN
 DOMAIN,d.myani.org,CDN
 DOMAIN,d2.myani.org,CDN
 DOMAIN,dafi.inf.um.es,CDN
@@ -1202,7 +1206,6 @@ DOMAIN,linuxsoft.cern.ch,CDN
 DOMAIN,lzip.nongnu.org,CDN
 DOMAIN,mac-release-static.stash.ws,CDN
 DOMAIN,mapgen-fi-1.comaps.app,CDN
-DOMAIN,marketplace.cursorapi.com,CDN
 DOMAIN,maven.fabricmc.net,CDN
 DOMAIN,maven.google.com,CDN
 DOMAIN,maven.is-quite.gay,CDN
@@ -1612,7 +1615,6 @@ DOMAIN,mirrors-ubuntu.behostings.com,CDN
 DOMAIN,mirrors.accretive-networks.net,CDN
 DOMAIN,mirrors.advancedhosters.com,CDN
 DOMAIN,mirrors.ae-online.de,CDN
-DOMAIN,mirrors.aliyun.com,CDN
 DOMAIN,mirrors.arpnetworks.com,CDN
 DOMAIN,mirrors.asnet.am,CDN
 DOMAIN,mirrors.atlas.net.co,CDN
@@ -2309,6 +2311,7 @@ DOMAIN-SUFFIX,edgeone.app,CDN
 DOMAIN-SUFFIX,edgestorewebcdn.azureedge.net,CDN
 DOMAIN-SUFFIX,eggjs.org,CDN
 DOMAIN-SUFFIX,ehgt.org,CDN
+DOMAIN-SUFFIX,elfsightcdn.com,CDN
 DOMAIN-SUFFIX,els-cdn.com,CDN
 DOMAIN-SUFFIX,embedgram.com,CDN
 DOMAIN-SUFFIX,emotivecdn.io,CDN
@@ -3374,6 +3377,7 @@ DOMAIN,assets.cloudpilot.ai,CDN
 DOMAIN,assets.cmcmarkets.com,CDN
 DOMAIN,assets.codeguru.com,CDN
 DOMAIN,assets.codepen.io,CDN
+DOMAIN,assets.coderabbit.ai,CDN
 DOMAIN,assets.coinbase.com,CDN
 DOMAIN,assets.coingecko.com,CDN
 DOMAIN,assets.context.ly,CDN
@@ -5385,6 +5389,7 @@ DOMAIN,media.infosec.exchange,CDN
 DOMAIN,media.inhumanity.com,CDN
 DOMAIN,media.invisioncic.com,CDN
 DOMAIN,media.istockphoto.com,CDN
+DOMAIN,media.jewelfeed.com,CDN
 DOMAIN,media.karousell.com,CDN
 DOMAIN,media.kit.com,CDN
 DOMAIN,media.lantern.io,CDN

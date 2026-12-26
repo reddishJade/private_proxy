@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "browser-intake-us5-datadoghq.com",
+        "challenges.cloudflare.com",
+        "http-intake.logs.us5.datadoghq.com",
+        "o1158394.ingest.us.sentry.io",
+        "servd-anthropic-website.b-cdn.net"
+      ],
+      "domain_suffix": [
+        "anthropic.com",
+        "anthropic.team",
+        "clau.de",
+        "claude.ai",
+        "claude.app",
+        "claude.com",
+        "claude.dev",
+        "claude.new",
+        "claude.site",
+        "claudemcpclient.com",
+        "claudemcpcontent.com",
+        "claudepages.dev",
+        "claudestudio.com",
+        "claudeusercontent.com",
+        "hcaptcha.com"
+      ]
+    }
+  ],
+  "version": 3
+}
