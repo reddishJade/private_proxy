@@ -23,11 +23,6 @@
   behavior: domain
   exclude_rules: *claude_exclusions
   upstream:
-    claude_core:
-      type: file
-      path: output/claude.yaml
-      format: yaml
-      behavior: domain
     dlc_anthropic_full:
       <<: *claude_source
       exclude_attributes: []
@@ -86,7 +81,7 @@
 - path: output/gemini.yaml
   format: yaml
   behavior: domain
-  exclude_rules: [+.ai.google.dev]
+  exclude_rules: [+.ai.google.dev, cloudcode-pa.googleapis.com, generativelanguage.googleapis.com]
   upstream:
     dlc_google_deepmind:
       type: http
@@ -407,11 +402,6 @@
   format: yaml
   behavior: domain
   upstream:
-    local_proxy:
-      type: file
-      path: "local/proxy.yaml"
-      format: yaml
-      behavior: domain
     skk_global:
       type: http
       url: "https://ruleset.skk.moe/Clash/non_ip/global.txt"

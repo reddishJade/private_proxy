@@ -20,7 +20,6 @@ merge:
 supplement:
   ai: [Mihomo/Provider/ai.yaml]
   download: [Code/local/download.yaml]
-  global: [Code/local/proxy.yaml]
 
 # 保持已发布的订阅文件名不变。
 names:

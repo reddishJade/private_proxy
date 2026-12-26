@@ -23,7 +23,7 @@ AI、YouTube 等专项服务优先复用细粒度上游，保留必要的本地�
 | `download` / `cdn` | domain | CDN | Sukka + 本地补充 |
 | `download@ip` / `cdn@ip` | ipcidr | CDN | Sukka |
 | `telegram@ip` | ipcidr | CDN | Telegram 官方 CIDR |
-| `proxy` / `domestic` | domain | Proxy / DIRECT | Sukka、Dler、DustinWin；Proxy 含本地共享认证补充 |
+| `proxy` / `domestic` | domain | Proxy / DIRECT | Sukka、Dler、DustinWin |
 | `domestic@ip` | ipcidr | DIRECT | Sukka、Dler、bett |
 | `private` / `private@ip` | domain / ipcidr | DIRECT | Sukka、DustinWin、bett |
 | `direct` | classical | DIRECT | Sukka，仅精确域名和后缀 |
