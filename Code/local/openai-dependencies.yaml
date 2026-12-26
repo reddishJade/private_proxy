@@ -1,0 +1,14 @@
+# OpenAI official network guidance: authentication and operational diagnostics.
+# https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
+# Shared terminal/payment/support/CDN domains are not universally AI-specific.
+payload:
+  - challenges.cloudflare.com
+  - cdn.workos.com
+  - forwarder.workos.com
+  - frontend-apps-multi-region.workos.com
+  - images.workoscdn.com
+  - setup.workos.com
+  - workos.imgix.net
+  - o207216.ingest.sentry.io
+  - o33249.ingest.sentry.io
+  - rum.browser-intake-datadoghq.com

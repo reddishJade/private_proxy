@@ -1,0 +1,11 @@
+# Claude Code official network configuration:
+# https://code.claude.com/docs/en/network-config
+# Login/security checks are shared; telemetry is optional according to Anthropic.
+# Keep third-party project-specific endpoints exact where possible.
+payload:
+  - +.hcaptcha.com
+  - challenges.cloudflare.com
+  - http-intake.logs.us5.datadoghq.com
+  - browser-intake-us5-datadoghq.com
+  # Also tracked by DLC's Claude telemetry classification.
+  - o1158394.ingest.us.sentry.io

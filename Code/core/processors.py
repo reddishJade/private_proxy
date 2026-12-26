@@ -88,7 +88,7 @@ class RuleProcessor:
         处理规则列表
 
         Args:
-            rules: 原始规则列表
+            rules: 已清洗的规则列表
             source_behavior: 源规则行为类型
             target_behavior: 目标规则行为类型
 
@@ -97,10 +97,7 @@ class RuleProcessor:
         """
         processed_rules = []
 
-        for rule in rules:
-            cleaned_rule = self.clean_rule(rule)
-            if not cleaned_rule:
-                continue
+        for cleaned_rule in rules:
 
             # 记录原始规则用于调试
             original_rule = cleaned_rule

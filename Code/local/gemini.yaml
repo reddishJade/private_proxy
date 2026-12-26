@@ -1,0 +1,11 @@
+# Existing exact/suffix policy and Antigravity endpoints missing from DLC.
+# https://antigravity.google/docs/enterprise/
+payload:
+  - ai.google.dev
+  - +.generativelanguage.googleapis.com
+  - +.cloudcode-pa.googleapis.com
+  - businessaicode.googleapis.com
+  - businessaicode.us.rep.googleapis.com
+  - businessaicode.eu.rep.googleapis.com
+  - businessaicode.mtls.googleapis.com
+  - daily-cloudcode-pa.sandbox.googleapis.com
