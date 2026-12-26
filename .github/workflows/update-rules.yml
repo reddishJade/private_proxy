@@ -53,27 +53,7 @@ jobs:
         run: python Code/rule_diff.py >> "$GITHUB_STEP_SUMMARY"
 
       - name: Build sing-box rule sets
-        run: |
-          python - <<'PY'
-          import subprocess
-          import sys
-          from pathlib import Path
-          import yaml
-
-          for entry in yaml.safe_load(Path('Code/config.yaml').read_bytes()):
-              name = Path(entry['path']).stem
-              if name == 'applications':
-                  continue
-              source = Path('Mihomo/Provider') / f'{name}.yaml'
-              target = Path('SingBox/Source') / f'{name}.json'
-              binary = Path('SingBox/RuleSet') / f'{name}.srs'
-              subprocess.run([sys.executable, 'Code/singbox_converter.py', source, target,
-                              '--behavior', entry['behavior']], check=True)
-              subprocess.run(['.github/bin/sing-box', 'rule-set', 'compile',
-                              '--output', binary, target], check=True)
-              if not target.stat().st_size or not binary.stat().st_size:
-                  raise RuntimeError(f'Empty sing-box output for {name}')
-          PY
+        run: python Code/singbox_converter.py --all
 
       - name: Generate PopCat modules
         run: python Code/popcat_converter.py
