@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-27 00:48:00（北京时间）
-# 规则数量: 3614
+# 更新时间: 2026-12-27 10:59:34（北京时间）
+# 规则数量: 3616
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -2091,6 +2091,7 @@ payload:
   - speedtest.mad.fdcservers.net
   - speedtest.mad2.edgoo.net
   - speedtest.maisnetfibra.net.br
+  - speedtest.makscommunications.in
   - speedtest.markahost.com.tr
   - speedtest.marshallfibernet.com
   - speedtest.maryno.net
@@ -2865,6 +2866,7 @@ payload:
   - speedtest2.par2.as216190.net
   - speedtest2.phx.1gservers.com
   - speedtest2.plusnet.com.tr
+  - speedtest2.poohslab.xyz
   - speedtest2.power-speed.at
   - speedtest2.prtc.us
   - speedtest2.rainbowtel.net
