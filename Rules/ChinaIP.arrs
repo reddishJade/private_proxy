@@ -1,7 +1,7 @@
 # NAME: ChinaIP
 # DESCRIPTION: Sukka china_ip
-# RULES: 5170
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3865; widened=0; exact skipped=0; unsupported=0; marker=0
+# RULES: 5171
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip@ip.yaml); accepted=3866; widened=0; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-china_ip_ipv6@ip.yaml); accepted=1305; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaIP
 
@@ -2086,6 +2086,7 @@ name = ChinaIP
 0, 163.61.202.0/23
 0, 163.61.214.0/23
 0, 165.101.70.0/24
+0, 165.99.4.0/24
 0, 166.111.0.0/16
 0, 167.139.0.0/16
 0, 167.220.244.0/22
