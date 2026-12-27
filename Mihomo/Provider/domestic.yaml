@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-27 10:59:09（北京时间）
-# 规则数量: 107729
+# 更新时间: 2026-12-28 01:32:28（北京时间）
+# 规则数量: 107767
 payload:
   - +.0.zone
   - +.00.net
@@ -8848,6 +8848,7 @@ payload:
   - +.adbrkwai.com
   - +.adbxb.com
   - +.adcdn.com
+  - +.adcdownload.apple.com
   - +.adcomeon.com
   - +.adcotechina.com
   - +.addaad.com
@@ -11058,6 +11059,7 @@ payload:
   - +.aochengcdn.com
   - +.aocslb.com
   - +.aocter.net
+  - +.aod.itunes.apple.com
   - +.aodabo.tech
   - +.aodaliyaqianzheng.com
   - +.aodbw.com
@@ -11308,6 +11310,8 @@ payload:
   - +.appkaifa.com
   - +.appkefu.com
   - +.applausefz.com
+  - +.appldnld.apple.com
+  - +.appldnld.g.aaplimg.com
   - +.apple-corer.com
   - +.apple110.com
   - +.apple114.com
@@ -12338,6 +12342,7 @@ payload:
   - +.b-k-automation.com
   - +.b-raymedia.com
   - +.b.biz
+  - +.b.c2r.ts.cdn.office.net
   - +.b01.net
   - +.b08.com
   - +.b1bj.com
@@ -18183,7 +18188,10 @@ payload:
   - +.cdrsigc.com
   - +.cdrtvu.com
   - +.cdruzhu.com
+  - +.cds-cdn.v.aaplimg.com
   - +.cds-seal.com
+  - +.cds.apple.com
+  - +.cdsassets.apple.com
   - +.cdsb.com
   - +.cdsb.mobi
   - +.cdscdscdn.com
@@ -26069,6 +26077,7 @@ payload:
   - +.dbankcloud.asia
   - +.dbankcloud.com
   - +.dbankedge.asia
+  - +.dbankedge.cn
   - +.dbankedge.net
   - +.dbaobao.com
   - +.dbatmb.com
@@ -26590,6 +26599,7 @@ payload:
   - +.devourad.com
   - +.devsapp.net
   - +.devskyr.com
+  - +.devstreaming-cdn.apple.com
   - +.devui.design
   - +.devweixin.com
   - +.devzeng.com
@@ -28306,7 +28316,13 @@ payload:
   - +.downke.com
   - +.downkr.com
   - +.downkuai.com
+  - +.download.developer.apple.com
+  - +.download.parallels.cn
+  - +.download.prss.microsoft.com
+  - +.download.visualstudio.microsoft.com
+  - +.download.windowsupdate.com
   - +.downloads.ltd
+  - +.downloads.prss.microsoft.com
   - +.downok.com
   - +.downos.com
   - +.downpp.com
@@ -31357,6 +31373,7 @@ payload:
   - +.f-insight.com
   - +.f-stack.org
   - +.f.biz
+  - +.f.c2r.ts.cdn.office.net
   - +.f008.com
   - +.f0580.com
   - +.f0758.com
@@ -46264,6 +46281,7 @@ payload:
   - +.hyc.com
   - +.hyccw.com
   - +.hycdn.cc
+  - +.hycdn.cn
   - +.hycdn.com
   - +.hycet.com
   - +.hycfw.com
@@ -48764,6 +48782,8 @@ payload:
   - +.ios222.com
   - +.ios28.com
   - +.ios98.com
+  - +.iosapps.itunes.apple.com
+  - +.iosapps.itunes.g.aaplimg.com
   - +.iosask.com
   - +.ioser.fun
   - +.iosfengwo.com
@@ -62178,6 +62198,7 @@ payload:
   - +.mesowe.com
   - +.mesresearch.com
   - +.messecloud.com
+  - +.mesu.apple.com
   - +.meta-stone.com
   - +.meta-verse.co
   - +.meta-xuantan.com
@@ -64085,6 +64106,7 @@ payload:
   - +.mvad.com
   - +.mvashanghai.org
   - +.mvhere.com
+  - +.mvod.itunes.apple.com
   - +.mvorgexv.com
   - +.mvote.net
   - +.mvpdj.com
@@ -65465,6 +65487,7 @@ payload:
   - +.newzhongyuan.com
   - +.nexanl.com
   - +.nexaparty.com
+  - +.nexitech.cn
   - +.nexprint.com
   - +.next-bei.com
   - +.next-playground.com
@@ -67468,6 +67491,8 @@ payload:
   - +.officeaid02.com
   - +.officebai.com
   - +.officebay.net
+  - +.officecdn.microsoft.com
+  - +.officecdnmac.microsoft.com
   - +.officectrl.com
   - +.offices163.com
   - +.officese.com
@@ -68111,6 +68136,7 @@ payload:
   - +.osc.cool
   - +.oscaches.com
   - +.oscarzhoud.com
+  - +.oscdn.apple.com
   - +.oschina.com
   - +.oschina.io
   - +.oschina.net
@@ -68156,6 +68182,8 @@ payload:
   - +.osvlabs.com
   - +.osw3c.com
   - +.oswhy.com
+  - +.osxapps.itunes.apple.com
+  - +.osxapps.itunes.g.aaplimg.com
   - +.osxxy.com
   - +.osyunwei.com
   - +.otakirispring.org
@@ -81279,6 +81307,7 @@ payload:
   - +.storcezon.com
   - +.store12.com
   - +.storeapi.net
+  - +.storeedge.microsoft.com
   - +.storkapp.me
   - +.stormorai.com
   - +.story520.com
@@ -81296,6 +81325,7 @@ payload:
   - +.streamax.com
   - +.streamaxtech.com
   - +.streamcomputing.com
+  - +.streamingaudio.itunes.apple.com
   - +.streamlake.com
   - +.streamlakeapi.com
   - +.streammetal.com
@@ -81987,10 +82017,13 @@ payload:
   - +.swatou.com
   - +.swaywm.com
   - +.swbbsc.com
+  - +.swcdn.apple.com
+  - +.swcdn.g.aaplimg.com
   - +.swceb.com
   - +.swchina.org
   - +.swckc.com
   - +.swdcmg.com
+  - +.swdist.apple.com
   - +.swdyz.com
   - +.sweet-data.com
   - +.sweetalkos.com
@@ -88354,6 +88387,8 @@ payload:
   - +.upchinaproduct.com
   - +.upcv.tech
   - +.update8.com
+  - +.updates-http.cdn-apple.com
+  - +.updates.cdn-apple.com
   - +.updeals.com
   - +.updf.com
   - +.updownstream.xyz
@@ -107672,6 +107707,8 @@ payload:
   - apps5.oingo.com
   - assets1.xboxlive.cn
   - assets2.xboxlive.cn
+  - autopatchcn.bhsr.com
+  - autopatchcn.juequling.com
   - avail.googleflights.net
   - b23.tv
   - cdnstatic.tencentcs.com
@@ -107714,6 +107751,7 @@ payload:
   - kms.03k.org
   - lv.queniujq.cn
   - media.cdn.queniuqe.com
+  - mirrors.huaweicloud.com
   - ocsp.globalsign.com
   - ocsp2.globalsign.com
   - p-aweme-im-img-sign.bytedance.net

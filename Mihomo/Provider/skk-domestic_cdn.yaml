@@ -1,38 +1,132 @@
-# 更新时间: 2026-12-27 10:59:11（北京时间）
-# 规则数量: 45
+# 更新时间: 2026-12-28 01:32:31（北京时间）
+# 规则数量: 139
 payload:
+  - +.115cdn.com
+  - +.115cdn.net
+  - +.123684.com
+  - +.123865.com
   - +.360buyimg.com
-  - +.ali-safety-video.acfun.cn
+  - +.8686c.com
+  - +.acfun.cn
+  - +.adcdownload.apple.com
+  - +.aixifan.com
   - +.alicdn.com
   - +.alipayobjects.com
-  - +.biliimg.com
-  - +.bilivideo.com
+  - +.allawnfs.com
+  - +.allawnofs.com
+  - +.aod.itunes.apple.com
+  - +.appldnld.apple.com
+  - +.appldnld.g.aaplimg.com
+  - +.b.c2r.ts.cdn.office.net
+  - +.baishancdnx.cn
+  - +.blzstatic.cn
+  - +.cds-cdn.v.aaplimg.com
+  - +.cds.apple.com
+  - +.cdsassets.apple.com
   - +.cloud.tencent.com
+  - +.cmvideo.cn
+  - +.cowcs.com
+  - +.dbankcdn.cn
+  - +.dbankcdn.com
+  - +.dbankedge.cn
+  - +.dbankedge.net
+  - +.devstreaming-cdn.apple.com
+  - +.dl.bscstorage.net
+  - +.dl.delivery.mp.microsoft.com
+  - +.dl.eccdnx.com
+  - +.dl.pinyuncloud.com
+  - +.douyucdn.cn
+  - +.douyucdn2.cn
+  - +.douyuscdn.com
+  - +.download.developer.apple.com
+  - +.download.parallels.cn
+  - +.download.prss.microsoft.com
+  - +.download.visualstudio.microsoft.com
+  - +.download.windowsupdate.com
+  - +.downloads.prss.microsoft.com
+  - +.f.c2r.ts.cdn.office.net
+  - +.flv.huya.com
   - +.fp.ps.netease.com
+  - +.gdl.netease.com
   - +.goproxy.cn
-  - +.gtimg.com
-  - +.hdslb.com
+  - +.heytapdownload.com
+  - +.hihonorcdn.com
+  - +.hitv.com
+  - +.hls.huya.com
+  - +.hycdn.cn
+  - +.hycdn.com
+  - +.iosapps.itunes.apple.com
+  - +.iosapps.itunes.g.aaplimg.com
+  - +.kwaicdn.com
+  - +.mesu.apple.com
+  - +.mhystatic.com
+  - +.miguvideo.com
+  - +.msstatic.com
   - +.music.126.net
-  - +.npmmirror.com
+  - +.mvod.itunes.apple.com
+  - +.nexitech.cn
+  - +.nosdn.127.net
+  - +.officecdn.microsoft.com
+  - +.officecdnmac.microsoft.com
+  - +.oscdn.apple.com
+  - +.osxapps.itunes.apple.com
+  - +.osxapps.itunes.g.aaplimg.com
+  - +.pphimalayanrt.com
   - +.qhimg.com
   - +.qhimgs.com
   - +.qhres.com
   - +.qhres2.com
-  - +.qlogo.cn
-  - +.qpic.cn
+  - +.rednotecdn.com
   - +.res.netease.com
   - +.shangri-la.com
   - +.sinaimg.cn
   - +.sinaimg.com
+  - +.ssrcdn.com
+  - +.steam.clngaa.com
+  - +.steam.ksyna.com
+  - +.storeedge.microsoft.com
+  - +.streamingaudio.itunes.apple.com
+  - +.swcdn.apple.com
+  - +.swcdn.g.aaplimg.com
+  - +.swdist.apple.com
+  - +.szbdyd.com
+  - +.tapimg.com
   - +.tbcdn.cn
-  - +.tx-safety-video.acfun.cn
-  - +.video.qq.com
+  - +.updates-http.cdn-apple.com
+  - +.updates.cdn-apple.com
+  - +.wmsjsteam.com
+  - +.xhscdn.com
+  - +.xmcdn.com
+  - +.yximgs.com
   - +.zhimg.com
   - app.jianguoyun.com
+  - assets1.xboxlive.cn
+  - assets2.xboxlive.cn
+  - autopatchcn.bh3.com
+  - autopatchcn.bhsr.com
+  - autopatchcn.juequling.com
+  - autopatchcn.yuanshen.com
   - c.weixin.com
+  - cn.download.nvidia.com
   - comet.jianguoyun.com
+  - f.video.weibocdn.com
+  - ftp.sjtu.edu.cn
+  - gstore.val.manlaxy.com
   - longcloud.weixin.com
+  - lv.queniujq.cn
+  - media.cdn.queniuqe.com
   - mediastatic.tencent-cloud.com
+  - mirror.iscas.ac.cn
+  - mirror.sjtu.edu.cn
+  - mirrors.163.com
+  - mirrors.bfsu.edu.cn
+  - mirrors.huaweicloud.com
+  - mirrors.nju.edu.cn
+  - mirrors.pku.edu.cn
+  - mirrors.sjtug.sjtu.edu.cn
+  - mirrors.tuna.tsinghua.edu.cn
+  - mirrors.ustc.edu.cn
+  - mirrors.zju.edu.cn
   - ntp.aliyun.com
   - ntp1.aliyun.com
   - ntp2.aliyun.com
