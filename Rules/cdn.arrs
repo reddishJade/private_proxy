@@ -1,7 +1,7 @@
 # NAME: cdn
 # DESCRIPTION: Sukka cdn
-# RULES: 4713
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4710; widened=3476; exact skipped=0; unsupported=0; marker=0
+# RULES: 4717
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4714; widened=3479; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml); accepted=3; widened=0; exact skipped=0; unsupported=0; marker=0
 name = cdn
 
@@ -513,6 +513,7 @@ name = cdn
 2, betterstackcdn.com
 2, bftuvip.com
 2, bfzypic.com
+2, bgbstatic.com
 2, bgstatic.com
 2, bhl.scpwikicn.com
 2, biccam.com
@@ -948,6 +949,7 @@ name = cdn
 2, cdn.jetboost.io
 2, cdn.jetphotos.com
 2, cdn.jitbit.com
+2, cdn.jjdsn.site
 2, cdn.joincommunity.xyz
 2, cdn.joinhoney.com
 2, cdn.jolipage.co
@@ -2408,6 +2410,7 @@ name = cdn
 2, img.fzf404.art
 2, img.gmo.jp
 2, img.gs
+2, img.gurenla.com
 2, img.haiwaikan.com
 2, img.hellofresh.com
 2, img.helpnetsecurity.com
@@ -4671,6 +4674,7 @@ name = cdn
 2, www.s81c.com
 2, www.tbstat.com
 2, www.typescriptlang.org
+2, wwwfile.realtek.com
 2, wwwimages2.adobe.com
 2, xascdn.li
 2, xcdnpro.com

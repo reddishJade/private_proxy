@@ -1,6 +1,6 @@
 {
-  "duplicateCount": 166,
-  "conflictCount": 1773,
+  "duplicateCount": 243,
+  "conflictCount": 1914,
   "byPair": {
     "suffix: ai / download": 4,
     "suffix: ai / global": 14,
@@ -8,7 +8,12 @@
     "duplicate: ai / cdn": 4,
     "duplicate: ai / global": 1,
     "suffix: ai / MicrosoftServices": 4,
+    "duplicate: AppleCDN / ChinaDomain": 17,
+    "duplicate: AppleCDN / domestic_cdn": 17,
+    "duplicate: ChinaDomain / domestic_cdn": 102,
     "suffix: AppleCDN / AppleServices": 110,
+    "suffix: ChinaDomain / AppleServices": 22,
+    "suffix: domestic_cdn / AppleServices": 22,
     "duplicate: AppleCDN / AppleCN": 2,
     "suffix: AppleCN / AppleServices": 6,
     "suffix: AppleCN / ChinaDomain": 2,
@@ -28,28 +33,36 @@
     "suffix: cdn / AppleServices": 9,
     "suffix: cdn / AppleCDN": 1,
     "suffix: cdn / download": 2,
-    "suffix: cdn / domestic_cdn": 2,
     "duplicate: LAN / direct": 42,
     "suffix: direct / global": 4,
     "suffix: direct / ChinaDomain": 3,
     "suffix: direct / AppleServices": 2,
     "suffix: direct / cdn": 1,
     "duplicate: ChinaDomain / direct": 1,
-    "duplicate: ChinaDomain / domestic_cdn": 23,
+    "duplicate: ChinaDomain / download": 4,
+    "duplicate: domestic_cdn / download": 4,
+    "suffix: ChinaDomain / AppleCDN": 5,
+    "suffix: domestic_cdn / AppleCDN": 5,
+    "duplicate: ChinaDomain / MicrosoftCDN": 7,
+    "duplicate: MicrosoftCDN / domestic_cdn": 7,
+    "suffix: ChinaDomain / MicrosoftServices": 3,
+    "suffix: domestic_cdn / MicrosoftServices": 3,
+    "suffix: MicrosoftCDN / MicrosoftServices": 9,
     "duplicate: ChinaDomain / global": 1,
     "suffix: ChinaDomain / download": 2,
-    "duplicate: ChinaDomain / MicrosoftCDN": 1,
+    "suffix: domestic_cdn / download": 2,
     "suffix: MicrosoftCDN / download": 33,
-    "suffix: domestic_cdn / ChinaDomain": 22,
+    "duplicate: MicrosoftCDN / download": 2,
+    "suffix: domestic_cdn / ChinaDomain": 37,
     "duplicate: download / global": 9,
     "suffix: download / MicrosoftServices": 17,
     "suffix: download / ChinaDomain": 33,
     "suffix: download / cdn": 20,
-    "duplicate: MicrosoftCDN / download": 2,
-    "suffix: MicrosoftCDN / MicrosoftServices": 9,
     "suffix: download / ai": 4,
     "duplicate: MicrosoftServices / global": 4,
     "suffix: global / ChinaDomain": 2,
+    "suffix: MicrosoftCDN / ChinaDomain": 33,
+    "suffix: MicrosoftCDN / domestic_cdn": 33,
     "suffix: MicrosoftCDN / cdn": 1
   },
   "duplicates": [
@@ -89,6 +102,70 @@
       ]
     },
     {
+      "row": "2, adcdownload.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, appldnld.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, appldnld.g.aaplimg.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, cds-cdn.v.aaplimg.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, cds.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, cdsassets.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, devstreaming-cdn.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, download.developer.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, gs-loc-cn.apple.com",
       "ids": [
         "AppleCDN",
@@ -100,6 +177,78 @@
       "ids": [
         "AppleCDN",
         "AppleCN"
+      ]
+    },
+    {
+      "row": "2, iosapps.itunes.g.aaplimg.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, mesu.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, oscdn.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, osxapps.itunes.g.aaplimg.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, swcdn.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, swcdn.g.aaplimg.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, swdist.apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, updates-http.cdn-apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, updates.cdn-apple.com",
+      "ids": [
+        "AppleCDN",
+        "ChinaDomain",
+        "domestic_cdn"
       ]
     },
     {
@@ -936,7 +1085,56 @@
       ]
     },
     {
+      "row": "2, 115cdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, 115cdn.net",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, 123684.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, 123865.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, 360buyimg.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, 8686c.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, acfun.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, aixifan.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -957,6 +1155,28 @@
       ]
     },
     {
+      "row": "2, allawnfs.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, allawnofs.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "download"
+      ]
+    },
+    {
+      "row": "2, aod.itunes.apple.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, app.jianguoyun.com",
       "ids": [
         "ChinaDomain",
@@ -964,14 +1184,43 @@
       ]
     },
     {
-      "row": "2, biliimg.com",
+      "row": "2, assets1.xboxlive.cn",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
       ]
     },
     {
-      "row": "2, bilivideo.com",
+      "row": "2, assets2.xboxlive.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, autopatchcn.bhsr.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, autopatchcn.juequling.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, b.c2r.ts.cdn.office.net",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, baishancdnx.cn",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -985,7 +1234,70 @@
       ]
     },
     {
+      "row": "2, blzstatic.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, cmvideo.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, cn.download.nvidia.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, comet.jianguoyun.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, cowcs.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, dbankcdn.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, dbankcdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, dbankedge.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, dbankedge.net",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, dl.bscstorage.net",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -995,6 +1307,89 @@
       "row": "2, dl.delivery.mp.microsoft.com",
       "ids": [
         "ChinaDomain",
+        "domestic_cdn",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, dl.eccdnx.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, dl.pinyuncloud.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, douyucdn.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, douyucdn2.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, douyuscdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, download.parallels.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, download.prss.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "download"
+      ]
+    },
+    {
+      "row": "2, download.visualstudio.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "download",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, download.windowsupdate.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, downloads.prss.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, f.c2r.ts.cdn.office.net",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
         "MicrosoftCDN"
       ]
     },
@@ -1006,21 +1401,142 @@
       ]
     },
     {
-      "row": "2, gtimg.com",
+      "row": "2, gstore.val.manlaxy.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
       ]
     },
     {
-      "row": "2, hdslb.com",
+      "row": "2, heytapdownload.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
       ]
     },
     {
-      "row": "2, npmmirror.com",
+      "row": "2, hihonorcdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, hitv.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, hycdn.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, hycdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, iosapps.itunes.apple.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, kwaicdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, lv.queniujq.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, media.cdn.queniuqe.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, mhystatic.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, miguvideo.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, mirrors.huaweicloud.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, msstatic.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, mvod.itunes.apple.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, nexitech.cn",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, officecdn.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, officecdnmac.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "download"
+      ]
+    },
+    {
+      "row": "2, osxapps.itunes.apple.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, pphimalayanrt.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -1055,14 +1571,7 @@
       ]
     },
     {
-      "row": "2, qlogo.cn",
-      "ids": [
-        "ChinaDomain",
-        "domestic_cdn"
-      ]
-    },
-    {
-      "row": "2, qpic.cn",
+      "row": "2, rednotecdn.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -1090,6 +1599,56 @@
       ]
     },
     {
+      "row": "2, ssrcdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, steam.clngaa.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, steam.ksyna.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, storeedge.microsoft.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn",
+        "MicrosoftCDN"
+      ]
+    },
+    {
+      "row": "2, streamingaudio.itunes.apple.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, szbdyd.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, tapimg.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, tbcdn.cn",
       "ids": [
         "ChinaDomain",
@@ -1098,6 +1657,34 @@
     },
     {
       "row": "2, time.xtracloud.net",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, wmsjsteam.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, xhscdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, xmcdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, yximgs.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -1133,13 +1720,6 @@
     },
     {
       "row": "2, ctldl.windowsupdate.com",
-      "ids": [
-        "download",
-        "MicrosoftCDN"
-      ]
-    },
-    {
-      "row": "2, download.visualstudio.microsoft.com",
       "ids": [
         "download",
         "MicrosoftCDN"
@@ -1416,6 +1996,18 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "adcdownload.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "adcdownload.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
       "domain": "amp-api.media.apple.com",
       "broad": "AppleServices",
@@ -1434,7 +2026,31 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "appldnld.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "appldnld.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
+      "domain": "appldnld.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "appldnld.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "appldnld.g.aaplimg.com",
       "broad": "AppleServices",
       "suffix": "aaplimg.com"
@@ -1506,13 +2122,49 @@
       "suffix": "aaplimg.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "cds-cdn.v.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "cds-cdn.v.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
       "narrow": "AppleCDN",
       "domain": "cds.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "cds.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "cds.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
+      "domain": "cdsassets.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "cdsassets.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "cdsassets.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
@@ -1620,7 +2272,31 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "devstreaming-cdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "devstreaming-cdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
+      "domain": "download.developer.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "download.developer.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "download.developer.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
@@ -1806,6 +2482,18 @@
       "suffix": "aaplimg.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "iosapps.itunes.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "iosapps.itunes.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
       "narrow": "AppleCDN",
       "domain": "ipcdn.apple.com",
       "broad": "AppleServices",
@@ -1842,6 +2530,18 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "mesu.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mesu.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
       "domain": "ml.cdn-apple.com",
       "broad": "AppleServices",
@@ -1872,7 +2572,31 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "oscdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "oscdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
+      "domain": "osxapps.itunes.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "osxapps.itunes.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "osxapps.itunes.g.aaplimg.com",
       "broad": "AppleServices",
       "suffix": "aaplimg.com"
@@ -1998,13 +2722,49 @@
       "suffix": "apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "swcdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "swcdn.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
       "narrow": "AppleCDN",
       "domain": "swcdn.g.aaplimg.com",
       "broad": "AppleServices",
       "suffix": "aaplimg.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "swcdn.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "swcdn.g.aaplimg.com",
+      "broad": "AppleServices",
+      "suffix": "aaplimg.com"
+    },
+    {
       "narrow": "AppleCDN",
+      "domain": "swdist.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "swdist.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "swdist.apple.com",
       "broad": "AppleServices",
       "suffix": "apple.com"
@@ -2034,7 +2794,31 @@
       "suffix": "cdn-apple.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "updates-http.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "updates-http.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
       "narrow": "AppleCDN",
+      "domain": "updates.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "updates.cdn-apple.com",
+      "broad": "AppleServices",
+      "suffix": "cdn-apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "updates.cdn-apple.com",
       "broad": "AppleServices",
       "suffix": "cdn-apple.com"
@@ -7813,20 +8597,8 @@
     },
     {
       "narrow": "cdn",
-      "domain": "upos-sz-mirroralibstar1.bilivideo.com",
-      "broad": "domestic_cdn",
-      "suffix": "bilivideo.com"
-    },
-    {
-      "narrow": "cdn",
       "domain": "upos-sz-mirrorcosbstar1.bilivideo.com",
       "broad": "ChinaDomain",
-      "suffix": "bilivideo.com"
-    },
-    {
-      "narrow": "cdn",
-      "domain": "upos-sz-mirrorcosbstar1.bilivideo.com",
-      "broad": "domestic_cdn",
       "suffix": "bilivideo.com"
     },
     {
@@ -8179,6 +8951,54 @@
     },
     {
       "narrow": "ChinaDomain",
+      "domain": "aod.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "aod.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "aod.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "aod.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "b.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "b.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "b.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "cn.download.nvidia.com",
+      "broad": "download",
+      "suffix": "download.nvidia.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "cn.download.nvidia.com",
       "broad": "download",
       "suffix": "download.nvidia.com"
@@ -8190,16 +9010,160 @@
       "suffix": "delivery.mp.microsoft.com"
     },
     {
+      "narrow": "domestic_cdn",
+      "domain": "dl.delivery.mp.microsoft.com",
+      "broad": "download",
+      "suffix": "delivery.mp.microsoft.com"
+    },
+    {
       "narrow": "MicrosoftCDN",
       "domain": "dl.delivery.mp.microsoft.com",
       "broad": "download",
       "suffix": "delivery.mp.microsoft.com"
     },
     {
+      "narrow": "ChinaDomain",
+      "domain": "download.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
       "narrow": "domestic_cdn",
-      "domain": "ali-safety-video.acfun.cn",
+      "domain": "download.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "download.windowsupdate.com",
+      "broad": "MicrosoftServices",
+      "suffix": "windowsupdate.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "f.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "f.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "f.c2r.ts.cdn.office.net",
+      "broad": "MicrosoftServices",
+      "suffix": "office.net"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "iosapps.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "iosapps.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "iosapps.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "iosapps.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "mvod.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mvod.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "mvod.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mvod.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "osxapps.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "osxapps.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "osxapps.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "osxapps.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "streamingaudio.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "streamingaudio.itunes.apple.com",
+      "broad": "AppleCDN",
+      "suffix": "itunes.apple.com"
+    },
+    {
+      "narrow": "ChinaDomain",
+      "domain": "streamingaudio.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "streamingaudio.itunes.apple.com",
+      "broad": "AppleServices",
+      "suffix": "apple.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "autopatchcn.bh3.com",
       "broad": "ChinaDomain",
-      "suffix": "acfun.cn"
+      "suffix": "bh3.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "autopatchcn.yuanshen.com",
+      "broad": "ChinaDomain",
+      "suffix": "yuanshen.com"
     },
     {
       "narrow": "domestic_cdn",
@@ -8215,9 +9179,39 @@
     },
     {
       "narrow": "domestic_cdn",
+      "domain": "f.video.weibocdn.com",
+      "broad": "ChinaDomain",
+      "suffix": "weibocdn.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "flv.huya.com",
+      "broad": "ChinaDomain",
+      "suffix": "huya.com"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "fp.ps.netease.com",
       "broad": "ChinaDomain",
       "suffix": "netease.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "ftp.sjtu.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "gdl.netease.com",
+      "broad": "ChinaDomain",
+      "suffix": "netease.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "hls.huya.com",
+      "broad": "ChinaDomain",
+      "suffix": "huya.com"
     },
     {
       "narrow": "domestic_cdn",
@@ -8233,9 +9227,75 @@
     },
     {
       "narrow": "domestic_cdn",
+      "domain": "mirror.iscas.ac.cn",
+      "broad": "ChinaDomain",
+      "suffix": "ac.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirror.sjtu.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.163.com",
+      "broad": "ChinaDomain",
+      "suffix": "163.com"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.bfsu.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.nju.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.pku.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.sjtug.sjtu.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.tuna.tsinghua.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.ustc.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "mirrors.zju.edu.cn",
+      "broad": "ChinaDomain",
+      "suffix": "edu.cn"
+    },
+    {
+      "narrow": "domestic_cdn",
       "domain": "music.126.net",
       "broad": "ChinaDomain",
       "suffix": "126.net"
+    },
+    {
+      "narrow": "domestic_cdn",
+      "domain": "nosdn.127.net",
+      "broad": "ChinaDomain",
+      "suffix": "127.net"
     },
     {
       "narrow": "domestic_cdn",
@@ -8308,18 +9368,6 @@
       "domain": "szilinkshort.weixin.com",
       "broad": "ChinaDomain",
       "suffix": "weixin.com"
-    },
-    {
-      "narrow": "domestic_cdn",
-      "domain": "tx-safety-video.acfun.cn",
-      "broad": "ChinaDomain",
-      "suffix": "acfun.cn"
-    },
-    {
-      "narrow": "domestic_cdn",
-      "domain": "video.qq.com",
-      "broad": "ChinaDomain",
-      "suffix": "qq.com"
     },
     {
       "narrow": "domestic_cdn",
@@ -11612,7 +12660,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "azuremigrate.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azuremigrate.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azuremigrate.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azuremigratetest.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azuremigratetest.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11624,7 +12696,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "azurestackhub.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azurestackhub.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azurestackhub.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azurestackhubuat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "azurestackhubuat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11635,9 +12731,15 @@
     },
     {
       "narrow": "MicrosoftCDN",
-      "domain": "b.c2r.ts.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
+      "domain": "cbdstest.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "cbdstest.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
     },
     {
       "narrow": "MicrosoftCDN",
@@ -11648,14 +12750,32 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "collaborate.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "collaborate.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "collaborate.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
     },
     {
       "narrow": "MicrosoftCDN",
-      "domain": "download.windowsupdate.com",
-      "broad": "MicrosoftServices",
-      "suffix": "windowsupdate.com"
+      "domain": "dreamspark.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "dreamspark.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
     },
     {
       "narrow": "MicrosoftCDN",
@@ -11666,19 +12786,49 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "dreamsparkuat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "dreamsparkuat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "dreamsparkuat.download.prss.microsoft.com",
       "broad": "download",
       "suffix": "download.prss.microsoft.com"
     },
     {
       "narrow": "MicrosoftCDN",
-      "domain": "f.c2r.ts.cdn.office.net",
-      "broad": "MicrosoftServices",
-      "suffix": "office.net"
+      "domain": "itacademy.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "itacademy.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
     },
     {
       "narrow": "MicrosoftCDN",
       "domain": "itacademy.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "itacademyuat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "itacademyuat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11690,7 +12840,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "lex.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "lex.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "lex.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "lexuat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "lexuat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11702,7 +12876,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "mbs.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mbs.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mbs.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mpnbenefits.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mpnbenefits.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11714,7 +12912,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "mpnbenefitsrtl.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mpnbenefitsrtl.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mpnbenefitsrtl.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mpnbenefitsrtluat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "mpnbenefitsrtluat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11726,7 +12948,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "msdprod-ad.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "msdprod-ad.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "msdprod-ad.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "msproduct.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "msproduct.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11738,7 +12984,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "myvs.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "myvs.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "myvs.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "oemsoc.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "oemsoc.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11750,7 +13020,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "oemsocuat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "oemsocuat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "oemsocuat.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "officemkt.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "officemkt.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11762,7 +13056,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "officemktuat.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "officemktuat.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "officemktuat.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "osrelease.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "osrelease.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11804,7 +13122,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "rsm.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "rsm.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "rsm.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "software.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "software.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11822,7 +13164,43 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "storecorefulfillment.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "storecorefulfillment.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "storecorefulfillment.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "surface.downloads.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "downloads.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "surface.downloads.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "downloads.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "vlportal.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "vlportal.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11834,7 +13212,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "volic.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "volic.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "volic.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "vscode.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "vscode.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {
@@ -11846,7 +13248,31 @@
     {
       "narrow": "MicrosoftCDN",
       "domain": "vz.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "vz.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "vz.download.prss.microsoft.com",
       "broad": "download",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "windbg.download.prss.microsoft.com",
+      "broad": "ChinaDomain",
+      "suffix": "download.prss.microsoft.com"
+    },
+    {
+      "narrow": "MicrosoftCDN",
+      "domain": "windbg.download.prss.microsoft.com",
+      "broad": "domestic_cdn",
       "suffix": "download.prss.microsoft.com"
     },
     {

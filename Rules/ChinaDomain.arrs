@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # DESCRIPTION: Sukka domestic
-# RULES: 881
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=879; widened=29; exact skipped=0; unsupported=0; marker=0
+# RULES: 926
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=924; widened=32; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaDomain
 
@@ -17,6 +17,8 @@ name = ChinaDomain
 2, 115img.com
 2, 12306.cn
 2, 12306.com
+2, 123684.com
+2, 123865.com
 2, 123pan.com
 2, 126.com
 2, 126.net
@@ -89,6 +91,7 @@ name = ChinaDomain
 2, acfun.cn
 2, acg.tv
 2, acgvideo.com
+2, adcdownload.apple.com
 2, addlink.cn
 2, aicdn.com
 2, aicoinstorge.com
@@ -121,13 +124,18 @@ name = ChinaDomain
 2, aliyuncs.com
 2, aliyundrive.com
 2, aliyundrive.net
+2, allawnfs.com
+2, allawnofs.com
 2, amap.com
 2, amemv.com
 2, anjuke.com
 2, anticheatexpert.com
 2, antpcdn.com
+2, aod.itunes.apple.com
 2, app.jianguoyun.com
 2, app.viayoo.com
+2, appldnld.apple.com
+2, appldnld.g.aaplimg.com
 2, appsimg.com
 2, aqara.cn
 2, assets.msn.cn
@@ -136,7 +144,10 @@ name = ChinaDomain
 2, authing.cn
 2, authing.co
 2, autonavi.com
+2, autopatchcn.bhsr.com
+2, autopatchcn.juequling.com
 2, awtmt.com
+2, b.c2r.ts.cdn.office.net
 2, b23.tv
 2, baidu.cn
 2, baidu.com
@@ -211,6 +222,9 @@ name = ChinaDomain
 2, cdngslb.com
 2, cdnjtzy.com
 2, cdnstatic.tencentcs.com
+2, cds-cdn.v.aaplimg.com
+2, cds.apple.com
+2, cdsassets.apple.com
 2, challenges.cloudflare-cn.com
 2, changyan.com
 2, chaoxing.com
@@ -274,12 +288,15 @@ name = ChinaDomain
 2, dbankcdn.cn
 2, dbankcdn.com
 2, dbankcloud.com
+2, dbankedge.cn
+2, dbankedge.net
 2, dcarapi.com
 2, dcarimg.com
 2, dcarlive.com
 2, dcarstatic.com
 2, dcarvod.com
 2, dcloud.io
+2, devstreaming-cdn.apple.com
 2, dewu.com
 2, dfcfw.com
 2, dianping.com
@@ -327,6 +344,12 @@ name = ChinaDomain
 2, douyucdn2.cn
 2, douyuscdn.com
 2, douyutv.com
+2, download.developer.apple.com
+2, download.parallels.cn
+2, download.prss.microsoft.com
+2, download.visualstudio.microsoft.com
+2, download.windowsupdate.com
+2, downloads.prss.microsoft.com
 2, dpfile.com
 2, duapp.com
 2, duba.net
@@ -346,6 +369,7 @@ name = ChinaDomain
 2, email.cn
 2, etao.com
 2, eudic.net
+2, f.c2r.ts.cdn.office.net
 2, fang.com
 2, feelgood.cn
 2, feiliao.com
@@ -432,6 +456,8 @@ name = ChinaDomain
 2, hwht.com
 2, hwtrip.com
 2, hwwt8.com
+2, hycdn.cn
+2, hycdn.com
 2, i.dell.com
 2, i4.cn
 2, ialicdn.com
@@ -449,6 +475,8 @@ name = ChinaDomain
 2, ifengimg.com
 2, igamecj.com
 2, infoq.cn
+2, iosapps.itunes.apple.com
+2, iosapps.itunes.g.aaplimg.com
 2, ip138.com
 2, ipanda.cn
 2, ipanda.com
@@ -541,7 +569,9 @@ name = ChinaDomain
 2, meixincdn.com
 2, meizu.cn
 2, meizu.com
+2, mesu.apple.com
 2, mgtv.com
+2, mhystatic.com
 2, mi-fds.com
 2, mi-idc.com
 2, mi-img.com
@@ -555,6 +585,7 @@ name = ChinaDomain
 2, mijia.tech
 2, miot-spec.org
 2, mipay.com
+2, mirrors.huaweicloud.com
 2, miui.com
 2, miwifi.com
 2, miyoushe.com
@@ -566,6 +597,7 @@ name = ChinaDomain
 2, msstatic.com
 2, mtyun.com
 2, mubu.com
+2, mvod.itunes.apple.com
 2, mxhichina.com
 2, myalicdn.com
 2, myapp.com
@@ -582,6 +614,7 @@ name = ChinaDomain
 2, netease.im
 2, netstatic.net
 2, news.cn
+2, nexitech.cn
 2, nga.cn
 2, ngabbs.com
 2, niu.com
@@ -593,6 +626,8 @@ name = ChinaDomain
 2, oceanengine.com
 2, ocsp.globalsign.com
 2, ocsp2.globalsign.com
+2, officecdn.microsoft.com
+2, officecdnmac.microsoft.com
 2, officewebapps.cn
 2, okr.com
 2, oneplus.cn
@@ -611,8 +646,11 @@ name = ChinaDomain
 2, oray.net
 2, orayimg.com
 2, org.cn
+2, oscdn.apple.com
 2, oschina.net
 2, osgeo.cn
+2, osxapps.itunes.apple.com
+2, osxapps.itunes.g.aaplimg.com
 2, ourdvs.com
 2, outlook.cn
 2, pchome.net
@@ -729,8 +767,13 @@ name = ChinaDomain
 2, steam.ksyna.com
 2, steamchina.com
 2, steamserver.net
+2, storeedge.microsoft.com
+2, streamingaudio.itunes.apple.com
 2, suning.cn
 2, suning.com
+2, swcdn.apple.com
+2, swcdn.g.aaplimg.com
+2, swdist.apple.com
 2, szbdyd.com
 2, t.cn
 2, t3go.cn
@@ -777,6 +820,8 @@ name = ChinaDomain
 2, udqqimg.com
 2, unionpay.com
 2, upaiyun.com
+2, updates-http.cdn-apple.com
+2, updates.cdn-apple.com
 2, upyun.com
 2, url.cn
 2, v-56.com
