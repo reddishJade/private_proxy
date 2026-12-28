@@ -1,9 +1,9 @@
 # NAME: ai
 # DESCRIPTION: Sukka + private_proxy ai
-# RULES: 1003
+# RULES: 1005
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml); accepted=58; widened=21; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml); accepted=853; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Mihomo/Provider/ai.yaml; accepted=132; widened=64; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Mihomo/Provider/ai.yaml; accepted=134; widened=65; exact skipped=0; unsupported=0; marker=0
 name = ai
 
 0, 102.37.57.54/32
@@ -1003,6 +1003,8 @@ name = ai
 2, server.self-serve.windsurf.com
 2, setup.workos.com
 2, sora.com
+2, stitch.google.com
+2, stitch.googleapis.com
 2, stitch.withgoogle.com
 2, turn.livekit.cloud
 2, webchannel-alkalimakersuite-pa.clients.google.com

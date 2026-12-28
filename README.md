@@ -10,7 +10,7 @@
 
 | 规则 | 条数 | 订阅 | 导入地址 |
 | --- | ---: | --- | --- |
-| ChinaIP | 5,187 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
+| ChinaIP | 5,155 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaIP.arrs` |
 | direct | 164 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/direct.arrs` |
 | ChinaDomain | 926 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ChinaDomain.arrs` |
 | domestic_cdn | 139 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/domestic_cdn.arrs` |
@@ -21,7 +21,7 @@
 
 | 规则 | 条数 | 订阅 | 导入地址 |
 | --- | ---: | --- | --- |
-| ai | 1,003 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs` |
+| ai | 1,005 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs` |
 | AppleIntelligence | 5 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleIntelligence.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleIntelligence.arrs` |
 
 ## Apple
