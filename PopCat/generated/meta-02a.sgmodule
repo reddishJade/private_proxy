@@ -1342,7 +1342,6 @@ DOMAIN,ads.auctions.yahoo.com,REJECT
 DOMAIN,ads.cup.com.cn,REJECT
 DOMAIN,ads.dahlmessenger.com,REJECT
 DOMAIN,ads.finance.yahoo.com,REJECT
-DOMAIN,ads.google.cn,REJECT
 DOMAIN,ads.huan.tv,REJECT
 DOMAIN,ads.huantest.com,REJECT
 DOMAIN,ads.icloseli.cn,REJECT
@@ -1385,7 +1384,6 @@ DOMAIN,adse.test.ximalaya.com,REJECT
 DOMAIN,adse.wsa.ximalaya.com,REJECT
 DOMAIN,adse.ximalaya.com,REJECT
 DOMAIN,adsebs.ximalaya.com,REJECT
-DOMAIN,adsense.google.cn,REJECT
 DOMAIN,adserver.unityads.unity3d.com,REJECT
 DOMAIN,adservice.google.com,REJECT
 DOMAIN,adservice.sigmob.cn,REJECT
@@ -1478,6 +1476,7 @@ DOMAIN,analytics-adv.ozon.ru,REJECT
 DOMAIN,analytics-api.samsunghealthcn.com,REJECT
 DOMAIN,analytics-stage.wildberries.ru,REJECT
 DOMAIN,analytics.adjust.cn,REJECT
+DOMAIN,analytics.map.qq.com,REJECT
 DOMAIN,analytics.mobile.yandex.net,REJECT
 DOMAIN,analytics.oceanengine.com,REJECT
 DOMAIN,analytics.pinterest.com,REJECT
@@ -1486,6 +1485,7 @@ DOMAIN,analytics.query.yahoo.com,REJECT
 DOMAIN,analytics.rayjump.com,REJECT
 DOMAIN,analytics.s3.amazonaws.com,REJECT
 DOMAIN,analytics.tiktok.com,REJECT
+DOMAIN,analytics.us.tiktok.com,REJECT
 DOMAIN,analytics.vk.ru,REJECT
 DOMAIN,analytics.wildberries.ru,REJECT
 DOMAIN,analytics.woozooo.com,REJECT
@@ -1568,6 +1568,7 @@ DOMAIN,bdapi-ads.realmemobile.com,REJECT
 DOMAIN,bdapi-in-ads.realmemobile.com,REJECT
 DOMAIN,bdapi.ads.oppomobile.com,REJECT
 DOMAIN,bdcdncnc.inter.71edge.com,REJECT
+DOMAIN,bdlog.tanx.com,REJECT
 DOMAIN,beacon-api.aliyuncs.com,REJECT
 DOMAIN,beacon.qq.com,REJECT
 DOMAIN,beaconcdn.qq.com,REJECT
@@ -1578,14 +1579,15 @@ DOMAIN,bes-mtj.baidu.com,REJECT
 DOMAIN,bgg.baidu.com,REJECT
 DOMAIN,bianxian.com,REJECT
 DOMAIN,bid.shanghailingye.cn,REJECT
-DOMAIN,biz.weibo.com,REJECT
 DOMAIN,bj-td-menta-01-callback.advlion.com,REJECT
 DOMAIN,bj.ad.track.66mobi.com,REJECT
 DOMAIN,bloodhound.spotify.com,REJECT
 DOMAIN,books-analytics-events.apple.com,REJECT
 DOMAIN,boost-cmp.hismarttv.com,REJECT
 DOMAIN,bootpreload.uve.weibo.com,REJECT
+DOMAIN,bootrealtime.uve.weibo.com,REJECT
 DOMAIN,brandadsstatic.vivo.com.cn,REJECT
+DOMAIN,brandvideo.biz.weibo.com,REJECT
 DOMAIN,browser.events.data.msn.cn,REJECT
 DOMAIN,browser.events.data.msn.com,REJECT
 DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn,REJECT
@@ -1618,6 +1620,7 @@ DOMAIN,cdn.liftoff-creatives.io,REJECT
 DOMAIN,cdn.ynuf.aliapp.org,REJECT
 DOMAIN,cfg.imtt.qq.com,REJECT
 DOMAIN,chat1.jd.com,REJECT
+DOMAIN,cheka.biz.weibo.com,REJECT
 DOMAIN,chiq-cloud.com,REJECT
 DOMAIN,ck.ads.oppomobile.com,REJECT
 DOMAIN,clck.yandex.com,REJECT
@@ -1697,6 +1700,7 @@ DOMAIN,events-drcn.op.dbankcloud.cn,REJECT
 DOMAIN,events.reddit.com,REJECT
 DOMAIN,events.redditmedia.com,REJECT
 DOMAIN,eventv1.leidong.rayenergytech.com,REJECT
+DOMAIN,ex.m.jd.com,REJECT
 DOMAIN,fancyapi.com,REJECT
 DOMAIN,fclog.baidu.com,REJECT
 DOMAIN,feed-image.baidu.com,REJECT
@@ -1714,7 +1718,6 @@ DOMAIN,g.fancyapi.com,REJECT
 DOMAIN,g2.ganjing.world,REJECT
 DOMAIN,game.loveota.com,REJECT
 DOMAIN,gdfp.gifshow.com,REJECT
-DOMAIN,gemini.yahoo.com,REJECT
 DOMAIN,geo.yahoo.com,REJECT
 DOMAIN,getui.cn,REJECT
 DOMAIN,ggx.cmvideo.cn,REJECT
@@ -1777,6 +1780,7 @@ DOMAIN,iadsdk.apple.com,REJECT
 DOMAIN,ifacelog.iqiyi.com,REJECT
 DOMAIN,ifs.tanx.com,REJECT
 DOMAIN,ii.gdt.qq.com,REJECT
+DOMAIN,im-x.jd.com,REJECT
 DOMAIN,image-ad.sm.cn,REJECT
 DOMAIN,image.hpplay.cn,REJECT
 DOMAIN,images.outbrainimg.com,REJECT
@@ -1806,6 +1810,7 @@ DOMAIN,jpush.cn,REJECT
 DOMAIN,jpush.html5.qq.com,REJECT
 DOMAIN,jpush.io,REJECT
 DOMAIN,jswebcollects.kugou.com,REJECT
+DOMAIN,kadmimage.biz.weibo.com,REJECT
 DOMAIN,kde.qq.com,REJECT
 DOMAIN,kepler.jd.com,REJECT
 DOMAIN,kl.67it.com,REJECT
@@ -1952,6 +1957,7 @@ DOMAIN,notify.sec.miui.com,REJECT
 DOMAIN,nsclick.baidu.com,REJECT
 DOMAIN,o-sdk.mediation.unity3d.com,REJECT
 DOMAIN,o2o.api.xiaomi.com,REJECT
+DOMAIN,o30969.ingest.us.sentry.io,REJECT
 DOMAIN,o4504926511693824.ingest.sentry.io,REJECT
 DOMAIN,offerwall.yandex.net,REJECT
 DOMAIN,ogads-pa.clients6.google.com,REJECT
@@ -2014,6 +2020,8 @@ DOMAIN,plbslog.umeng.com,REJECT
 DOMAIN,pms.mb.qq.com,REJECT
 DOMAIN,policy.video.ptqy.gitv.tv,REJECT
 DOMAIN,pos.baidu.com,REJECT
+DOMAIN,preload-click.uve.weibo.com,REJECT
+DOMAIN,preload-impression.uve.weibo.com,REJECT
 DOMAIN,prod-mediate-events.applovin.com,REJECT
 DOMAIN,prodvizhenie-adv.ozon.ru,REJECT
 DOMAIN,prom-sdkv2.jysper.net,REJECT
@@ -2087,9 +2095,12 @@ DOMAIN,sdk.hzzfcm.com,REJECT
 DOMAIN,sdk.markmedia.com.cn,REJECT
 DOMAIN,sdk.mobads.adwangmai.com,REJECT
 DOMAIN,sdk.zhangyuyidong.cn,REJECT
+DOMAIN,sdkaction.biz.weibo.com,REJECT
 DOMAIN,sdkapi.cloooud.com,REJECT
 DOMAIN,sdkapp.uve.weibo.com,REJECT
 DOMAIN,sdkauth.hpplay.cn,REJECT
+DOMAIN,sdkclick.biz.weibo.com,REJECT
+DOMAIN,sdkclick.uve.weibo.com,REJECT
 DOMAIN,sdkconf.avlyun.com,REJECT
 DOMAIN,sdkconfig.ad.intl.xiaomi.com,REJECT
 DOMAIN,sdkconfig.ad.xiaomi.com,REJECT
@@ -2097,6 +2108,7 @@ DOMAIN,sdkconfig.play.aiseet.atianqi.com,REJECT
 DOMAIN,sdkconfig.video.qq.com,REJECT
 DOMAIN,sdkg.fancyapi.com,REJECT
 DOMAIN,sdklog.zhangyuyidong.cn,REJECT
+DOMAIN,sdkmonitor.biz.weibo.com,REJECT
 DOMAIN,sdkoptedge.chinanetcenter.com,REJECT
 DOMAIN,sdkreport.e.qq.com,REJECT
 DOMAIN,sdktmp.hubcloud.com.cn,REJECT
@@ -2107,6 +2119,7 @@ DOMAIN,search5-search-hl.ixigua.com,REJECT
 DOMAIN,search5-search.ixigua.com,REJECT
 DOMAIN,securemetrics.apple.com,REJECT
 DOMAIN,securepubads.g.doubleclick.net,REJECT
+DOMAIN,seeds-sina.xycdn.com,REJECT
 DOMAIN,sensors-log.dongqiudi.com,REJECT
 DOMAIN,sentry-ng.g.smailru.net,REJECT
 DOMAIN,sentry.dev-my.com,REJECT
@@ -2128,6 +2141,7 @@ DOMAIN,service.vmos.cn,REJECT
 DOMAIN,sf16-static.i18n-pglstatp.com,REJECT
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com,REJECT
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com,REJECT
+DOMAIN,sh.jd.com,REJECT
 DOMAIN,shihuo-new.log.shihuocdn.cn,REJECT
 DOMAIN,shihuo.log.shihuocdn.cn,REJECT
 DOMAIN,shouji.sogou.com,REJECT
@@ -2166,6 +2180,7 @@ DOMAIN,stun.douyucdn.cn,REJECT
 DOMAIN,stun.hitv.com,REJECT
 DOMAIN,stun1.douyucdn.cn,REJECT
 DOMAIN,success.ctobsnssdk.com,REJECT
+DOMAIN,sugar.zhihu.com,REJECT
 DOMAIN,supply.inmobicdn.net,REJECT
 DOMAIN,sv-video.play.aiseet.atianqi.com,REJECT
 DOMAIN,syh-imp.cdnjtzy.com,REJECT
@@ -2221,6 +2236,7 @@ DOMAIN,tnc3-bjlgy.snssdk.com,REJECT
 DOMAIN,tnc3-bjlgy.toutiaoapi.com,REJECT
 DOMAIN,tobapplog.ctobsnssdk.com,REJECT
 DOMAIN,toblog.ctobsnssdk.com,REJECT
+DOMAIN,toblog.volceapplog.com,REJECT
 DOMAIN,top-staging.mail.ru,REJECT
 DOMAIN,tpa-hcdn.iqiyi.com,REJECT
 DOMAIN,tpc.googlesyndication-cn.com,REJECT
@@ -2303,6 +2319,7 @@ DOMAIN,virusinfo-cloudscan-cn.heytapmobi.com,REJECT
 DOMAIN,visor.sberbank.ru,REJECT
 DOMAIN,vlive.qqvideo.tc.qq.com,REJECT
 DOMAIN,volc.bj.ad.track.66mobi.com,REJECT
+DOMAIN,vs.biz.weibo.com,REJECT
 DOMAIN,vungle.com,REJECT
 DOMAIN,w.l.qq.com,REJECT
 DOMAIN,w1.askwai.com,REJECT
@@ -2310,6 +2327,8 @@ DOMAIN,w1.gskwai.com,REJECT
 DOMAIN,w1.kskwai.com,REJECT
 DOMAIN,watson.microsoft.com,REJECT
 DOMAIN,watson.telemetry.microsoft.com,REJECT
+DOMAIN,wbapp.mobile.sina.cn,REJECT
+DOMAIN,wbapp.uve.weibo.com,REJECT
 DOMAIN,wcp.taobao.com,REJECT
 DOMAIN,weather-analytics-events.apple.com,REJECT
 DOMAIN,weather-community-drcn.weather.dbankcloud.cn,REJECT
