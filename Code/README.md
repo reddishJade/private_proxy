@@ -44,6 +44,8 @@ python Code/singbox_converter.py Mihomo/Provider/proxy.yaml SingBox/Source/proxy
 
 `python Code/singbox_converter.py --all` 批量转换并编译 `config.yaml` 中除 `applications` 外的主规则。
 
+PopCat：`python Code/popcat_converter.py`（可传入本地 `connectivity-check.yaml`）。
+
 ## 配置格式
 
 ```yaml

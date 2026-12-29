@@ -147,7 +147,7 @@ def build(connectivity):
     output = {
         "base.sgmodule": module(
             "Private Proxy · Base",
-            "Policy groups, protocol, IP and connectivity checks",
+            "Policy groups and base rules",
             base, GROUPS,
         ),
     }
@@ -158,7 +158,7 @@ def build(connectivity):
         output[f"ruleset/{filename}"] = ("\n".join(lines) + "\n").encode("utf-8")
         remote.append(f"RULE-SET,{RULESET_URL}{filename},{policy}")
     output["routing.sgmodule"] = module(
-        "Private Proxy · Routing", "Ordered remote rule sets", remote
+        "Private Proxy · Routing", "Remote rule sets", remote
     )
     return output
 
