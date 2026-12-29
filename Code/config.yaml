@@ -270,7 +270,14 @@
 - path: output/download.yaml
   format: yaml
   behavior: domain
-  exclude_rules: [uploads.github.com, '+.uploads.github.com']
+  # Download precedes AI; generic shared storage and AI assets stay in CDN.
+  exclude_rules:
+    - uploads.github.com
+    - '+.uploads.github.com'
+    - '+.s3.amazonaws.com'
+    - '+.s3.us-east-1.amazonaws.com'
+    - '+.blob.core.windows.net'
+    - persistent.oaistatic.com
   upstream:
     skk_download_domainset:
       type: http

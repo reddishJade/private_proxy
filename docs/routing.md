@@ -51,11 +51,9 @@ Mihomo 按顺序匹配，命中后停止。以下是默认模板的简化顺序�
   ↓
 连接检查、私有域名、广告拦截、明确直连
   ↓
-Claude/Grok Build 下载例外 → AI → YouTube
-  ↓
 Apple → Google/Microsoft 国内例外
   ↓
-Download → CDN
+Download → AI → YouTube → CDN
   ↓
 Google → Microsoft → Proxy → Domestic
   ↓
@@ -74,7 +72,7 @@ Final
 
 ## 专项业务
 
-[AI](../Code/config.yaml) 聚合 `claude@full`、`openai@full`、Gemini、Grok、Cursor 与其他本地 AI 服务。精简版不主动收录 DLC 独立标记的遥测域名，完整版加入已登记的认证、验证、功能依赖和操作遥测；一方父域内部的遥测无法仅靠域名规则完全区分。Claude 与 Grok Build 的专用下载主机、Cursor 更新域及 Antigravity 自动更新端点走 CDN。共享 hCaptcha、Cloudflare 验证和指定 WorkOS 端点进入 AI 集合，其他业务访问同一主机时也可能命中；不把整个公共云、通用软件仓库或支付 CDN 放进 AI。
+[AI](../Code/config.yaml) 聚合 `claude@full`、`openai@full`、Gemini、Grok、Cursor 与其他本地 AI 服务。精简版不主动收录 DLC 独立标记的遥测域名，完整版加入已登记的认证、验证、功能依赖和操作遥测；一方父域内部的遥测无法仅靠域名规则完全区分。Claude 与 Grok Build 的专用下载主机、Cursor 更新域及 Antigravity 自动更新端点通过 Download 规则集走 CDN；不再在模板内写单独的域名规则。Download 优先于 AI，而通用 S3、Azure Blob 等共享存储保留在 AI 之后的 CDN 集合，避免覆盖 AI 专用主机。共享 hCaptcha、Cloudflare 验证和指定 WorkOS 端点进入 AI 集合，其他业务访问同一主机时也可能命中；不把整个公共云、通用软件仓库或支付 CDN 放进 AI。
 
 [YouTube](../Code/config.yaml) 包括网站、品牌顶级域、专属 API、`googlevideo.com` 和精确图片域名，优先于 Google 与 CDN。
 

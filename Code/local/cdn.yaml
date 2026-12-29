@@ -1,3 +1,7 @@
 # Standalone CDN consumers only. The default template gives YouTube priority.
 payload:
   - +.googlevideo.com
+  # Shared object storage must not override AI-specific endpoints.
+  - +.s3.amazonaws.com
+  - +.s3.us-east-1.amazonaws.com
+  - +.blob.core.windows.net
