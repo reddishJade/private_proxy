@@ -1,9 +1,9 @@
 # NAME: ai
 # DESCRIPTION: Sukka + private_proxy ai
-# RULES: 1005
+# RULES: 1006
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai.yaml); accepted=58; widened=21; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-ai@ip.yaml); accepted=853; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Mihomo/Provider/ai.yaml; accepted=134; widened=65; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://github.com/reddishJade/private_proxy/blob/main/Mihomo/Provider/ai.yaml; accepted=135; widened=65; exact skipped=0; unsupported=0; marker=0
 name = ai
 
 0, 102.37.57.54/32
@@ -945,6 +945,7 @@ name = ai
 2, gemma.ai
 2, generativeai.google
 2, generativelanguage.googleapis.com
+2, google.ai
 2, grok.com
 2, grok.x.com
 2, grokbot.com

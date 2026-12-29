@@ -21,7 +21,7 @@
 
 | 规则 | 条数 | 订阅 | 导入地址 |
 | --- | ---: | --- | --- |
-| ai | 1,005 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs` |
+| ai | 1,006 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/ai.arrs` |
 | AppleIntelligence | 5 | [订阅](https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleIntelligence.arrs) | `anywhere://add-rule-set?link=https://raw.githubusercontent.com/reddishJade/private_proxy/anywhere-published/Rules/AppleIntelligence.arrs` |
 
 ## Apple
