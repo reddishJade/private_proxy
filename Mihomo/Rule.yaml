@@ -138,19 +138,15 @@ rules:
   # Direct
   - RULE-SET,direct,DIRECT
 
-  # Keep installer traffic off the AI exit without moving shared storage rules.
-  - DOMAIN,downloads.claude.ai,CDN
-  - DOMAIN,downloads.cursor.com,CDN
-  - RULE-SET,ai,AI
-  - RULE-SET,youtube,YouTube
-
-  # Explicit direct service exceptions
+  # Explicit direct service exceptions (including domestic updates)
   - RULE-SET,apple,DIRECT
   - RULE-SET,google@cn,DIRECT
   - RULE-SET,microsoft@cn,DIRECT
 
-  # Download and CDN traffic before general Proxy
+  # Dedicated downloads before AI; shared CDN/storage remains after AI.
   - RULE-SET,download,CDN
+  - RULE-SET,ai,AI
+  - RULE-SET,youtube,YouTube
   - RULE-SET,cdn,CDN
 
   # Global services

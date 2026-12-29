@@ -45,12 +45,12 @@ dns:
     - RULE-SET,reject,real-ip
     - RULE-SET,fakeip-filter,real-ip
     - RULE-SET,direct,real-ip
-    - RULE-SET,ai,fake-ip
-    - RULE-SET,youtube,fake-ip
     - RULE-SET,apple,real-ip
     - RULE-SET,google@cn,real-ip
     - RULE-SET,microsoft@cn,real-ip
     - RULE-SET,download,fake-ip
+    - RULE-SET,ai,fake-ip
+    - RULE-SET,youtube,fake-ip
     - RULE-SET,cdn,fake-ip
     - RULE-SET,google,fake-ip
     - RULE-SET,microsoft,fake-ip
@@ -71,12 +71,10 @@ dns:
     "rule-set:reject-drop": *foreign_dns
     "rule-set:reject": [rcode://success]
     "rule-set:direct": *domestic_dns
-    "downloads.claude.ai": *foreign_dns
-    "downloads.cursor.com": *foreign_dns
-    "rule-set:ai": ["https://dns.google/dns-query#AI", "https://dns11.quad9.net/dns-query#AI"]
-    "rule-set:youtube": ["https://dns.google/dns-query#YouTube"]
     "rule-set:apple,google@cn,microsoft@cn": *domestic_dns
     "rule-set:download": *foreign_dns
+    "rule-set:ai": ["https://dns.google/dns-query#AI", "https://dns11.quad9.net/dns-query#AI"]
+    "rule-set:youtube": ["https://dns.google/dns-query#YouTube"]
     "rule-set:cdn,google,microsoft,proxy": *foreign_dns
     "rule-set:domestic": *domestic_dns
 
@@ -285,19 +283,15 @@ rules:
   # Direct
   - RULE-SET,direct,DIRECT
 
-  # Keep installer traffic off the AI exit without moving shared storage rules.
-  - DOMAIN,downloads.claude.ai,CDN
-  - DOMAIN,downloads.cursor.com,CDN
-  - RULE-SET,ai,AI
-  - RULE-SET,youtube,YouTube
-
-  # Explicit direct service exceptions
+  # Explicit direct service exceptions (including domestic updates)
   - RULE-SET,apple,DIRECT
   - RULE-SET,google@cn,DIRECT
   - RULE-SET,microsoft@cn,DIRECT
 
-  # Download and CDN traffic before general Proxy
+  # Dedicated downloads before AI; shared CDN/storage remains after AI.
   - RULE-SET,download,CDN
+  - RULE-SET,ai,AI
+  - RULE-SET,youtube,YouTube
   - RULE-SET,cdn,CDN
 
   # Global services
