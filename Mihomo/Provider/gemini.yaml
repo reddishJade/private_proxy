@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-29 13:02:25（北京时间）
-# 规则数量: 68
+# 更新时间: 2026-12-29 19:51:54（北京时间）
+# 规则数量: 69
 payload:
   - +.ai.dev
   - +.ai.studio
@@ -20,6 +20,7 @@ payload:
   - +.gemma.ai
   - +.generativeai.google
   - +.generativelanguage.googleapis.com
+  - +.google.ai
   - +.jules.google
   - +.jules.google.com
   - +.labs.google

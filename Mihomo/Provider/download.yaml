@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-29 13:02:28（北京时间）
-# 规则数量: 1978
+# 更新时间: 2026-12-29 19:51:57（北京时间）
+# 规则数量: 1974
 payload:
   - +.1fichier.com
   - +.1fichier.info
@@ -12,7 +12,6 @@ payload:
   - +.artfiles.org
   - +.artifacts.ui.com
   - +.autoupdatesvc.delivery.autodesk.com
-  - +.blob.core.windows.net
   - +.catbox.moe
   - +.cdimage.debian.org
   - +.cdn.blizzard.com
@@ -448,7 +447,6 @@ payload:
   - +.s3-website.us-west-1.amazonaws.com
   - +.s3-website.us-west-2.amazonaws.com
   - +.s3.af-south-1.amazonaws.com
-  - +.s3.amazonaws.com
   - +.s3.ap-east-1.amazonaws.com
   - +.s3.ap-northeast-1.amazonaws.com
   - +.s3.ap-northeast-2.amazonaws.com
@@ -512,7 +510,6 @@ payload:
   - +.s3.nl-ams.scw.cloud
   - +.s3.pl-waw.scw.cloud
   - +.s3.sa-east-1.amazonaws.com
-  - +.s3.us-east-1.amazonaws.com
   - +.s3.us-east-2.amazonaws.com
   - +.s3.us-gov-east-1.amazonaws.com
   - +.s3.us-gov-west-1.amazonaws.com
@@ -1757,7 +1754,6 @@ payload:
   - packages.termux.dev
   - packages.virtfusion.net
   - packagespc.xboxlive.com
-  - persistent.oaistatic.com
   - pf-cdn-content-prod.azureedge.net
   - piston-data.mojang.com
   - piston-meta.mojang.com

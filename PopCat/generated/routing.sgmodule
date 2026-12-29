@@ -1,0 +1,23 @@
+#!name=Private Proxy · Routing
+#!desc=Remote rule sets
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/private.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/skk-reject-drop.list,REJECT-DROP
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/reject.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/apple.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/google@cn.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/microsoft@cn.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/download.list,CDN
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/ai.list,AI
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/cdn.list,CDN
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/google.list,Proxy
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/microsoft.list,Proxy
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/proxy.list,Proxy
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/domestic.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/private@ip.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/applications.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/telegram@ip.list,CDN
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/download@ip.list,CDN
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/cdn@ip.list,CDN
+RULE-SET,https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/domestic@ip.list,DIRECT
