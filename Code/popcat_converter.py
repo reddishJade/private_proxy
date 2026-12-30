@@ -1,4 +1,4 @@
-"""Generate PopCat modules and remote rule lists from Mihomo providers."""
+"""Generate PopCat modules and shared PopCat/Shadowrocket rule lists."""
 
 from pathlib import Path
 import ipaddress
@@ -140,7 +140,8 @@ def build(connectivity):
         "IP-CIDR6,::/128,REJECT",
     ]
     # PopCat cannot express the UDP port range or resolve domains for IP rules.
-    base += [f"{line},REJECT" for line in convert(read("reject@ip"), "ipcidr")]
+    rejected_ips = convert(read("reject@ip"), "ipcidr")
+    base += [f"{line},REJECT" for line in rejected_ips]
     checks = convert(load(connectivity, "connectivity-check"), "domain")
     base += [f"AND,(({line}),(DST-PORT,80)),DIRECT" for line in checks]
     base.append("FINAL,Final")
@@ -151,6 +152,9 @@ def build(connectivity):
             base, GROUPS,
         ),
     }
+    # Shared lists referenced by Shadowrocket, but not by PopCat Routing.
+    output["ruleset/reject@ip.list"] = ("\n".join(rejected_ips) + "\n").encode("utf-8")
+    output["ruleset/youtube.list"] = ("\n".join(convert(read("youtube"), "domain")) + "\n").encode("utf-8")
     remote = []
     for name, behavior, policy in ROUTING:
         filename = f"{name}.list"
@@ -163,6 +167,18 @@ def build(connectivity):
     return output
 
 
+def validate_shadowrocket(outputs):
+    config = (ROOT / "Shadowrocket/config.conf").read_text(encoding="utf-8")
+    for line in config.splitlines():
+        if not line.startswith(("RULE-SET,", "DOMAIN-SET,")):
+            continue
+        kind, url, *_ = line.split(",")
+        if kind != "RULE-SET" or not url.startswith(RULESET_URL) or (
+            "ruleset/" + url.removeprefix(RULESET_URL) not in outputs
+        ):
+            raise ValueError(f"Invalid Shadowrocket rule set: {line}")
+
+
 def main():
     if len(sys.argv) > 2:
         raise SystemExit(f"Usage: {sys.argv[0]} [connectivity-check.yaml]")
@@ -172,6 +188,7 @@ def main():
         with urlopen(URL, timeout=30) as response:
             data = response.read()
     outputs = build(data)
+    validate_shadowrocket(outputs)
     OUTPUT.mkdir(parents=True, exist_ok=True)
     for existing in [*OUTPUT.glob("*.sgmodule"), *OUTPUT.glob("ruleset/*.list")]:
         if existing.relative_to(OUTPUT).as_posix() not in outputs:
