@@ -12,6 +12,7 @@ on:
       - .github/workflows/anywhere.yml
       - Mihomo/Full_Config/mihomo.yaml
       - Mihomo/Rule.yaml
+      - Shadowrocket/config.conf
       - .github/bin/**
       - .github/workflows/update-rules.yml
   pull_request:
@@ -22,6 +23,7 @@ on:
       - .github/workflows/anywhere.yml
       - Mihomo/Full_Config/mihomo.yaml
       - Mihomo/Rule.yaml
+      - Shadowrocket/config.conf
       - .github/bin/**
       - .github/workflows/update-rules.yml
 
@@ -59,7 +61,7 @@ jobs:
       - name: Build sing-box rule sets
         run: python Code/singbox_converter.py --all
 
-      - name: Generate PopCat modules
+      - name: Generate PopCat modules and shared rule lists
         run: python Code/popcat_converter.py
 
       - name: Publish changed artifacts
