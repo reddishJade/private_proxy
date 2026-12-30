@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-30 03:16:20（北京时间）
-# 规则数量: 107767
+# 更新时间: 2026-12-30 11:52:12（北京时间）
+# 规则数量: 107782
 payload:
   - +.0.zone
   - +.00.net
@@ -10477,6 +10477,10 @@ payload:
   - +.allrace.com
   - +.allred.vip
   - +.allsafeip.com
+  - +.allsaints.group
+  - +.allsaints.site
+  - +.allsaints.tv
+  - +.allsaintsm.com
   - +.allsaintsmusic.com
   - +.allschool.com
   - +.allschoolcdn.com
@@ -11708,6 +11712,9 @@ payload:
   - +.aso114.com
   - +.aso120.com
   - +.asoasm.com
+  - +.asofme.com
+  - +.asofone.com
+  - +.asofone.xyz
   - +.asosde.com
   - +.asosoaiid.com
   - +.asp168.com
@@ -12566,6 +12573,7 @@ payload:
   - +.baiduxiaodai.com
   - +.baiduxiaoshuo.com
   - +.baiduyangguang.org
+  - +.baiduyijian.com
   - +.baiduyun.com
   - +.baiduyun.wiki
   - +.baiduyuncdn.com
@@ -17913,6 +17921,7 @@ payload:
   - +.cddscj.com
   - +.cddsgk.com
   - +.cddwlkj.com
+  - +.cddyjy.com
   - +.cdeaa.com
   - +.cdedu.com
   - +.cdeledu.com
@@ -18648,6 +18657,7 @@ payload:
   - +.cgris.net
   - +.cgrpark.com
   - +.cgrzzl.com
+  - +.cgsan.com
   - +.cgsec.com
   - +.cgsfusion.com
   - +.cgsoft.net
@@ -25039,6 +25049,7 @@ payload:
   - +.cys.world
   - +.cysq.com
   - +.cystool.com
+  - +.cysuo.com
   - +.cyswkj.com
   - +.cyswxa.com
   - +.cysy-cn.com
@@ -28181,6 +28192,7 @@ payload:
   - +.doubanio.com
   - +.doubao-dev.com
   - +.doubao.com
+  - +.doubao.link
   - +.doubaoapps.com
   - +.doubaocdn.com
   - +.doubaozhidao.com
@@ -54810,6 +54822,7 @@ payload:
   - +.kdclub.net
   - +.kdcnu.com
   - +.kdf.ink
+  - +.kdgalaxy.com
   - +.kdgcsoft.com
   - +.kdhaf.com
   - +.kdhj-edu.net
@@ -71217,6 +71230,7 @@ payload:
   - +.qianwanku.com
   - +.qianwen.com
   - +.qianwenai.com
+  - +.qianwenaiapi.com
   - +.qianxiangbank.com
   - +.qianxibj.net
   - +.qianximiye.com
@@ -84531,6 +84545,7 @@ payload:
   - +.tencentcloudipv6.com
   - +.tencentcloudlab.com
   - +.tencentcloudlive.com
+  - +.tencentcloudmaas.com
   - +.tencentcloudmarket.com
   - +.tencentcloudmq.com
   - +.tencentcloudns.com

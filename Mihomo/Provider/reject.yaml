@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-30 03:16:17（北京时间）
-# 规则数量: 2375
+# 更新时间: 2026-12-30 11:52:09（北京时间）
+# 规则数量: 2369
 payload:
   - +.1rtb.com
   - +.1rx.io
@@ -482,7 +482,6 @@ payload:
   - +.data.mistat.rus.xiaomi.com
   - +.data.mistat.xiaomi.com
   - +.datacollection.uve.weibo.com
-  - +.datayi.cn
   - +.dc.letv.com
   - +.de.tynt.com
   - +.decide.mixpanel.com
@@ -567,8 +566,6 @@ payload:
   - +.ggx.cmvideo.cn
   - +.ggx01.miguvideo.com
   - +.ggx03.miguvideo.com
-  - +.gio.ren
-  - +.giocdn.com
   - +.gjfzpt.cn
   - +.globalapi.ad.xiaomi.com
   - +.gmossp-sp.jp
@@ -598,9 +595,6 @@ payload:
   - +.gozendata.com
   - +.gromore.pangolin-sdk-toutiao.com
   - +.grow.me
-  - +.growin.cn
-  - +.growingio.cn
-  - +.growingio.com
   - +.guanggaoad.youku.com
   - +.gz-data.com
   - +.gzads.com

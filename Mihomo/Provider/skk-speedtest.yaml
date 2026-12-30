@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-30 03:16:42（北京时间）
-# 规则数量: 3617
+# 更新时间: 2026-12-30 11:52:30（北京时间）
+# 规则数量: 3619
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -131,6 +131,7 @@ payload:
   - aftermath.allpointsbroadband.net
   - afyonspeedtest.fixnet.com.tr
   - airspeed.airwavesinternet.com
+  - ak.dropmail.icu
   - akrd-speedtest.loni.org
   - albuquerque-speedtest.sacredwindcommunications.com
   - albynynp-ookla01.gonetspeed.com
@@ -1156,6 +1157,7 @@ payload:
   - speedminas.wifiguay.es
   - speedmum.n-tel.in
   - speednet-atn.brsserver.com.br
+  - speednet-jutaitelecom.brsserver.com.br
   - speednet.brsserver.com.br
   - speednetbc.brsserver.com.br
   - speednld.phoenixnap.com
