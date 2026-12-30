@@ -1,5 +1,5 @@
-# 更新时间: 2026-12-30 11:52:14（北京时间）
-# 规则数量: 139
+# 更新时间: 2026-12-31 02:46:44（北京时间）
+# 规则数量: 144
 payload:
   - +.115cdn.com
   - +.115cdn.net
@@ -53,8 +53,11 @@ payload:
   - +.hihonorcdn.com
   - +.hitv.com
   - +.hls.huya.com
+  - +.huazhu.com
+  - +.hworld.com
   - +.hycdn.cn
   - +.hycdn.com
+  - +.hypergryph.com
   - +.iosapps.itunes.apple.com
   - +.iosapps.itunes.g.aaplimg.com
   - +.kwaicdn.com
@@ -78,6 +81,7 @@ payload:
   - +.qhres2.com
   - +.rednotecdn.com
   - +.res.netease.com
+  - +.servicewechat.com
   - +.shangri-la.com
   - +.sinaimg.cn
   - +.sinaimg.com
@@ -99,6 +103,7 @@ payload:
   - +.xmcdn.com
   - +.yximgs.com
   - +.zhimg.com
+  - api.deepseek.com
   - app.jianguoyun.com
   - assets1.xboxlive.cn
   - assets2.xboxlive.cn
