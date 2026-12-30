@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # DESCRIPTION: Sukka domestic
-# RULES: 926
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=924; widened=32; exact skipped=0; unsupported=0; marker=0
+# RULES: 931
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic.yaml); accepted=929; widened=33; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic@ip.yaml); accepted=2; widened=0; exact skipped=0; unsupported=0; marker=0
 name = ChinaDomain
 
@@ -132,6 +132,7 @@ name = ChinaDomain
 2, anticheatexpert.com
 2, antpcdn.com
 2, aod.itunes.apple.com
+2, api.deepseek.com
 2, app.jianguoyun.com
 2, app.viayoo.com
 2, appldnld.apple.com
@@ -443,6 +444,7 @@ name = ChinaDomain
 2, huawei.cn
 2, huawei.com
 2, huaweistatic.com
+2, huazhu.com
 2, huolala.cn
 2, huoshan.com
 2, huoshanstatic.com
@@ -454,10 +456,12 @@ name = ChinaDomain
 2, hwccpc.cn
 2, hwccpc.com
 2, hwht.com
+2, hworld.com
 2, hwtrip.com
 2, hwwt8.com
 2, hycdn.cn
 2, hycdn.com
+2, hypergryph.com
 2, i.dell.com
 2, i4.cn
 2, ialicdn.com
@@ -729,6 +733,7 @@ name = ChinaDomain
 2, sankuai.com
 2, saxyit.com
 2, segmentfault.com
+2, servicewechat.com
 2, sevencdn.com
 2, shangri-la.com
 2, sharepoint.cn

@@ -1,7 +1,7 @@
 # NAME: cdn
 # DESCRIPTION: Sukka cdn
-# RULES: 4717
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4714; widened=3479; exact skipped=0; unsupported=0; marker=0
+# RULES: 4718
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn.yaml); accepted=4715; widened=3480; exact skipped=0; unsupported=0; marker=0
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-cdn@ip.yaml); accepted=3; widened=0; exact skipped=0; unsupported=0; marker=0
 name = cdn
 
@@ -4558,6 +4558,7 @@ name = cdn
 2, walmartimages.com
 2, wandi-6402.kxcdn.com
 2, warnermediacdn.com
+2, watch.tableplus.com
 2, watchlycdn.com
 2, wcpstatic.microsoft.com
 2, wctour-images.worldchess.com

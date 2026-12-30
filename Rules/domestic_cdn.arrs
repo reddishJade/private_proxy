@@ -1,7 +1,7 @@
 # NAME: domestic_cdn
 # DESCRIPTION: Sukka domestic_cdn
-# RULES: 139
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=139; widened=41; exact skipped=0; unsupported=0; marker=0
+# RULES: 144
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-domestic_cdn.yaml); accepted=144; widened=42; exact skipped=0; unsupported=0; marker=0
 name = domestic_cdn
 
 2, 115cdn.com
@@ -18,6 +18,7 @@ name = domestic_cdn
 2, allawnfs.com
 2, allawnofs.com
 2, aod.itunes.apple.com
+2, api.deepseek.com
 2, app.jianguoyun.com
 2, appldnld.apple.com
 2, appldnld.g.aaplimg.com
@@ -69,8 +70,11 @@ name = domestic_cdn
 2, hihonorcdn.com
 2, hitv.com
 2, hls.huya.com
+2, huazhu.com
+2, hworld.com
 2, hycdn.cn
 2, hycdn.com
+2, hypergryph.com
 2, iosapps.itunes.apple.com
 2, iosapps.itunes.g.aaplimg.com
 2, kwaicdn.com
@@ -117,6 +121,7 @@ name = domestic_cdn
 2, qhres2.com
 2, rednotecdn.com
 2, res.netease.com
+2, servicewechat.com
 2, shangri-la.com
 2, shortcloud.weixin.com
 2, sinaimg.cn

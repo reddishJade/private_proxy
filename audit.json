@@ -1,5 +1,5 @@
 {
-  "duplicateCount": 243,
+  "duplicateCount": 248,
   "conflictCount": 1914,
   "byPair": {
     "suffix: ai / download": 4,
@@ -10,7 +10,7 @@
     "suffix: ai / MicrosoftServices": 4,
     "duplicate: AppleCDN / ChinaDomain": 17,
     "duplicate: AppleCDN / domestic_cdn": 17,
-    "duplicate: ChinaDomain / domestic_cdn": 102,
+    "duplicate: ChinaDomain / domestic_cdn": 107,
     "suffix: AppleCDN / AppleServices": 110,
     "suffix: ChinaDomain / AppleServices": 22,
     "suffix: domestic_cdn / AppleServices": 22,
@@ -1177,6 +1177,13 @@
       ]
     },
     {
+      "row": "2, api.deepseek.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, app.jianguoyun.com",
       "ids": [
         "ChinaDomain",
@@ -1429,6 +1436,20 @@
       ]
     },
     {
+      "row": "2, huazhu.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, hworld.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
       "row": "2, hycdn.cn",
       "ids": [
         "ChinaDomain",
@@ -1437,6 +1458,13 @@
     },
     {
       "row": "2, hycdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, hypergryph.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
@@ -1572,6 +1600,13 @@
     },
     {
       "row": "2, rednotecdn.com",
+      "ids": [
+        "ChinaDomain",
+        "domestic_cdn"
+      ]
+    },
+    {
+      "row": "2, servicewechat.com",
       "ids": [
         "ChinaDomain",
         "domestic_cdn"
