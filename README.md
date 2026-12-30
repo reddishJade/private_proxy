@@ -31,7 +31,7 @@ AI 和 YouTube 使用独立的策略组，下载及 CDN 使用低成本节点，
 | 客户端 | 配置与规则 |
 | --- | --- |
 | sing-box | [Source JSON](SingBox/Source) · [SRS](SingBox/RuleSet)，自行配置 DNS、出站和路由。 |
-| Shadowrocket | [配置](Shadowrocket/config.conf)，使用 Sukka 规则。 |
+| Shadowrocket | [配置](Shadowrocket/config.conf)，使用本仓库生成的规则集，沿用 PROXY / DIRECT 出口。 |
 | Anywhere | [使用说明](Anywhere/README.md) · [订阅目录](https://github.com/reddishJade/private_proxy/blob/anywhere-published/README.md)，Sukka + 本地专项补充。 |
 | PopCat | [使用说明](PopCat/README.md) · [模块](PopCat/generated) · [规则集](PopCat/generated/ruleset) |
 
