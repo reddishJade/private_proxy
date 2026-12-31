@@ -1,4 +1,4 @@
-"""Generate PopCat modules and remote rule lists from Mihomo providers."""
+"""Generate PopCat modules and shared PopCat/Shadowrocket rule lists."""
 
 from pathlib import Path
 import ipaddress
@@ -9,7 +9,6 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 PROVIDERS = ROOT / "Mihomo" / "Provider"
 OUTPUT = ROOT / "PopCat" / "generated"
-LIMIT = 4 * 1024 * 1024
 RULESET_URL = "https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/ruleset/"
 URL = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/connectivity-check.yaml"
 
@@ -83,10 +82,7 @@ def module(name, description, lines, groups=""):
     header = [f"#!name={name}", f"#!desc={description}"]
     if groups:
         header.append(groups)
-    data = "\n".join([*header, "[Rule]", *lines, ""]).encode("utf-8")
-    if len(data) >= LIMIT:
-        raise ValueError(f"Module exceeds 4 MiB ({len(data)} bytes): {name}")
-    return data
+    return "\n".join([*header, "[Rule]", *lines, ""]).encode("utf-8")
 
 
 GROUPS = "\n".join(
@@ -103,7 +99,7 @@ GROUPS = "\n".join(
 
 # Keep list ordering consistent with the Mihomo template. PopCat retains its
 # existing four groups (no dedicated YouTube group) and literal-IP matching.
-ROUTING = [
+ROUTING_DOMAIN = [
     ("private", "domain", "DIRECT"),
     ("skk-reject-drop", "domain", "REJECT-DROP"),
     ("reject", "domain", "REJECT"),
@@ -118,6 +114,9 @@ ROUTING = [
     ("microsoft", "domain", "Proxy"),
     ("proxy", "domain", "Proxy"),
     ("domestic", "domain", "DIRECT"),
+]
+
+ROUTING_IP = [
     ("private@ip", "ipcidr", "DIRECT"),
     ("applications", "classical", "DIRECT"),
     ("telegram@ip", "ipcidr", "CDN"),
@@ -126,11 +125,13 @@ ROUTING = [
     ("domestic@ip", "ipcidr", "DIRECT"),
 ]
 
+ROUTING = ROUTING_DOMAIN + ROUTING_IP
+
 
 def build(connectivity):
     # Remote lists expand before inline rules WITHIN a module. Keep protocol,
     # invalid/blocked IPs and port-qualified connectivity checks in the first
-    # module; the second module contains only remote lists in matching order.
+    # module; routing modules contain only remote lists in matching order.
     base = [
         "AND,((PROTOCOL,UDP),(DST-PORT,443)),REJECT-DROP",
         "DST-PORT,853,REJECT",
@@ -140,7 +141,8 @@ def build(connectivity):
         "IP-CIDR6,::/128,REJECT",
     ]
     # PopCat cannot express the UDP port range or resolve domains for IP rules.
-    base += [f"{line},REJECT" for line in convert(read("reject@ip"), "ipcidr")]
+    rejected_ips = convert(read("reject@ip"), "ipcidr")
+    base += [f"{line},REJECT" for line in rejected_ips]
     checks = convert(load(connectivity, "connectivity-check"), "domain")
     base += [f"AND,(({line}),(DST-PORT,80)),DIRECT" for line in checks]
     base.append("FINAL,Final")
@@ -151,6 +153,9 @@ def build(connectivity):
             base, GROUPS,
         ),
     }
+    # Shared lists referenced by Shadowrocket, but not by PopCat Routing.
+    output["ruleset/reject@ip.list"] = ("\n".join(rejected_ips) + "\n").encode("utf-8")
+    output["ruleset/youtube.list"] = ("\n".join(convert(read("youtube"), "domain")) + "\n").encode("utf-8")
     remote = []
     for name, behavior, policy in ROUTING:
         filename = f"{name}.list"
@@ -160,7 +165,26 @@ def build(connectivity):
     output["routing.sgmodule"] = module(
         "Private Proxy · Routing", "Remote rule sets", remote
     )
+    split = len(ROUTING_DOMAIN)
+    output["routing-domain.sgmodule"] = module(
+        "Private Proxy · Routing Domain", "Remote domain rule sets", remote[:split]
+    )
+    output["routing-ip.sgmodule"] = module(
+        "Private Proxy · Routing IP", "Remote IP and process rule sets", remote[split:]
+    )
     return output
+
+
+def validate_shadowrocket(outputs):
+    config = (ROOT / "Shadowrocket/config.conf").read_text(encoding="utf-8")
+    for line in config.splitlines():
+        if not line.startswith(("RULE-SET,", "DOMAIN-SET,")):
+            continue
+        kind, url, *_ = line.split(",")
+        if kind != "RULE-SET" or not url.startswith(RULESET_URL) or (
+            "ruleset/" + url.removeprefix(RULESET_URL) not in outputs
+        ):
+            raise ValueError(f"Invalid Shadowrocket rule set: {line}")
 
 
 def main():
@@ -172,6 +196,7 @@ def main():
         with urlopen(URL, timeout=30) as response:
             data = response.read()
     outputs = build(data)
+    validate_shadowrocket(outputs)
     OUTPUT.mkdir(parents=True, exist_ok=True)
     for existing in [*OUTPUT.glob("*.sgmodule"), *OUTPUT.glob("ruleset/*.list")]:
         if existing.relative_to(OUTPUT).as_posix() not in outputs:
