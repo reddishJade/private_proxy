@@ -167,6 +167,7 @@ DOMAIN-SUFFIX,ads5-normal-lq.zijieapi.com
 DOMAIN-SUFFIX,ads5-normal.zijieapi.com
 DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN-SUFFIX,adsapi.snapchat.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adsclick.qq.com
 DOMAIN-SUFFIX,adsdk.vivo.com.cn
@@ -1573,6 +1574,7 @@ DOMAIN,bianxian.com
 DOMAIN,bid.shanghailingye.cn
 DOMAIN,bj-td-menta-01-callback.advlion.com
 DOMAIN,bj.ad.track.66mobi.com
+DOMAIN,bjuser.jpush.cn
 DOMAIN,bloodhound.spotify.com
 DOMAIN,books-analytics-events.apple.com
 DOMAIN,boost-cmp.hismarttv.com
@@ -1610,6 +1612,8 @@ DOMAIN,cdn.hpplay.com.cn
 DOMAIN,cdn.iads.unitychina.cn
 DOMAIN,cdn.liftoff-creatives.io
 DOMAIN,cdn.ynuf.aliapp.org
+DOMAIN,ce3e75d5-ipv6.jpush.cn
+DOMAIN,ce3e75d5.jpush.cn
 DOMAIN,cfg.imtt.qq.com
 DOMAIN,chat1.jd.com
 DOMAIN,cheka.biz.weibo.com
@@ -1640,6 +1644,7 @@ DOMAIN,commercial.shouji.360.cn
 DOMAIN,conf.hpplay.cn
 DOMAIN,config.chsmarttv.com
 DOMAIN,config.inmobi.com
+DOMAIN,config.jpush.cn
 DOMAIN,config.unityads.unity3d.com
 DOMAIN,cpc-service-square.aiclk.com
 DOMAIN,cpro.baidustatic.com
@@ -1773,6 +1778,7 @@ DOMAIN,ifacelog.iqiyi.com
 DOMAIN,ifs.tanx.com
 DOMAIN,ii.gdt.qq.com
 DOMAIN,im-x.jd.com
+DOMAIN,im64.jpush.cn
 DOMAIN,image-ad.sm.cn
 DOMAIN,image.hpplay.cn
 DOMAIN,images.outbrainimg.com
@@ -1796,9 +1802,7 @@ DOMAIN,irc.qubiankeji.com
 DOMAIN,ixav-cse.avlyun.com
 DOMAIN,iyfbodn.com
 DOMAIN,janapi.jd.com
-DOMAIN,jiguang.cn
 DOMAIN,jp.ad.gameley.com
-DOMAIN,jpush.cn
 DOMAIN,jpush.html5.qq.com
 DOMAIN,jpush.io
 DOMAIN,jswebcollects.kugou.com
@@ -2062,6 +2066,7 @@ DOMAIN,rtlog3-applog.fqnovel.com
 DOMAIN,rtlog5-applog-hl.fqnovel.com
 DOMAIN,rtlog5-applog.fqnovel.com
 DOMAIN,s.amazon-adsystem.com
+DOMAIN,s.jpush.cn
 DOMAIN,s1.cdn-sg.advlion.com
 DOMAIN,s8t.teads.tv
 DOMAIN,saad.ms.zhangyue.net
@@ -2138,6 +2143,7 @@ DOMAIN,shihuo-new.log.shihuocdn.cn
 DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com
 DOMAIN,sigmob.com
+DOMAIN,sis-ipv6.jpush.cn
 DOMAIN,skdisplay.jd.com
 DOMAIN,sl.hpplay.cn
 DOMAIN,slb-p2p.vcloud.ks-live.com
@@ -2149,6 +2155,8 @@ DOMAIN,sngmta.qq.com
 DOMAIN,snowflake.qq.com
 DOMAIN,srch-telemeter10.g.smailru.net
 DOMAIN,ssapi.anythinktech.com
+DOMAIN,ssp-sdk-api.jiguang.cn
+DOMAIN,ssp-sdk-status.jiguang.cn
 DOMAIN,ssp.cloooud.com
 DOMAIN,stacks.vk-portal.net
 DOMAIN,staging-notify.sec.miui.com
@@ -2159,9 +2167,11 @@ DOMAIN,static.ads-twitter.com
 DOMAIN,static.fancyapi.com
 DOMAIN,statichf.shihuocdn.cn
 DOMAIN,statics.woozooo.com
+DOMAIN,stats-ipv6.jpush.cn
 DOMAIN,stats.avito.ru
 DOMAIN,stats.dahlmessenger.com
 DOMAIN,stats.dev.telega.info
+DOMAIN,stats.jpush.cn
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
@@ -2248,6 +2258,7 @@ DOMAIN,tracker.gitee.com
 DOMAIN,tracking-adnet.vivo.com.cn
 DOMAIN,tracking.miui.com
 DOMAIN,tracking.rus.miui.com
+DOMAIN,tsis.jpush.cn
 DOMAIN,tstatic.66mobi.com
 DOMAIN,tuiguang.meitu.com
 DOMAIN,tvapp.hpplay.cn
@@ -2284,6 +2295,7 @@ DOMAIN,upos-sz-302kodo.bilivideo.com
 DOMAIN,upos-sz-302ppio.bilivideo.com
 DOMAIN,uranus.jd.com
 DOMAIN,us.l.qq.com
+DOMAIN,user.jpush.cn
 DOMAIN,usr-api.aiclk.com
 DOMAIN,utoken.umeng.com
 DOMAIN,v.110route.cn
