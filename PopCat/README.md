@@ -1,15 +1,17 @@
 # PopCat
 
-移除旧的 `meta-*.sgmodule`，按顺序导入：
+移除旧的 `meta-*.sgmodule`，选择一种导入方式：
 
-1. [Base](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/base.sgmodule)
-2. [Routing](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/routing.sgmodule)
+- 完整模式： [Base](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/base.sgmodule) → [Routing](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/routing.sgmodule)。
+- 拆分模式（如 iOS 加载完整 Routing 失败）： [Base](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/base.sgmodule) → [Routing Domain](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/routing-domain.sgmodule) → [Routing IP](https://raw.githubusercontent.com/reddishJade/private_proxy/main/PopCat/generated/routing-ip.sgmodule)。
+
+按上述顺序从上到下排列模块。两种模式规则相同，不要同时启用完整 Routing 和拆分 Routing。
 
 选择 Proxy、AI、CDN、Final 的节点。AI 筛选家宽，CDN 排除家宽。规则更新后，在客户端更新模块。
 
 ## 独立规则集
 
-可用以下规则集替代 Routing，保留 Base。按表中顺序导入并指定出口，不要与 Routing 同时启用。
+可用以下规则集替代完整或拆分 Routing，保留 Base。按表中顺序导入并指定出口，不要与 Routing 模块同时启用。
 
 | 规则集（从上到下、从左到右） | 出口 |
 | --- | --- |
