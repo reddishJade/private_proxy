@@ -1,8 +1,8 @@
 # NAME: AppleServices
 # DESCRIPTION: Sukka apple_services
-# RULES: 26
+# RULES: 30
 # SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services.yaml); accepted=16; widened=0; exact skipped=0; unsupported=0; marker=0
-# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml); accepted=10; widened=0; exact skipped=0; unsupported=0; marker=0
+# SOURCE: https://ruleset.skk.moe/ (Code/skk_ruleset.py → skk-apple_services@ip.yaml); accepted=14; widened=0; exact skipped=0; unsupported=0; marker=0
 name = AppleServices
 
 0, 139.178.128.0/18
@@ -15,6 +15,10 @@ name = AppleServices
 0, 205.180.175.0/24
 0, 63.92.224.0/19
 0, 65.199.22.0/23
+1, 2403:300:a42::/48
+1, 2403:300:a51::/48
+1, 2620:149:a44::/48
+1, 2a01:b740:a42::/48
 2, aaplimg.com
 2, apple-cloudkit.com
 2, apple-dns.net
