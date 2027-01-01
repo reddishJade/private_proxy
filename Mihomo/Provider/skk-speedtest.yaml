@@ -1,5 +1,5 @@
-# 更新时间: 2027-01-01 03:08:04（北京时间）
-# 规则数量: 3620
+# 更新时间: 2027-01-01 12:14:08（北京时间）
+# 规则数量: 3623
 payload:
   - +.backend.librespeed.org
   - +.fast.com
@@ -631,6 +631,7 @@ payload:
   - ookla.idnet.net
   - ookla.intracex.de
   - ookla.jgainterlinktelecom.com.br
+  - ookla.kalafunga.net
   - ookla.kernwifi.com.au
   - ookla.kues-data.de
   - ookla.la.ca.sharktech.net
@@ -1675,6 +1676,7 @@ payload:
   - speedtest.citytelecom.ru
   - speedtest.cj2.nl
   - speedtest.clarkson.edu
+  - speedtest.clickinformatica.net
   - speedtest.clicknconnect.co.in
   - speedtest.cloudinet.com.br
   - speedtest.cloudwifi.ca
@@ -3036,6 +3038,7 @@ payload:
   - speedtests.ord.your.org
   - speedtestsaha1.airtel.in
   - speedtestsantarem.zumtelecom.com.br
+  - speedtestserver.nntitalia.it
   - speedtestsgc.csmtelecom.net.br
   - speedtestsgp.fpt.vn
   - speedtestshriganganagar.777network.net
