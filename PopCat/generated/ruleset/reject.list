@@ -1230,6 +1230,7 @@ DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,8le8le.com
 DOMAIN,8rn1y79f02-1.algolianet.com
+DOMAIN,a-api.anthropic.com
 DOMAIN,a0.app.xiaomi.com
 DOMAIN,aaid.umeng.com
 DOMAIN,abtest-ch.snssdk.com
@@ -1530,6 +1531,7 @@ DOMAIN,api.jietuhb.com
 DOMAIN,api.kingdata.ksyun.com
 DOMAIN,api.mindbox.cloud
 DOMAIN,api.mindbox.ru
+DOMAIN,api.mixpanel.com
 DOMAIN,api.shanghailingye.cn
 DOMAIN,api.ssp.xcultur.com
 DOMAIN,api.statsig.com
@@ -1582,6 +1584,8 @@ DOMAIN,bootpreload.uve.weibo.com
 DOMAIN,bootrealtime.uve.weibo.com
 DOMAIN,brandadsstatic.vivo.com.cn
 DOMAIN,brandvideo.biz.weibo.com
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,browser.events.data.msn.cn
 DOMAIN,browser.events.data.msn.com
 DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn
@@ -1672,6 +1676,7 @@ DOMAIN,domain.aishengji.com
 DOMAIN,doubleclick-cn.net
 DOMAIN,download.changhong.upgrade2.huan.tv
 DOMAIN,downloadxml.changhong.upgrade2.huan.tv
+DOMAIN,dsh-otel-collector.deepseeksvc.com
 DOMAIN,dsp-x.jd.com
 DOMAIN,dsp.fcbox.com
 DOMAIN,dsplog-adnet.vivo.com.cn
@@ -1751,6 +1756,7 @@ DOMAIN,hmma.baidu.com
 DOMAIN,hotupgrade.hpplay.cn
 DOMAIN,houyi.kkmh.com
 DOMAIN,hpplay.cdn.cibn.cc
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,httpdns.bcelive.com
 DOMAIN,httpdns.ocloud.oppomobile.com
 DOMAIN,hugelog.fcbox.com
@@ -1952,8 +1958,13 @@ DOMAIN,notes-analytics-events.apple.com
 DOMAIN,notify.sec.miui.com
 DOMAIN,nsclick.baidu.com
 DOMAIN,o-sdk.mediation.unity3d.com
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o2o.api.xiaomi.com
 DOMAIN,o30969.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
 DOMAIN,offerwall.yandex.net
 DOMAIN,ogads-pa.clients6.google.com
@@ -2020,6 +2031,7 @@ DOMAIN,preload-click.uve.weibo.com
 DOMAIN,preload-impression.uve.weibo.com
 DOMAIN,prod-mediate-events.applovin.com
 DOMAIN,prodvizhenie-adv.ozon.ru
+DOMAIN,proj-xtrace-7e235817c9b9381c22d8b743908d469f-cn-beijing.cn-beijing.log.aliyuncs.com
 DOMAIN,prom-sdkv2.jysper.net
 DOMAIN,promotion-partner.kuaishou.com
 DOMAIN,proxy.advp.apple.com
@@ -2065,6 +2077,7 @@ DOMAIN,rtlog3-applog-hl.fqnovel.com
 DOMAIN,rtlog3-applog.fqnovel.com
 DOMAIN,rtlog5-applog-hl.fqnovel.com
 DOMAIN,rtlog5-applog.fqnovel.com
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,s.amazon-adsystem.com
 DOMAIN,s.jpush.cn
 DOMAIN,s1.cdn-sg.advlion.com

@@ -1,5 +1,5 @@
-# 更新时间: 2027-01-02 11:48:29（北京时间）
-# 规则数量: 2381
+# 更新时间: 2027-01-02 20:32:31（北京时间）
+# 规则数量: 2394
 payload:
   - +.1rtb.com
   - +.1rx.io
@@ -1233,6 +1233,7 @@ payload:
   - 1l-hit.vkplay.ru
   - 8le8le.com
   - 8rn1y79f02-1.algolianet.com
+  - a-api.anthropic.com
   - a0.app.xiaomi.com
   - aaid.umeng.com
   - abtest-ch.snssdk.com
@@ -1533,6 +1534,7 @@ payload:
   - api.kingdata.ksyun.com
   - api.mindbox.cloud
   - api.mindbox.ru
+  - api.mixpanel.com
   - api.shanghailingye.cn
   - api.ssp.xcultur.com
   - api.statsig.com
@@ -1585,6 +1587,8 @@ payload:
   - bootrealtime.uve.weibo.com
   - brandadsstatic.vivo.com.cn
   - brandvideo.biz.weibo.com
+  - browser-intake-datadoghq.com
+  - browser-intake-us5-datadoghq.com
   - browser.events.data.msn.cn
   - browser.events.data.msn.com
   - browsercfg-drcn.cloud.dbankcloud.cn
@@ -1675,6 +1679,7 @@ payload:
   - doubleclick-cn.net
   - download.changhong.upgrade2.huan.tv
   - downloadxml.changhong.upgrade2.huan.tv
+  - dsh-otel-collector.deepseeksvc.com
   - dsp-x.jd.com
   - dsp.fcbox.com
   - dsplog-adnet.vivo.com.cn
@@ -1754,6 +1759,7 @@ payload:
   - hotupgrade.hpplay.cn
   - houyi.kkmh.com
   - hpplay.cdn.cibn.cc
+  - http-intake.logs.us5.datadoghq.com
   - httpdns.bcelive.com
   - httpdns.ocloud.oppomobile.com
   - hugelog.fcbox.com
@@ -1955,8 +1961,13 @@ payload:
   - notify.sec.miui.com
   - nsclick.baidu.com
   - o-sdk.mediation.unity3d.com
+  - o1158394.ingest.us.sentry.io
+  - o207216.ingest.sentry.io
+  - o207216.ingest.us.sentry.io
   - o2o.api.xiaomi.com
   - o30969.ingest.us.sentry.io
+  - o33249.ingest.sentry.io
+  - o33249.ingest.us.sentry.io
   - o4504926511693824.ingest.sentry.io
   - offerwall.yandex.net
   - ogads-pa.clients6.google.com
@@ -2023,6 +2034,7 @@ payload:
   - preload-impression.uve.weibo.com
   - prod-mediate-events.applovin.com
   - prodvizhenie-adv.ozon.ru
+  - proj-xtrace-7e235817c9b9381c22d8b743908d469f-cn-beijing.cn-beijing.log.aliyuncs.com
   - prom-sdkv2.jysper.net
   - promotion-partner.kuaishou.com
   - proxy.advp.apple.com
@@ -2068,6 +2080,7 @@ payload:
   - rtlog3-applog.fqnovel.com
   - rtlog5-applog-hl.fqnovel.com
   - rtlog5-applog.fqnovel.com
+  - rum.browser-intake-datadoghq.com
   - s.amazon-adsystem.com
   - s.jpush.cn
   - s1.cdn-sg.advlion.com
