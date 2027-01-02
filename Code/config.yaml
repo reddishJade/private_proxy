@@ -435,6 +435,11 @@
   # A shared-host suffix in an advertising source must not override a curated AI dependency.
   exclude_against: output/ai.yaml
   exclude_rules:
+    # Shared Play download and Codex feature-gate hosts are not telemetry-only.
+    - play.googleapis.com
+    - +.play.googleapis.com
+    - ab.chatgpt.com
+    - +.ab.chatgpt.com
     - safebrowsing.googleapis.com
     - safebrowsing.googleapis-cn.com
     - token.safebrowsing.apple
@@ -464,6 +469,13 @@
       url: https://ruleset.skk.moe/Clash/non_ip/reject-no-drop.txt
       format: txt
       behavior: classical
+    local_ai_telemetry: &local_ai_telemetry
+      type: file
+      path: local/ai-telemetry.yaml
+      format: yaml
+      behavior: domain
+  # Explicit, reviewed telemetry hosts take precedence over AI service suffixes.
+  exclude_against_except: *local_ai_telemetry
 
 - path: output/reject@ip.yaml
   format: yaml

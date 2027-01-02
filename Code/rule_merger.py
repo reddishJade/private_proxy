@@ -114,7 +114,16 @@ def write_rules(config, rules):
     if against := config.get("exclude_against"):
         if not lower:
             raise ValueError("exclude_against requires domain behavior")
-        rules = exclude_domain_overlaps(rules, yaml.safe_load(Path(against).read_bytes())["payload"])
+        retained = set()
+        if source := config.get("exclude_against_except"):
+            if source["type"] != "file":
+                raise ValueError("exclude_against_except requires a local file")
+            retained = set(project(source, behavior))
+            if any(rule.startswith("+.") for rule in retained):
+                raise ValueError("exclude_against_except requires exact domains")
+        rules = sorted(set(exclude_domain_overlaps(
+            rules, yaml.safe_load(Path(against).read_bytes())["payload"]
+        )) | (set(rules) & retained))
     if not rules and not all(s.get("allow_empty_projection") for s in config["upstream"].values()):
         raise ValueError(f"No matching rules for {path}")
     if config.get("format", "yaml").lower() in {"txt", "text", "list"}:

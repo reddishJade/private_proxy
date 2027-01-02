@@ -1,0 +1,36 @@
+# Exact telemetry/diagnostic ingest hosts only. No inference, login, update or feature-gate domains.
+# Grok Build: https://github.com/weklund/grok-network-monitor/blob/main/FINDINGS.md
+# ZCode: https://github.com/oakimov/opencode-plugin-compat/blob/main/docs/guides/zcode-telemetry-block.md
+# Claude Code: https://code.claude.com/docs/en/network-config
+# Legacy Claude analytics/Sentry: https://github.com/anthropics/claude-code/issues/83633
+# https://github.com/v2fly/domain-list-community/blob/master/data/anthropic
+# Codex and ChatGPT: https://github.com/openai/codex/blob/main/codex-rs/feedback/src/lib.rs
+# https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
+# https://github.com/v2fly/domain-list-community/blob/master/data/openai
+# DSH: https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/host/product-telemetry-otel/src/index.ts
+# Shared hosts intentionally NOT blocked:
+# - play.googleapis.com (Clearcut /log but also Google Play downloads)
+# - daily-cloudcode-pa.googleapis.com (Antigravity inference + trajectory analytics)
+# - ab.chatgpt.com / oaistatsig.com (Codex metrics + feature gates)
+# - chatgpt.com, api.anthropic.com, grok.com, cli-chat-proxy.grok.com, zcode.z.ai
+#   (telemetry paths share the same host with normal service traffic)
+# - DeepSeek inference hosts (DSH can attach a session log to model requests)
+payload:
+  # Grok Build
+  - api.mixpanel.com
+  # ZCode desktop (project-specific ARMS RUM)
+  - proj-xtrace-7e235817c9b9381c22d8b743908d469f-cn-beijing.cn-beijing.log.aliyuncs.com
+  # Claude / Claude Code
+  - a-api.anthropic.com
+  - browser-intake-us5-datadoghq.com
+  - http-intake.logs.us5.datadoghq.com
+  - o1158394.ingest.us.sentry.io
+  # OpenAI / ChatGPT / Codex (includes crash reports and manual feedback)
+  - browser-intake-datadoghq.com
+  - rum.browser-intake-datadoghq.com
+  - o207216.ingest.sentry.io
+  - o207216.ingest.us.sentry.io
+  - o33249.ingest.sentry.io
+  - o33249.ingest.us.sentry.io
+  # DeepSeek Harness OTLP
+  - dsh-otel-collector.deepseeksvc.com

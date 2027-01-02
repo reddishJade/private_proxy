@@ -62,7 +62,7 @@ PopCat / Shadowrocket：`python Code/popcat_converter.py`（可传入本地 `con
 
 源可以是本地文件（`type: file`、`path`）或 HTTP（`type: http`、`url`）。源和输出分别声明 `format` 与 `behavior`，behavior 可为 domain、ipcidr 或 classical。主配置的路径相对 Code 目录使用。先生成单服务的 `output/*.yaml`，后面的聚合集可直接引用它。DLC 叶子文件使用 `format: dlc`，精简版可通过 `exclude_attributes` 排除指定属性，完整版保留遥测。
 
-常用配置：`include_rule_types` 限定规则类型；`exclude_rules` 排除指定条目；`exclude_against` 复用域名重叠过滤以保护已生成的业务集合；`supplement` 添加经对照分类过滤的补充源。详细实例直接参考 [config.yaml](config.yaml)。
+常用配置：`include_rule_types` 限定规则类型；`exclude_rules` 排除指定条目；`exclude_against` 复用域名重叠过滤以保护已生成的业务集合；`exclude_against_except` 仅保留已在上游中声明、经本地文件显式审核的精确域名，不影响其他重叠过滤或 `exclude_rules`；`supplement` 添加经对照分类过滤的补充源。详细实例直接参考 [config.yaml](config.yaml)。
 
 ## 构建与发布
 
